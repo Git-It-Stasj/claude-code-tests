@@ -33,6 +33,12 @@
 - Before sending a QA frame grab near the end of a clip, seek to at most duration − 0.12 s. A grab at 98% of the length returned no frame, and building the strip failed.
 - Before uploading a lip-sync audio file to Higgsfield, convert it to mp3. The upload slot is typed audio/mpeg even when the filename ends in .wav.
 - Before mixing a generated wind or ambience SFX, measure its energy below 200 Hz (`lowpass=f=200,volumedetect` against the full file) and high-pass it at about 400 Hz if the low end dominates. Two Mirelo wind files were mostly rumble below 200 Hz and read as "a train" (user-caught in Ep04 v2).
+- Before animating a car pulling away from camera, plan to stabilise it in post (`scripts/ep06_sh16a_stabilize.py` + `scripts/ep06_sh16a_fix.py`). Both Grok and MiniMax tracked the car with the camera despite "locked-off static camera" prompts (EP06 16A R01 and R02). Use only the frames before the stabilised edge reaches the car (about 1.9 s), and hide the uncovered edge with a constant right-anchored crop-zoom. Filling it from frame 0 ghosted the parked car; a mirrored fill showed as blur (user-caught).
+- Before showing a licence plate on screen, replace it in post with `assets/plates/BBY_TIGR_florida_plate.png`: the user's reference design (`assets/plates/reference/`), with palms, FLORIDA, the orange and BBY TIGR. Put it on a polynomial-smoothed track, tinted from the plate's bright pixels only. Generated plates come out garbled. Per-frame placement jittered, and a median tint that included the lettering went grey (two user-caught rounds).
+- Before running sync_so on a face narrower than about 120 px, crop and upscale it 3x (keeping other faces out of the crop), sync that, then paste it back with `scripts/ep06_facecrop_paste.py`. A full-frame sync on an 80 px face barely moved the mouth (user-caught, EP06 SH09).
+- If MiniMax returns `nsfw` on a keyframe, switch to Grok rather than rewording. The EP06 SH10A frame was rejected twice with different prompts (no charge), and Grok accepted it on the first try.
+- Before compositing a grabCut cutout, render the mask over solid green and check the cabin/glass, the wheels and stray background. grabCut is not stable between runs: a re-run dropped the dark glass and Noelle, making the hardtop read as a convertible. Add an explicit polygon for dark glass and fill the silhouette.
+- Before thresholding colours (plate, sky, glass), sample the real HSV values of the target region first. The plate detector failed twice on an assumed "white, low saturation" plate that was actually S≈100 under sunset light.
 
 ## Campaign decisions (user's calls)
 
@@ -63,6 +69,8 @@
 - Noelle's look back as she leaves is a signature move. Hold it at least 1.2 s, then one smooth walk out with no stutter step (user-caught in Ep04 S15A). Do the hold-then-exit as a single MiniMax take, not Grok; add a freeze on the first frame in the edit if the look is shorter.
 - Comedy cutaways run 1 s each (Ep04 S08 empty pipeline, S09 tumbleweed). The music cuts to silence under the gag, with SFX only: crickets on the empty pipeline, then a light breeze with no rumble under the tumbleweed. A vulture screech read as a whistle and was replaced (user's call, Ep04 v3).
 - Each episode gets its own music track, generated to the final runtime (ElevenLabs Music v2.5, about 6 credits for 44 s). Don't stretch Ep01's 32 s track over a longer cut.
+- Exception to "never generate shot images": for parallax rigs the user approved generated background plates in their own words (EP06 S01: a Delgado clean plate plus 4 invented storefronts with no real brands, about 10 credits). Each new plate still needs that kind of explicit approval.
+- In vehicle and character prompts, restate the keyframe pose and accessories as constraints, e.g. "arms stay crossed, hands never go near the monitor", "dark opaque sunglasses, never clear, stays in profile". Grok uncrossed Vic's arms through the screen and swapped Noelle's sunglasses for clear glasses (both user-caught). For holds, MiniMax with the same frame as start and end kept the pose.
 
 ## Evergreen event swaps
 
@@ -96,6 +104,10 @@
 - Don't run Grok on screens with readable UI text or approved product-character art. Build those shots in post (glows lighting up in sequence plus a slow push-in). Grok rewrote "Pipeline" to "Prospect" and redrew Stan's face (Ep04 S12, self-caught).
 - When removing logos from keyframes, use a row-by-row fill for patterned areas (grilles, steering-wheel hubs). The default bilinear fill in `delogo_track.fill` smeared both. `fill()` changes the array in place and returns None.
 - Budget an extra ~40% over the first-pass estimate for 1–2 revision rounds after the first cut. Ep04 was estimated at ~225 credits and came in at ~370 (first pass 260, revisions 87 + 26).
+- In lip-sync QA, check the mouths of the non-speaking characters as well as the speaker's, in frames across the whole shot. Vic visibly talked during Noelle's "I know a guy" because it was baked into the Grok take (user-caught). Fix in post by time-remapping a feathered region from that character's own closed-mouth frames (`scripts/ep06_sh09_vic_hold.py`).
+- Cut action shots as the action lands, and check the frozen time between the end of a gesture and the start of the line. Noelle's point held for about 1 s, then held again through the push-in ("sits for a couple of seconds", user-caught).
+- When a shot dissolves into an approved still, start the dissolve only once the motion has stopped (within a few pixels). Starting 70 px early ghosted the Delgado sign.
+- Keep UI and website changes inside the monitor. Flatten each still's screen into a shared screen space and composite it back into one fixed monitor (`scripts/ep06_screen_live.py`). The user rejected full-frame wipes and asked to see Walter revising the site live.
 
 ## Token discipline
 

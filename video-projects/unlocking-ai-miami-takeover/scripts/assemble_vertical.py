@@ -64,7 +64,7 @@ def main(manifest, out):
     print("event:", m.get("_event_id", "(none)"), "frame:", W, H)
     ep = os.path.dirname(os.path.dirname(os.path.abspath(manifest)))
     epdir = os.path.join(ROOT, m.get("episode_dir", "episodes/01-rachel-receptionist"))
-    clips = os.path.join(epdir, "clips", m.get("clips_subdir", "v"))
+    clips = os.path.join(epdir, m["clips_dir"]) if m.get("clips_dir") else os.path.join(epdir, "clips", m.get("clips_subdir", "v"))
     ovl = os.path.join(epdir, m.get("overlay_subdir", "overlays"))
     work = os.path.join(os.path.dirname(os.path.abspath(out)), "stems_" + os.path.splitext(os.path.basename(out))[0])
     os.makedirs(work, exist_ok=True)
@@ -76,7 +76,7 @@ def main(manifest, out):
     for i, c in enumerate(m["sfx_cues"]):
         at_ms = int(c["at"] * 1000)
         if c["type"] == "native":
-            ins += ["-i", os.path.join(clips, c.get("file", f"S{c['shot']}.mp4"))]
+            ins += ["-i", os.path.join(ROOT, c["path"]) if "path" in c else os.path.join(clips, c.get("file", f"S{c['shot']}.mp4"))]
             idx = nin; nin += 1
             fl.append(f"[{idx}:a]atrim={c.get('src_in',0)}:{c.get('src_in',0)+c['dur']},asetpts=PTS-STARTPTS,aresample={SR},volume={c['gain_db']}dB,"
                       f"afade=t=out:st={c['dur']-0.3}:d=0.3,adelay={at_ms}|{at_ms}[s{i}]")
@@ -122,7 +122,7 @@ def main(manifest, out):
     mix = os.path.join(work, "mix.wav")
     fo_st, fo_d = m.get("music_fade_out", [dur - 0.4, 0.4])
     run(["ffmpeg", "-v", "error", "-y", "-i", music, "-i", dlg, "-i", sfx, "-filter_complex",
-         f"[0:a]aresample={SR},atrim=0:{dur},volume=-7dB,afade=t=out:st={fo_st}:d={fo_d},apad=whole_dur={dur}[mus];"
+         f"[0:a]aresample={SR},adelay={int(m.get('music_at', 0) * 1000)}:all=1,atrim=0:{dur},volume=-7dB,afade=t=out:st={fo_st}:d={fo_d},apad=whole_dur={dur}[mus];"
          f"[1:a]asplit=2[dl][key];"
          f"[mus][key]sidechaincompress=threshold=0.03:ratio=8:attack=20:release=300[duck];"
          f"[duck][dl][2:a]amix=inputs=3:normalize=0,alimiter=limit=0.89[mix]",
