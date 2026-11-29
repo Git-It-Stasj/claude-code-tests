@@ -49,3 +49,8 @@ Shot 11 (S12B two-shot) was folded into shot 14, which uses the same frame.
 - Music: new 52s bed (`audio/music/ep07_linda_bed_v2.mp3`), starts at 0, full to the end
 - End card: series Unlocking AI Challenge card over the departure, no promo line
 - Runtime 52.04 s, -13.7 LUFS
+
+## v2.1 (2026-11-29), no credits
+- S01: removed the stretch where the Ferrari crossed the cafe sidewalk (source 3.0-4.5 s). The chase cuts to the arrival with a 0.2 s dissolve (`clips/v/S01_cut.mp4`)
+- Plain-English close-up: new `scripts/linda_plain.py`. Each card brightens in turn with a ping (no outline box), then settles; Contract Analysis review unchanged
+- Departure shot trimmed to 5.6 s, so the runtime stays 52.04 s

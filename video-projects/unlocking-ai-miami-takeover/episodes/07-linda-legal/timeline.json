@@ -2,10 +2,9 @@
  "shots": [
   {
    "id": "01",
-   "file": "episodes/07-linda-legal/clips/v/S01.mp4",
-   "in": 0.6,
-   "dur": 4.8,
-   "speed": 1.65
+   "file": "episodes/07-linda-legal/clips/v/S01_cut.mp4",
+   "in": 0,
+   "dur": 4.7
   },
   {
    "id": "02",
@@ -63,9 +62,9 @@
   },
   {
    "id": "13",
-   "file": "episodes/07-linda-legal/clips/v/S13_post.mp4",
+   "file": "episodes/07-linda-legal/clips/v/S13_plain.mp4",
    "in": 0,
-   "dur": 2.5
+   "dur": 3.4
   },
   {
    "id": "15",
@@ -101,7 +100,7 @@
    "id": "20",
    "file": "episodes/07-linda-legal/clips/v/S20.mp4",
    "in": 0.5,
-   "dur": 6.4
+   "dur": 5.6
   }
  ],
  "dialogue": [
@@ -261,19 +260,10 @@
    "fade_out": 0.6
   },
   {
-   "shot": "13",
-   "file": "audio/sfx/ep07/ui_chime.mp3",
-   "src_in": 0,
-   "dur": 0.7,
-   "at": 0.05,
-   "gain_db": -12,
-   "fade_out": 0.3
-  },
-  {
    "shot": "20",
    "file": "audio/sfx/ep07/car_driveaway.mp3",
    "src_in": 2.6,
-   "dur": 6.4,
+   "dur": 5.6,
    "at": 0,
    "gain_db": -2,
    "fade_out": 2.2
@@ -312,6 +302,42 @@
    "dur": 0.7,
    "at": 4.55,
    "gain_db": -9,
+   "fade_out": 0.3
+  },
+  {
+   "shot": "13",
+   "file": "audio/sfx/ep07/ui_chime.mp3",
+   "src_in": 0,
+   "dur": 0.7,
+   "at": 0.3,
+   "gain_db": -13,
+   "fade_out": 0.3
+  },
+  {
+   "shot": "13",
+   "file": "audio/sfx/ep07/ui_chime.mp3",
+   "src_in": 0,
+   "dur": 0.7,
+   "at": 0.95,
+   "gain_db": -13,
+   "fade_out": 0.3
+  },
+  {
+   "shot": "13",
+   "file": "audio/sfx/ep07/ui_chime.mp3",
+   "src_in": 0,
+   "dur": 0.7,
+   "at": 1.6,
+   "gain_db": -13,
+   "fade_out": 0.3
+  },
+  {
+   "shot": "13",
+   "file": "audio/sfx/ep07/ui_chime.mp3",
+   "src_in": 0,
+   "dur": 0.7,
+   "at": 2.25,
+   "gain_db": -13,
    "fade_out": 0.3
   }
  ],
