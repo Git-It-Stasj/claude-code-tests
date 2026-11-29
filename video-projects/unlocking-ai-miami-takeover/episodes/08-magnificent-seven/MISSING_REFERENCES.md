@@ -6,20 +6,21 @@ P0 and P1 must be APPROVED before keyframes; all must be APPROVED before animati
 ## P0: character sheets (block every crew shot)
 | ID | Base | Needed | Shots | Status |
 |---|---|---|---|---|
-| RACHEL_MASTER | **No visual exists** (EP01 waveform only) | Full new sheet: front, 3/4, side, back, face close-up, 6 expressions, footwear panel | 08, 15–17, 23, 25 | **MISSING** |
-| EVA_MASTER | EP02 `S07_user.png` portrait (`claude/upbeat-pascal-xxoh4x`) | Full-body extension, same face, hair and sunglasses | 09, 15–17, 25 | **EXTEND** |
-| SONNY_MASTER | EP03 `S03_user.png`, `S12B_user.png`, avatar `S09` (`claude/magical-franklin-jg6v12`) | Full-body, **face hidden in every in-person panel**; back, 3/4-back, side-hair-covered; footwear | 02?, 06, 10, 15, 18, 25 | **EXTEND** |
-| STAN_MASTER | EP04 `keyframes/final/S12.png` (`claude/lucid-ptolemy-gd6fhb`) | Full-body extension | 11, 15, 16, 19, 25 | **EXTEND** |
-| PENNY_MASTER | EP05 `keyframes/S09_penny_screen_features.png` (`claude/blissful-ramanujan-qzuufj`) | Full-body extension | 12, 15, 18, 25 | **EXTEND** |
-| WALTER_MASTER | EP06 `02-approved-storyboard/EP06_SH11A_R01.png` (`claude/nifty-heisenberg-hwe2th`) | Full-body extension | 13, 15, 19, 25 | **EXTEND** |
-| LINDA_MASTER | **Never produced** | Full new sheet | 14, 15, 20, 23, 25 | **MISSING** |
-| CREW_LINEUP | After the 7 sheets | All 8 in a row on a height chart | 15, 16, 25 | **MISSING** |
+| RACHEL_MASTER | **No visual exists** (EP01 waveform only) | Full new sheet: front, 3/4, side, back, face close-up, 6 expressions, footwear panel | 08, 15–17, 23, 25 | **DIRECTOR SUPPLYING** |
+| EVA_MASTER | EP02 `S07_user.png` portrait (`claude/upbeat-pascal-xxoh4x`) | Full-body extension, same face, hair and sunglasses | 09, 15–17, 25 | **DIRECTOR SUPPLYING** (must match the locked portrait) |
+| SONNY_MASTER | EP03 `S03_user.png`, `S12B_user.png`, avatar `S09` (`claude/magical-franklin-jg6v12`) | Full-body, **face hidden in every in-person panel**; back, 3/4-back, side-hair-covered; footwear | 02?, 06, 10, 15, 18, 25 | **DIRECTOR SUPPLYING** (must match the locked portrait) |
+| STAN_MASTER | EP04 `keyframes/final/S12.png` (`claude/lucid-ptolemy-gd6fhb`) | Full-body extension | 11, 15, 16, 19, 25 | **DIRECTOR SUPPLYING** (must match the locked portrait) |
+| PENNY_MASTER | EP05 `keyframes/S09_penny_screen_features.png` (`claude/blissful-ramanujan-qzuufj`) | Full-body extension | 12, 15, 18, 25 | **DIRECTOR SUPPLYING** (must match the locked portrait) |
+| WALTER_MASTER | EP06 `02-approved-storyboard/EP06_SH11A_R01.png` (`claude/nifty-heisenberg-hwe2th`) | Full-body extension | 13, 15, 19, 25 | **DIRECTOR SUPPLYING** (must match the locked portrait) |
+| LINDA_MASTER | **Never produced** | Full new sheet | 14, 15, 20, 23, 25 | **IN PROGRESS** (director generating, 2026-11-29) |
+| ALLISON_MASTER | **New 8th employee** (director, 2026-11-29) | Full sheet: front, 3/4, side, back, face, expressions, footwear | 15A, 16, 20, 21, 25 | **DIRECTOR SUPPLYING** |
+| CREW_LINEUP | After the 8 sheets | All 9 (Noelle plus 8) in a row on a height chart | 15, 15A, 16, 25 | **MISSING** |
 
 ## P1: vehicles, environments, props
 | ID | Needed | Shots | Status |
 |---|---|---|---|
-| 6 crew car sheets (Rachel, Eva, Stan, Penny, Walter, Linda) | Front 3/4, side, rear 3/4, low open-driver-door view | 08–14, 25, 27, 28 | **MISSING** (PROVISIONAL scope: 6 / 3 / 0) |
-| CONVOY_REF | 7 cars in a line, side-on, same scale | 25, 27, 28 | **MISSING** |
+| 8 crew car sheets (Rachel, Eva, **Sonny**, Stan, Penny, Walter, Linda, **Allison**) | Front 3/4, side, rear 3/4, low open-driver-door view | 08–15A, 25, 27, 28 | **DIRECTOR SUPPLYING** (decided: everyone has their own car) |
+| CONVOY_REF | 9 cars in a line, side-on, same scale | 25, 27, 28 | **MISSING** |
 | OCEAN_DRIVE_CURB (9:16) | Empty kerb in front of the shop, 3-lane boulevard | 08–15 | **MISSING**; EP06 storefront plates may cover it |
 | SHOP_01_EXTERIOR_BOOM (9:16) | Bigger, busier storefront | 03, 16 | **MISSING** (open since EP01) |
 | WATERFRONT_ROAD (9:16) | Empty waterfront 3-lane boulevard at dusk | 27, 28 | **MISSING** (open since EP01) |
@@ -57,9 +58,10 @@ P0 and P1 must be APPROVED before keyframes; all must be APPROVED before animati
 | L6b invite, "I'll show you." | Reuse the evergreen L6b; "I'll show you." from EP05 L15 or EP01 |
 | Rachel optional line | Reuse EP01 `audio/voices/ep01/L4_rachel.mp3` |
 | Linda voice | MISSING: 3 candidates, only if she speaks |
+| Allison voice | MISSING: 3 candidates, only if she speaks |
 | 60s music track | MISSING |
 
 ## Not found anywhere
-- **EP07 Linda**: no branch, keyframes, voice or design.
+- **EP07 Linda**: no branch, keyframes or voice; design in progress with the director.
 - Higgsfield Elements library: no series characters saved.
 - EP08 16:9 keyframes (deferred until requested).

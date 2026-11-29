@@ -1,5 +1,7 @@
 # EP08 Reference-Sheet Prompts (PROVISIONAL)
 
+> **The director is supplying images of everyone** (2026-11-29; Linda in progress). Use these only as a checklist of views and panels the sheets should cover, or for anything still missing.
+
 Generate these **before** any shot keyframe. Model, if the director authorizes it: `gpt_image_2_6`, 16:9 at 1k (sheets). Append **[STYLE]** and **[NEG]** from `SHOT_PROMPTS.md`, but allow **small panel labels only if the director wants them**; otherwise "no text". Existing sheets in `references/` carry labels, and those labels leak into shots.
 
 ## Character sheets: common layout
@@ -35,7 +37,7 @@ Attach: EP06 `EP06_SH11A_R01.png` (crop the portrait).
 
 ### CREW_LINEUP
 Attach all 7 approved sheets and NOELLE_MASTER_FRONT.
-"All eight characters standing in a row, full body, front view, same scale, against a plain gradient with faint horizontal height lines: Stan, Walter, Sonny (front view with his phone raised over his face), Noelle (centre), Linda, Eva, Rachel, Penny. Each exactly as their sheet." [STYLE] [NEG]
+"All nine characters standing in a row, full body, front view, same scale, against a plain gradient with faint horizontal height lines: Stan, Walter, Sonny (front view with his phone raised over his face), Noelle (centre), Linda, Eva, Rachel, Penny, Allison. Each exactly as their sheet." [STYLE] [NEG]
 
 ## Vehicle sheets: common layout
 "Vehicle model sheet, original design not based on any real make or model, no badges, emblems or bonnet ornaments, no spoiler or wing, blank plate: front three-quarter hero view; left side profile; rear three-quarter; low ground-level view of the open driver door with the sill and front wheel. Wet neon Miami pavement, dusk." [STYLE]
@@ -46,11 +48,13 @@ Attach all 7 approved sheets and NOELLE_MASTER_FRONT.
 | EVA_CAR | Hot-pink long-hood 1970s grand-tourer coupe, thin chrome bumpers, fixed hardtop |
 | STAN_CAR | Steel-grey 1970s muscle coupe, twin white stripes over the bonnet and roof, fixed hardtop |
 | PENNY_CAR | Emerald rounded 1950s-style two-seat roadster, open top, cream interior |
+| SONNY_CAR | Red boxy 1980s hot-hatch, black roof, square headlamps |
 | WALTER_CAR | Navy boxy 1970s station wagon, wood-effect side panels, roof rails |
+| ALLISON_CAR | TBD from the director's images |
 | LINDA_CAR | Long black 1960s luxury sedan, thin gold pinstripe, whitewall tyres |
 
 ### CONVOY_REF
-"Seven cars in a single line, side profile, same scale, on a three-lane wet boulevard at dusk: the yellow wedge coupe (as MIAMI_YELLOW_CAR_01, no badges) leading, then the teal convertible, pink coupe, grey muscle coupe, emerald roadster, navy wagon and black sedan." [STYLE] [NEG]
+"Nine cars in a single line, side profile, same scale, on a three-lane wet boulevard at dusk: the yellow wedge coupe (as MIAMI_YELLOW_CAR_01, no badges) leading, then the teal convertible, pink coupe, red hot-hatch, grey muscle coupe, emerald roadster, navy wagon, black sedan and Allison's car." [STYLE] [NEG]
 
 ## Environment plates (empty, 9:16)
 | ID | Prompt core |
