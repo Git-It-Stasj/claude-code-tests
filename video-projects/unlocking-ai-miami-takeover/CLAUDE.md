@@ -27,10 +27,16 @@
 - Before calling a post-built screen finished when a finger touches it, compare the composite with the raw clip side by side: fingertip crops at 2x zoom, at least 6 timestamps across the touch. A hue/saturation skin mask misses the pale, low-saturation nail, so the screen layer chops the fingertip off. Add bright, unsaturated pixels within ~12px of the skin blob to the mask, and keep the edge dilation at 3px or less, or the raw screen bleeds through around the finger. In Ep03 S09 this shipped twice and the user caught it both times.
 - Before animating a shot where one character must stay silent, check the keyframe's mouth. If they start with an open-mouth smile, the animation closes it in the first ~0.6s, which reads as talking. Measure mouth-band motion for the silent character too (`lipsync_check.py`). To fix it in post, hold a later closed-mouth frame with a feathered, phase-correlation-aligned patch. Don't re-generate. (Ep03 S06 Val)
 - Before submitting sync_so with `active_speaker_detection` coordinates, expect a queue of 10–20 minutes. Schedule a check-in with `send_later` instead of polling, and delete it once the job has been handled. (Ep03 S06 v3: completed after ~15 min.)
+- Before reviewing lip sync, find the face in one full-size frame and crop from there (a crop sheet of the mouth area every 1/6 s). Crops from fixed coordinates missed the mouth 3 times in Ep04 (S07 twice, S14 once, where he leans in) and had to be redone.
+- Before running ffmpeg on Grok clips, select the first video stream only (`-map 0:v:0`). Grok MP4s carry a second video stream, and `-map 0:v` failed on all 16 clips while building the Ep04 review reel.
+- Before overlaying still PNGs (title, captions, end card) on video in ffmpeg, give each one `-loop 1 -framerate 24 -t <total>`. Without it a PNG shows for only one frame: Ep04 v1 rendered with no title, captions or end card, and nothing reported an error.
+- Before sending a QA frame grab near the end of a clip, seek to at most duration − 0.12 s. A grab at 98% of the length returned no frame, and building the strip failed.
+- Before uploading a lip-sync audio file to Higgsfield, convert it to mp3. The upload slot is typed audio/mpeg even when the filename ends in .wav.
+- Before mixing a generated wind or ambience SFX, measure its energy below 200 Hz (`lowpass=f=200,volumedetect` against the full file) and high-pass it at about 400 Hz if the low end dominates. Two Mirelo wind files were mostly rumble below 200 Hz and read as "a train" (user-caught in Ep04 v2).
 
 ## Campaign decisions (user's calls)
 
-- Use only the user-supplied keyframes. Never generate or regenerate shot images; ask for them.
+- Use the user-supplied keyframes. Change a keyframe only when the user asks for that specific fix (Ep04: new S08 empty pipeline, S16 plate and lanes, S07 redraw, S05/S15/S15A edits). Prefer a local pixel fix. For a GPT Image edit, paste back only the changed area (a screen, a head, a wrist), so approved faces and composition stay exactly as they were.
 - 16:9 is a native re-shoot from user-supplied 16:9 keyframes (`keyframes/user/16x9/`). No AI reframe or blurred pillarbox; the user rejected both as "tacky" for the main YouTube asset. `manifests/*-16x9.json` inherits audio, captions and event from the 9:16 manifest via `"base"` and overrides only picture and layout.
 - No visible third-party logos (user's call, EP01 v8 / 16:9 v3). The Ferrari badge and Apple logos were painted out in post with `scripts/delogo_track.py` (`--badge` mode for round badges). In keyframe QA for new episodes, flag any logo before animating so it can be fixed in the image instead.
 - Voices are approved and fixed: Noelle = Sloane, Owner = Marcus, Rachel = Emily (IDs in `manifests/reference-assets.json`).
@@ -49,6 +55,13 @@
 - Never jump-cut between two near-identical keyframes (for example "desk" then "desk + notifications"). Merge them into one shot and add the new elements in post. The user asked for notification cards to pop in one at a time to build stress.
 - The ending must flow continuously into the drive-off. No static plate cutaway, and no zoom on a still where the car is frozen. Use the approved pattern: Minimax with first frame = plate close-up crop and last frame = the drive-off clip's first frame, played at about 2× (see `manifests/ep02-eva-executive-assistant.json`, shot 12M).
 - When cutting between two different user keyframes of the same scene (e.g. phone-in-hand frames S08 → S09, where the phone differs in size and position), never hard-cut. End the outgoing shot with a push-in that scales and translates the phone's centre onto the incoming shot's phone, then dissolve over 5 frames into the incoming shot's frame 0 (`screen_comp.py` `pushin` with `target`/`blend_to`). The user flagged the hard cut as a jump.
+- Voices: Marcus Vega (Ep04 owner) = Sterling `dc382508-c8bd-443c-8cb2-46e57b8d2e6f`; Stan = Kevin `f1373f24-3b96-433f-9a68-e595810ef608`. The "Marcus" preset is Ep01's shop owner; don't reuse it for a different owner.
+- Overhead driving shots (S01 style): the camera tracks the car. The car stays fixed in the centre and the street, palms and buildings scroll from bottom to top. Don't animate the car crossing a still frame (user-caught in Ep04 S01 v1).
+- The street is a 3-lane boulevard in every vehicle shot. Put the lane count ("exactly two dashed lane lines") and "car about one lane wide" in every vehicle prompt. Ep04 S16 came back at 3x car scale and then with 4 lanes (both user-caught).
+- Departure shots: start at street level square on the BBY TIGR plate, then crane up and back to overhead in one MiniMax take.
+- Noelle's look back as she leaves is a signature move. Hold it at least 1.2 s, then one smooth walk out with no stutter step (user-caught in Ep04 S15A). Do the hold-then-exit as a single MiniMax take, not Grok; add a freeze on the first frame in the edit if the look is shorter.
+- Comedy cutaways run 1 s each (Ep04 S08 empty pipeline, S09 tumbleweed). The music cuts to silence under the gag, with SFX only: crickets on the empty pipeline, then a light breeze with no rumble under the tumbleweed. A vulture screech read as a whistle and was replaced (user's call, Ep04 v3).
+- Each episode gets its own music track, generated to the final runtime (ElevenLabs Music v2.5, about 6 credits for 44 s). Don't stretch Ep01's 32 s track over a longer cut.
 
 ## Evergreen event swaps
 
@@ -77,6 +90,11 @@
 - In vehicle prompts, describe the car as it is in the keyframe and add "no spoiler, nothing added to the car". Grok added a rear wing halfway through one take.
 - With flux start/end-frame clips, trim the last ~0.5s before the jump to the end image (it showed as a motion spike at about 2.8s of 5s).
 - When estimating cost, price lip sync (sync_so) at about 3.5 credits per second of clip, not ~8 per shot. The 16:9 pilot came in at 96 credits against a ~75 estimate.
+- In keyframe QA, check every recurring character's hair, facial hair, watch and accessories across all frames before animating. Marcus's buzz cut (S15) and his watch (S15A) didn't match in Ep04, and the user caught both after the clips were made.
+- If a supplied keyframe is lower resolution or drawn differently from its sibling frames, upscaling isn't enough. Redraw it with an approved sibling (same character) as the style reference, then crop. Ep04 S07 was upscaled, still animated soft, and had to be redone.
+- Don't run Grok on screens with readable UI text or approved product-character art. Build those shots in post (glows lighting up in sequence plus a slow push-in). Grok rewrote "Pipeline" to "Prospect" and redrew Stan's face (Ep04 S12, self-caught).
+- When removing logos from keyframes, use a row-by-row fill for patterned areas (grilles, steering-wheel hubs). The default bilinear fill in `delogo_track.fill` smeared both. `fill()` changes the array in place and returns None.
+- Budget an extra ~40% over the first-pass estimate for 1–2 revision rounds after the first cut. Ep04 was estimated at ~225 credits and came in at ~370 (first pass 260, revisions 87 + 26).
 
 ## Token discipline
 
