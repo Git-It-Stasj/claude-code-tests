@@ -26,7 +26,12 @@
   "WALTER IMG_9111_front3q": "3233b1be-560a-4019-a99d-61ab4a8f4c39",
   "WALTER IMG_9112_side": "8643f6c8-737f-4606-818a-f00047ca98d0",
   "WALTER IMG_9114_front": "025e6f1c-f2f7-4985-84ef-6306faf7d289",
-  "WALTER IMG_9116_wheel": "8c68e856-1ad1-46b7-9d10-3faa58c24dda"
+  "WALTER IMG_9116_wheel": "8c68e856-1ad1-46b7-9d10-3faa58c24dda",
+  "LINDA IMG_9134_VANTAGE_wheel (paint+wheel only)": "ff80c82b-d2d1-4fc5-9f2c-55bc93b15a60",
+  "LINDA IMG_9132_front3q": "870400ba-4c32-4324-949e-9da289450b3d",
+  "LINDA IMG_9129_side": "79680ede-4e09-40cc-ad8f-a9e9d4b3a5d6",
+  "ALLISON IMG_9138_front3q": "cf991263-e1bc-4e11-ad68-fafb4407f94d",
+  "ALLISON IMG_9136_front3q_dark_wheels": "97fdac54-c25c-4f2d-bceb-ca1408c78594"
  },
  "vehicles": {
   "RACHEL_LAMBORGHINI": {
@@ -109,7 +114,7 @@
    "status": "APPROVED by director 2026-11-29"
   },
   "STAN_BUGATTI": {
-   "status": "pending director approval",
+   "status": "APPROVED by director 2026-11-29 (two-tone confirmed)",
    "spec": "Chiron, two-tone: sky blue front/doors + midnight-blue rear, polished silver C-line (director: 'sky blue pops'; directive said midnight blue), blue calipers, horseshoe grille without badge",
    "SIDE_L": {
     "file": "approved/STAN_BUGATTI_SIDE_L_R01.png",
@@ -133,33 +138,37 @@
    }
   },
   "PENNY_LOTUS": {
-   "status": "pending director approval",
-   "spec": "Emira, metallic emerald with yellow centre stripe (as photographed), black/machined 10-spoke, red calipers, no roundels or 'Clark Edition' decal",
+   "status": "pending director approval (all-emerald redo)",
+   "spec": "Emira, ALL metallic emerald (director 2026-11-29: no yellow stripe), black/machined 10-spoke, red calipers",
    "SIDE_L": {
-    "file": "approved/PENNY_LOTUS_SIDE_L_R02.png",
-    "job": "55e5549f-4cdb-44de-914c-679c6ba7cbd4",
-    "qa": "PASS (R02)"
+    "file": "approved/PENNY_LOTUS_SIDE_L_R03.png",
+    "job": "a8b06474-4d19-4035-9823-ce29c25fab2c",
+    "qa": "PASS"
    },
    "FRONT3Q_L": {
-    "file": "approved/PENNY_LOTUS_FRONT3Q_L_R01.png",
-    "job": "a9abbd63-3c42-47df-91aa-c1c0b71fdc47",
+    "file": "approved/PENNY_LOTUS_FRONT3Q_L_R02.png",
+    "job": "344d87d8-5386-4d47-91c7-38d627d27ded",
     "qa": "PASS"
    },
    "WHEEL_FL": {
-    "file": "approved/PENNY_LOTUS_WHEEL_FL_R01.png",
-    "job": "cddbf1db-b4c6-440c-bcd9-712d2acc7dda",
+    "file": "approved/PENNY_LOTUS_WHEEL_FL_R02.png",
+    "job": "5b930b72-bc8d-49fc-8304-54a3905623e4",
     "qa": "PASS"
    },
    "DOOR_OPEN_L": {
-    "file": "approved/PENNY_LOTUS_DOOR_OPEN_L_R01.png",
-    "job": "fbc96f2e-6783-4561-b610-377c6dbd0e96",
-    "qa": "PASS: red leather"
+    "file": "approved/PENNY_LOTUS_DOOR_OPEN_L_R02.png",
+    "job": "384cc140-7d29-4c88-80a6-65ceb0f96d48",
+    "qa": "PASS"
    },
    "retired": [
     {
      "file": "approved/retired/PENNY_LOTUS_SIDE_L_R01.png",
      "job": "c04d8391-b5cb-4ec0-89b3-34e278871277",
      "reason": "took Rachel's Huracan body from the style reference; reads as a green Huracan, not an Emira"
+    },
+    {
+     "files": "approved/retired/*_STRIPE.png",
+     "reason": "director switched to all emerald"
     }
    ]
   },
@@ -185,6 +194,61 @@
     "file": "approved/WALTER_PORSCHE_DOOR_OPEN_L_R01.png",
     "job": "4724c172-8d26-4610-a28e-767c09f66f46",
     "qa": "PASS: bucket seat, red cage bar"
+   }
+  },
+  "LINDA_ASTONMARTIN": {
+   "status": "pending director approval",
+   "spec": "DBS Superleggera body (photos 3-6); deep aubergine metallic and two-tone Y-spoke wheels taken from photos 1-2, which are a Vantage (paint/wheel only); no winged badge or scripts; swan-wing doors",
+   "SIDE_L": {
+    "file": "approved/LINDA_ASTONMARTIN_SIDE_L_R01.png",
+    "job": "59af6d10-247b-44b2-a63c-fa468f2c1f81",
+    "qa": "PASS"
+   },
+   "FRONT3Q_L": {
+    "file": "approved/LINDA_ASTONMARTIN_FRONT3Q_L_R01.png",
+    "job": "0729a488-c759-4d1a-8543-b007b03b632e",
+    "qa": "PASS"
+   },
+   "WHEEL_FL": {
+    "file": "approved/LINDA_ASTONMARTIN_WHEEL_FL_R01.png",
+    "job": "d95189d6-88c0-46f7-95b7-c11ca222c03a",
+    "qa": "PASS"
+   },
+   "DOOR_OPEN_L": {
+    "file": "approved/LINDA_ASTONMARTIN_DOOR_OPEN_L_R02.png",
+    "job": "7f7d9ae4-71e6-4b3a-ab23-7ec1bf3f0a34",
+    "qa": "SOFT PASS: swan-wing door forward with a slight upward tilt; door panel reads a little flat"
+   },
+   "retired": [
+    {
+     "file": "approved/retired/LINDA_ASTONMARTIN_DOOR_OPEN_L_R01.png",
+     "job": "9d313ebc-931c-4a01-9b77-047efd62a5be",
+     "reason": "door rose steeply like a scissor door; the DBS swan-wing tilts only ~10 degrees"
+    }
+   ]
+  },
+  "ALLISON_FERRARI": {
+   "status": "pending director approval",
+   "spec": "STOCK 812 Superfast (photos 8, 10; photos 7 and 11 are a Novitec N-Largo widebody with a rear wing, not used for shape), deep ruby red (directive), polished silver 5 double-spoke, red calipers, no prancing horses or shields",
+   "SIDE_L": {
+    "file": "approved/ALLISON_FERRARI_SIDE_L_R01.png",
+    "job": "f88329cc-ae9d-42b9-8b5f-11504b94ae65",
+    "qa": "PASS"
+   },
+   "FRONT3Q_L": {
+    "file": "approved/ALLISON_FERRARI_FRONT3Q_L_R01.png",
+    "job": "735a8ebb-3f4a-4edd-baa2-93d14b8d63c9",
+    "qa": "PASS"
+   },
+   "WHEEL_FL": {
+    "file": "approved/ALLISON_FERRARI_WHEEL_FL_R01.png",
+    "job": "41ca2841-bbc5-44ca-bf54-966e6d0662a7",
+    "qa": "PASS"
+   },
+   "DOOR_OPEN_L": {
+    "file": "approved/ALLISON_FERRARI_DOOR_OPEN_L_R01.png",
+    "job": "33187afe-510d-4cf0-8995-f7e8100bdc79",
+    "qa": "PASS"
    }
   }
  },
