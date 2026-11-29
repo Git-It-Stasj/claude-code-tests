@@ -186,9 +186,10 @@
     {
       "id": "14",
       "beat": "Santiago's reaction",
-      "keyframe": "NEEDS DECISION: S16_santiago_payoff.png or S12B_contract_analysis.png",
+      "keyframe": "S12B_contract_analysis.png (user pick: chin-on-hand)",
       "model": "grok_video_v15",
-      "dur_s": 2
+      "dur_s": 2,
+      "motion": "Santiago's eyebrows rise as he reads the monitor, curiosity turns to an impressed smile, slight nod; Noelle watches him with a knowing smile. Monitor text held still."
     },
     {
       "id": "15",
@@ -214,7 +215,7 @@
       "dialogue": {
         "speaker": "SANTIAGO",
         "voice": "Bram",
-        "text": "NEEDS LINE"
+        "text": "PENDING: user choosing from drafted options"
       },
       "lipsync": true,
       "flags": [
@@ -271,5 +272,5 @@
   "superseded": [
     "keyframes/superseded/S13_monitor_closeup_3x4_items_for_review.png (3:4; replaced by 9:16 S13A_contract_analysis_closeup.png)"
   ],
-  "status": "awaiting: shot 14 keyframe, shot 16 line, credit approval"
+  "status": "awaiting: shot 16 line choice, credit approval"
 }
