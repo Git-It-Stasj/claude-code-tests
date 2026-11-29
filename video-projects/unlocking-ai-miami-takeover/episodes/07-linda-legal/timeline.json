@@ -3,8 +3,9 @@
   {
    "id": "01",
    "file": "episodes/07-linda-legal/clips/v/S01.mp4",
-   "in": 1.5,
-   "dur": 3.0
+   "in": 0.6,
+   "dur": 4.8,
+   "speed": 1.65
   },
   {
    "id": "02",
@@ -20,15 +21,15 @@
   },
   {
    "id": "04",
-   "file": "episodes/07-linda-legal/clips/v/S04.mp4",
+   "file": "episodes/07-linda-legal/clips/v/S04_wan.mp4",
    "in": 0,
-   "dur": 1.7
+   "dur": 1.9
   },
   {
    "id": "05",
-   "file": "episodes/07-linda-legal/clips/v/S05.mp4",
+   "file": "episodes/07-linda-legal/clips/v/S05_wan.mp4",
    "in": 0,
-   "dur": 2.5
+   "dur": 2.6
   },
   {
    "id": "06",
@@ -38,45 +39,39 @@
   },
   {
    "id": "07",
-   "file": "episodes/07-linda-legal/clips/v/S07_lipsync.mp4",
+   "file": "episodes/07-linda-legal/clips/v/S07_wan.mp4",
    "in": 0,
    "dur": 2.8
   },
   {
    "id": "08",
-   "file": "episodes/07-linda-legal/clips/v/S08.mp4",
+   "file": "episodes/07-linda-legal/clips/v/S08_wan.mp4",
    "in": 0,
-   "dur": 2.04
+   "dur": 2.6
   },
   {
    "id": "09",
    "file": "episodes/07-linda-legal/clips/v/S09.mp4",
    "in": 0,
-   "dur": 1.4
+   "dur": 2.0
   },
   {
    "id": "10",
    "file": "episodes/07-linda-legal/clips/v/S10.mp4",
    "in": 0,
-   "dur": 1.5
+   "dur": 2.04
   },
   {
    "id": "12",
-   "file": "episodes/07-linda-legal/clips/v/S12_post.mp4",
+   "file": "episodes/07-linda-legal/clips/v/S12_review.mp4",
    "in": 0,
-   "dur": 2.0
+   "dur": 4.5
   },
   {
    "id": "13",
    "file": "episodes/07-linda-legal/clips/v/S13_post.mp4",
    "in": 0,
-   "dur": 2.3
-  },
-  {
-   "id": "14",
-   "file": "episodes/07-linda-legal/clips/v/S14.mp4",
-   "in": 0,
-   "dur": 1.5
+   "dur": 2.5
   },
   {
    "id": "15",
@@ -86,15 +81,15 @@
   },
   {
    "id": "16",
-   "file": "episodes/07-linda-legal/clips/v/S16.mp4",
+   "file": "episodes/07-linda-legal/clips/v/S16_wan.mp4",
    "in": 0,
-   "dur": 2.9
+   "dur": 2.95
   },
   {
    "id": "17",
-   "file": "episodes/07-linda-legal/clips/v/S17.mp4",
+   "file": "episodes/07-linda-legal/clips/v/S17_wan.mp4",
    "in": 0,
-   "dur": 2.4
+   "dur": 2.95
   },
   {
    "id": "18",
@@ -112,7 +107,7 @@
    "id": "20",
    "file": "episodes/07-linda-legal/clips/v/S20.mp4",
    "in": 0.5,
-   "dur": 4.5
+   "dur": 5.4
   }
  ],
  "dialogue": [
@@ -124,7 +119,7 @@
   {
    "shot": "05",
    "file": "audio/voices/ep07/L05_noelle_fineprint.mp3",
-   "at": 0.15
+   "at": 0.2
   },
   {
    "shot": "06",
@@ -133,13 +128,28 @@
   },
   {
    "shot": "07",
-   "file": "audio/voices/ep07/L07_noelle_wholeteam.mp3",
-   "at": 0.08
+   "file": "audio/voices/ep07/L07a_noelle_wholeteam.wav",
+   "at": 0.2
   },
   {
    "shot": "08",
-   "file": "audio/voices/ep07/L08_noelle_linda.mp3",
-   "at": 0.0
+   "file": "audio/voices/ep07/L08b_noelle_linda.wav",
+   "at": 0.15
+  },
+  {
+   "shot": "09",
+   "file": "audio/voices/candidates/linda/reads/Vera_L1.wav",
+   "at": 0.6
+  },
+  {
+   "shot": "12",
+   "file": "audio/voices/candidates/linda/reads/Vera_L2.wav",
+   "at": 0.1
+  },
+  {
+   "shot": "13",
+   "file": "audio/voices/candidates/linda/reads/Vera_L3.wav",
+   "at": 0.15
   },
   {
    "shot": "15",
@@ -149,12 +159,17 @@
   {
    "shot": "16",
    "file": "audio/voices/ep07/L16_santiago_lessfineprint.mp3",
-   "at": 0.1
+   "at": 0.2
   },
   {
    "shot": "17",
-   "file": "audio/voices/events/evergreen/L6b.mp3",
+   "file": "audio/voices/ep07/L17_noelle_invited.mp3",
    "at": 0.2
+  },
+  {
+   "shot": "18",
+   "file": "audio/voices/events/evergreen/L6b.mp3",
+   "at": 0.1
   }
  ],
  "captions": [
@@ -166,7 +181,7 @@
   },
   {
    "shot": "05",
-   "at": 0.15,
+   "at": 0.2,
    "dur": 2.27,
    "text": "That's a lot of fine print."
   },
@@ -178,15 +193,33 @@
   },
   {
    "shot": "07",
-   "at": 0.08,
-   "dur": 2.69,
-   "text": "Actually, I know a whole team."
+   "at": 0.2,
+   "dur": 2.3,
+   "text": "Actually... I know a whole team."
   },
   {
    "shot": "08",
-   "at": 0.0,
-   "dur": 2.04,
+   "at": 0.15,
+   "dur": 1.6,
    "text": "But let's start with Linda."
+  },
+  {
+   "shot": "09",
+   "at": 0.6,
+   "dur": 3.25,
+   "text": "Hi, I'm Linda, your AI legal assistant."
+  },
+  {
+   "shot": "12",
+   "at": 0.1,
+   "dur": 4.27,
+   "text": "I've reviewed your client agreement and flagged the items worth a closer look."
+  },
+  {
+   "shot": "13",
+   "at": 0.15,
+   "dur": 2.18,
+   "text": "Here it is, in plain English."
   },
   {
    "shot": "15",
@@ -196,13 +229,19 @@
   },
   {
    "shot": "16",
-   "at": 0.1,
+   "at": 0.2,
    "dur": 2.77,
    "text": "Less fine print, more party."
   },
   {
    "shot": "17",
    "at": 0.2,
+   "dur": 2.69,
+   "text": "And Santiago? You're invited."
+  },
+  {
+   "shot": "18",
+   "at": 0.1,
    "dur": 4.05,
    "text": "Unlocking AI Challenge. Grab your seat at the link."
   }
@@ -211,10 +250,10 @@
   {
    "shot": "01",
    "file": "audio/sfx/ep07/car_arrive.mp3",
-   "src_in": 6.0,
-   "dur": 3.4,
+   "src_in": 2.0,
+   "dur": 5.2,
    "at": 0,
-   "gain_db": -4,
+   "gain_db": -5,
    "fade_out": 0.8
   },
   {
@@ -231,34 +270,63 @@
    "shot": "12",
    "file": "audio/sfx/ep07/ui_chime.mp3",
    "src_in": 0,
-   "dur": 1.5,
-   "at": 0.05,
-   "gain_db": -8
+   "dur": 0.7,
+   "at": 0.75,
+   "gain_db": -12,
+   "fade_out": 0.3
+  },
+  {
+   "shot": "12",
+   "file": "audio/sfx/ep07/ui_chime.mp3",
+   "src_in": 0,
+   "dur": 0.7,
+   "at": 1.45,
+   "gain_db": -12,
+   "fade_out": 0.3
+  },
+  {
+   "shot": "12",
+   "file": "audio/sfx/ep07/ui_chime.mp3",
+   "src_in": 0,
+   "dur": 0.7,
+   "at": 2.15,
+   "gain_db": -12,
+   "fade_out": 0.3
+  },
+  {
+   "shot": "12",
+   "file": "audio/sfx/ep07/ui_chime.mp3",
+   "src_in": 0,
+   "dur": 0.7,
+   "at": 2.6,
+   "gain_db": -9,
+   "fade_out": 0.3
   },
   {
    "shot": "13",
    "file": "audio/sfx/ep07/ui_chime.mp3",
    "src_in": 0,
-   "dur": 1.5,
+   "dur": 0.7,
    "at": 0.05,
-   "gain_db": -11
+   "gain_db": -12,
+   "fade_out": 0.3
   },
   {
    "shot": "20",
    "file": "audio/sfx/ep07/car_driveaway.mp3",
    "src_in": 2.6,
-   "dur": 5.0,
+   "dur": 5.4,
    "at": 0,
    "gain_db": -2,
    "fade_out": 2.2
   }
  ],
  "music": {
-  "file": "audio/music/ep07_linda_bed.mp3",
+  "file": "audio/music/ep07_linda_bed_v2.mp3",
   "gain_db": -10,
-  "end_at": 43.0,
-  "fade_out": 2.0,
-  "start_at": 2.5
+  "start_at": 0,
+  "end_at": 52.0,
+  "fade_out": 0.3
  },
  "title_t": [
   0.3,
@@ -267,12 +335,11 @@
  "linda_lt": {
   "shot": "10",
   "at": 0.0,
-  "dur": 2.6
+  "dur": 2.0
  },
- "register": {
+ "endcard": {
   "shot": "20",
-  "at": 0.6,
-  "y": 1650,
-  "text": "REGISTER: stan.store/noelleai/unlockingai"
+  "at": 0.4,
+  "event": "events/evergreen.json"
  }
 }

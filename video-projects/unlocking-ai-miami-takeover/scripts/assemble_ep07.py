@@ -35,7 +35,7 @@ def main(out):
     for s in tl["shots"]:
         starts[s["id"]] = t
         seg = os.path.join(work, f"seg_{s['id']}.mp4")
-        vf = (f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},setsar=1,fps={FPS},"
+        vf = (f"setpts=(PTS-STARTPTS)/{s.get('speed', 1)},scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},setsar=1,fps={FPS},"
               f"trim=0:{s['dur']},setpts=PTS-STARTPTS")
         run(["ffmpeg", "-v", "error", "-y", "-ss", str(s.get("in", 0)), "-i", P(s["file"]), "-an", "-vf", vf,
              "-c:v", "libx264", "-crf", "15", "-pix_fmt", "yuv420p", seg])
@@ -98,7 +98,14 @@ def main(out):
     for i, c in enumerate(tl["captions"]):
         f = os.path.join(work, f"cap{i}.png"); bo.caption(c["text"], f)
         a = starts[c["shot"]] + c["at"]; ov.append((f, a, a + c["dur"]))
-    if tl.get("register"):
+    if tl.get("endcard"):  # series end card (Unlocking AI Challenge) from the event pack
+        e = tl["endcard"]; ev = json.load(open(P(e["event"])))["end_card"]
+        m = {"end_card": {"lines": ["UNLOCKING AI CHALLENGE", "BUILD AN AI-AMPLIFIED BUSINESS", ev.get("event_line"),
+                                    ev.get("date_line"), ev.get("time_line"), ev.get("format_line")],
+                          "registration": ev["registration"], **({"promo": ev["promo"]} if ev.get("promo") else {})}}
+        f = os.path.join(work, "endcard.png"); bo.endcard(m, f)
+        a = starts[e["shot"]] + e["at"]; ov.append((f, a, total))
+    elif tl.get("register"):
         r = tl["register"]; f = os.path.join(work, "register.png")
         from PIL import Image
         img = Image.new("RGBA", (W, H), (0, 0, 0, 0))
