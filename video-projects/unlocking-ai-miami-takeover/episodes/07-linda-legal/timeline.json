@@ -1,0 +1,367 @@
+{
+ "shots": [
+  {
+   "id": "01",
+   "file": "episodes/07-linda-legal/clips/v/S01.mp4",
+   "in": 0.6,
+   "dur": 4.8,
+   "speed": 1.65
+  },
+  {
+   "id": "02",
+   "file": "episodes/07-linda-legal/clips/v/S02_clean.mp4",
+   "in": 0.4,
+   "dur": 1.8
+  },
+  {
+   "id": "03",
+   "file": "episodes/07-linda-legal/clips/v/S03.mp4",
+   "in": 0,
+   "dur": 2.2
+  },
+  {
+   "id": "04",
+   "file": "episodes/07-linda-legal/clips/v/S04_ls.mp4",
+   "in": 0,
+   "dur": 1.9
+  },
+  {
+   "id": "05",
+   "file": "episodes/07-linda-legal/clips/v/S05_ls.mp4",
+   "in": 0,
+   "dur": 2.6
+  },
+  {
+   "id": "06",
+   "file": "episodes/07-linda-legal/clips/v/S06_lipsync.mp4",
+   "in": 0,
+   "dur": 2.75
+  },
+  {
+   "id": "07",
+   "file": "episodes/07-linda-legal/clips/v/S07_ls.mp4",
+   "in": 0,
+   "dur": 2.8
+  },
+  {
+   "id": "09",
+   "file": "episodes/07-linda-legal/clips/v/S09_ls.mp4",
+   "in": 0,
+   "dur": 2.0
+  },
+  {
+   "id": "10",
+   "file": "episodes/07-linda-legal/clips/v/S10.mp4",
+   "in": 0,
+   "dur": 2.04
+  },
+  {
+   "id": "12",
+   "file": "episodes/07-linda-legal/clips/v/S12_review.mp4",
+   "in": 0,
+   "dur": 6.1
+  },
+  {
+   "id": "13",
+   "file": "episodes/07-linda-legal/clips/v/S13_plain.mp4",
+   "in": 0,
+   "dur": 3.4
+  },
+  {
+   "id": "15",
+   "file": "episodes/07-linda-legal/clips/v/S15_lipsync.mp4",
+   "in": 0,
+   "dur": 4.25
+  },
+  {
+   "id": "16",
+   "file": "episodes/07-linda-legal/clips/v/S16_ls.mp4",
+   "in": 0,
+   "dur": 2.95
+  },
+  {
+   "id": "17",
+   "file": "episodes/07-linda-legal/clips/v/S17_ls.mp4",
+   "in": 0,
+   "dur": 2.95
+  },
+  {
+   "id": "18",
+   "file": "episodes/07-linda-legal/clips/v/S18.mp4",
+   "in": 0,
+   "dur": 1.8
+  },
+  {
+   "id": "19",
+   "file": "episodes/07-linda-legal/clips/v/S19.mp4",
+   "in": 0,
+   "dur": 2.2
+  },
+  {
+   "id": "20",
+   "file": "episodes/07-linda-legal/clips/v/S20.mp4",
+   "in": 0.5,
+   "dur": 5.5
+  }
+ ],
+ "dialogue": [
+  {
+   "shot": "04",
+   "file": "audio/voices/ep07/L04_santiago_welcome.mp3",
+   "at": 0.2
+  },
+  {
+   "shot": "05",
+   "file": "audio/voices/ep07/L05_noelle_fineprint.mp3",
+   "at": 0.2
+  },
+  {
+   "shot": "06",
+   "file": "audio/voices/ep07/L06_santiago_letmeguess.mp3",
+   "at": 0.1
+  },
+  {
+   "shot": "07",
+   "file": "audio/voices/ep07/L07a_noelle_wholeteam.wav",
+   "at": 0.2
+  },
+  {
+   "shot": "09",
+   "file": "audio/voices/ep07/L08b_noelle_linda.wav",
+   "at": 0.15
+  },
+  {
+   "shot": "10",
+   "file": "audio/voices/candidates/linda/reads/Soraya_L1.wav",
+   "at": 0.1
+  },
+  {
+   "shot": "12",
+   "file": "audio/voices/candidates/linda/reads/Soraya_L2.wav",
+   "at": 1.75
+  },
+  {
+   "shot": "13",
+   "file": "audio/voices/candidates/linda/reads/Soraya_L3.wav",
+   "at": 0.15
+  },
+  {
+   "shot": "15",
+   "file": "audio/voices/ep07/L15_noelle_attorney.mp3",
+   "at": 0.15
+  },
+  {
+   "shot": "16",
+   "file": "audio/voices/ep07/L16_santiago_lessfineprint.mp3",
+   "at": 0.2
+  },
+  {
+   "shot": "17",
+   "file": "audio/voices/ep07/L17_noelle_invited.mp3",
+   "at": 0.2
+  },
+  {
+   "shot": "18",
+   "file": "audio/voices/events/evergreen/L6b.mp3",
+   "at": 0.1
+  }
+ ],
+ "captions": [
+  {
+   "shot": "04",
+   "at": 0.2,
+   "dur": 1.31,
+   "text": "Welcome to the party."
+  },
+  {
+   "shot": "05",
+   "at": 0.2,
+   "dur": 2.27,
+   "text": "That's a lot of fine print."
+  },
+  {
+   "shot": "06",
+   "at": 0.1,
+   "dur": 2.59,
+   "text": "Let me guess... you know a guy?"
+  },
+  {
+   "shot": "07",
+   "at": 0.2,
+   "dur": 2.3,
+   "text": "Actually... I know a whole team."
+  },
+  {
+   "shot": "09",
+   "at": 0.15,
+   "dur": 1.6,
+   "text": "But let's start with Linda."
+  },
+  {
+   "shot": "10",
+   "at": 0.1,
+   "dur": 3.5,
+   "text": "Hi, I'm Linda, your AI legal assistant."
+  },
+  {
+   "shot": "12",
+   "at": 1.75,
+   "dur": 4.22,
+   "text": "I've reviewed your client agreement and flagged the items worth a closer look."
+  },
+  {
+   "shot": "13",
+   "at": 0.15,
+   "dur": 2.16,
+   "text": "Here it is, in plain English."
+  },
+  {
+   "shot": "15",
+   "at": 0.15,
+   "dur": 4.05,
+   "text": "Important legal matters should be reviewed by a qualified attorney."
+  },
+  {
+   "shot": "16",
+   "at": 0.2,
+   "dur": 2.77,
+   "text": "Less fine print, more party."
+  },
+  {
+   "shot": "17",
+   "at": 0.2,
+   "dur": 2.69,
+   "text": "And Santiago? You're invited."
+  },
+  {
+   "shot": "18",
+   "at": 0.1,
+   "dur": 4.05,
+   "text": "Unlocking AI Challenge. Grab your seat at the link."
+  }
+ ],
+ "sfx": [
+  {
+   "shot": "01",
+   "file": "audio/sfx/ep07/car_arrive.mp3",
+   "src_in": 2.0,
+   "dur": 5.2,
+   "at": 0,
+   "gain_db": -5,
+   "fade_out": 0.8
+  },
+  {
+   "shot": "02",
+   "file": "audio/sfx/ep07/office_amb.mp3",
+   "src_in": 2.0,
+   "dur": 38.0,
+   "at": 0,
+   "gain_db": -14,
+   "fade_in": 0.4,
+   "fade_out": 0.6
+  },
+  {
+   "shot": "20",
+   "file": "audio/sfx/ep07/car_driveaway.mp3",
+   "src_in": 2.6,
+   "dur": 5.5,
+   "at": 0,
+   "gain_db": -2,
+   "fade_out": 2.2
+  },
+  {
+   "shot": "12",
+   "file": "audio/sfx/ep07/ui_chime.mp3",
+   "src_in": 0,
+   "dur": 0.7,
+   "at": 2.1,
+   "gain_db": -12,
+   "fade_out": 0.3
+  },
+  {
+   "shot": "12",
+   "file": "audio/sfx/ep07/ui_chime.mp3",
+   "src_in": 0,
+   "dur": 0.7,
+   "at": 3.1,
+   "gain_db": -12,
+   "fade_out": 0.3
+  },
+  {
+   "shot": "12",
+   "file": "audio/sfx/ep07/ui_chime.mp3",
+   "src_in": 0,
+   "dur": 0.7,
+   "at": 4.1,
+   "gain_db": -12,
+   "fade_out": 0.3
+  },
+  {
+   "shot": "12",
+   "file": "audio/sfx/ep07/ui_chime.mp3",
+   "src_in": 0,
+   "dur": 0.7,
+   "at": 4.55,
+   "gain_db": -9,
+   "fade_out": 0.3
+  },
+  {
+   "shot": "13",
+   "file": "audio/sfx/ep07/ui_chime.mp3",
+   "src_in": 0,
+   "dur": 0.7,
+   "at": 0.3,
+   "gain_db": -13,
+   "fade_out": 0.3
+  },
+  {
+   "shot": "13",
+   "file": "audio/sfx/ep07/ui_chime.mp3",
+   "src_in": 0,
+   "dur": 0.7,
+   "at": 0.95,
+   "gain_db": -13,
+   "fade_out": 0.3
+  },
+  {
+   "shot": "13",
+   "file": "audio/sfx/ep07/ui_chime.mp3",
+   "src_in": 0,
+   "dur": 0.7,
+   "at": 1.6,
+   "gain_db": -13,
+   "fade_out": 0.3
+  },
+  {
+   "shot": "13",
+   "file": "audio/sfx/ep07/ui_chime.mp3",
+   "src_in": 0,
+   "dur": 0.7,
+   "at": 2.25,
+   "gain_db": -13,
+   "fade_out": 0.3
+  }
+ ],
+ "music": {
+  "file": "audio/music/ep07_linda_bed_v2.mp3",
+  "gain_db": -10,
+  "start_at": 0,
+  "end_at": 52.0,
+  "fade_out": 0.3
+ },
+ "title_t": [
+  0.3,
+  2.1
+ ],
+ "linda_lt": {
+  "shot": "10",
+  "at": 0.0,
+  "dur": 2.0
+ },
+ "endcard": {
+  "shot": "20",
+  "at": 0.4,
+  "event": "events/evergreen.json",
+  "promo": false
+ }
+}

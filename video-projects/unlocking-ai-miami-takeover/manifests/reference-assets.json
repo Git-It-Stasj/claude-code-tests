@@ -216,6 +216,15 @@
    "similarity_boost": 0.8,
    "status": "approved (EP05 AI employee Penny)"
   },
-  "EVA_VOICE_NOTE": "Imogen (3811e986-0891-47cf-a1f5-78a1d62a547a) is Eva's voice (EP02). Do not reuse for another character."
+  "EVA_VOICE_NOTE": "Imogen (3811e986-0891-47cf-a1f5-78a1d62a547a) is Eva's voice (EP02). Do not reuse for another character.",
+  "SANTIAGO_VOICE": {
+   "provider": "ElevenLabs v4 via Higgsfield",
+   "model": "elevenlabs_v4",
+   "voice_type": "preset",
+   "voice_id": "549ff70a-3ee7-4f04-a4d9-89a24fab7709",
+   "preset_name": "Bram",
+   "status": "approved (user pick, Ep07, 2026-11-29)",
+   "audition": "audio/voices/candidates/santiago/shortlist/S08_Bram.mp3"
+  }
  }
 }

@@ -39,6 +39,12 @@
 - If MiniMax returns `nsfw` on a keyframe, switch to Grok rather than rewording. The EP06 SH10A frame was rejected twice with different prompts (no charge), and Grok accepted it on the first try.
 - Before compositing a grabCut cutout, render the mask over solid green and check the cabin/glass, the wheels and stray background. grabCut is not stable between runs: a re-run dropped the dark glass and Noelle, making the hardtop read as a convertible. Add an explicit polygon for dark glass and fill the silhouette.
 - Before thresholding colours (plate, sky, glass), sample the real HSV values of the target region first. The plate detector failed twice on an assumed "white, low saturation" plate that was actually S≈100 under sunset light.
+- Before animating any talking shot, plan two steps: a short image-to-video base clip, then `sync_so` with the recorded line padded to the slot length. Don't use `grok_video_v15` `audio_references`: it failed 3 times in a row with a generic error. Don't ship a Wan 2.7 audio-driven clip without sync_so on top: Wan held one open-mouth shape and the user said the sync was "off" on 5 of 6 shots.
+- Before submitting a shot, look up its keyframe filename in the manifest's `shots[].keyframe`, then its media ID in `hf_media_ids.json`. That file is keyed by keyframe filename, not shot number (EP07_S04.png is the shot-02 frame). Going by shot number once animated the wrong frame and wasted a paid job.
+- Before a MiniMax start+end-frame take, compare the road or floor layout of the two frames. If the path between them would cross a sidewalk, wall or furniture, fix the start frame (with the user's approval) before rendering. The cafe-patio frame made the car drive across the sidewalk. A dissolve cut around it was rejected as a visible jump. Only a frame with continuous road fixed it.
+- Before quoting an image edit, run `estimate_image_cost` with the exact model, resolution and quality. A 2K gpt_image_2_6 edit was quoted at 1-2 credits and cost about 15.
+- Before using a Wan 2.7 clip, keep the usable part to about 3s and trim the final frame. A 5s take swung the camera and walked the character out after about 3s, and Wan clips end on a black frame.
+- Before running sync_so on a frame with two visible faces, pass `active_speaker_detection` with frame 0 and the speaker's mouth coordinates. That worked on S09 (Noelle beside Santiago) and S16. With one face, keep default detection.
 
 ## Campaign decisions (user's calls)
 
@@ -50,6 +56,7 @@
 - Sonny's face stays hidden in person; his face on the app avatar is intentional (director, Ep03).
 - Voices (Ep02): Exec = Gia (`530df032-c311-483b-a750-cb3c9e1bcdfd`, stab 0.4), Eva = Imogen (`3811e986-0891-47cf-a1f5-78a1d62a547a`, stab 0.6, laptop `device_eq`). New supporting characters and employees still get 3 candidate samples before use.
 - Voices are approved and fixed: Noelle = Sloane, Owner = Marcus, Rachel = Emily, EP05 Penny = Tamsin, Eva (EP02) = Imogen (never reuse it), EP05 owner Mimi = Zoe with the `_fast` post-process (+12% speed, ~+1 semitone; IDs and filter in `manifests/reference-assets.json`).
+- Voices are approved and fixed: Noelle = Sloane, Owner = Marcus, Rachel = Emily, Santiago (Ep07) = Bram (IDs in `manifests/reference-assets.json`).
 - In Ep01, Noelle is voiceover after shot 10: no lip sync or mouth animation from there on. Lip sync only shots where the speaker is on screen.
 - BBY TIGR is a recurring plate detail.
 - Registration: https://stan.store/noelleai/unlockingai. The link sits low in frame, under the car.
@@ -71,6 +78,11 @@
 - Each episode gets its own music track, generated to the final runtime (ElevenLabs Music v2.5, about 6 credits for 44 s). Don't stretch Ep01's 32 s track over a longer cut.
 - Exception to "never generate shot images": for parallax rigs the user approved generated background plates in their own words (EP06 S01: a Delgado clean plate plus 4 invented storefronts with no real brands, about 10 credits). Each new plate still needs that kind of explicit approval.
 - In vehicle and character prompts, restate the keyframe pose and accessories as constraints, e.g. "arms stay crossed, hands never go near the monitor", "dark opaque sunglasses, never clear, stays in profile". Grok uncrossed Vic's arms through the screen and swapped Noelle's sunglasses for clear glasses (both user-caught). For holds, MiniMax with the same frame as start and end kept the pose.
+- Linda (Ep07) = Soraya (`5c1d2f7f-cdb4-5b1d-bca9-156439e3275e`, elevenlabs_v4 preset).
+- Monitor close-ups: show "highlight" by brightening the card itself in sequence. No outline rectangles; the user rejected the drawn box on the Plain-English summary.
+- Ep07 end card: the Unlocking AI Challenge lines plus the register link, with no "Use Code" promo line.
+- Opening and closing car shots must play as one continuous take. No dissolve or jump cut inside the move.
+- Record each keyframe's origin in the episode manifest (user-supplied, painted in post, or model-edited with approval). When the user asked where the chase frame came from, the answer had to be dug out of history.
 
 ## Evergreen event swaps
 

@@ -1,0 +1,294 @@
+{
+  "episode": 7,
+  "title": "LINDA: THE CONTRACT SITUATION",
+  "version": "draft-2 (user direction 2026-11-29: logos painted out; new lines for shots 04-06)",
+  "featured_ai_employee": "Linda, AI Legal Assistant (desktop monitor interface only)",
+  "characters": [
+    "NOELLE_01",
+    "SHOP_OWNER_07 Santiago Vega (VEGA LIVE)",
+    "LINDA (monitor avatar)"
+  ],
+  "duration_target_s": 38,
+  "episode_dir": "episodes/07-linda-legal",
+  "keyframe_source": "episodes/07-linda-legal/keyframes/user (user-supplied 2026-11-29; originals untouched)",
+  "scope_exclusions": [
+    "Magnificent Seven",
+    "Marblism ensemble poster",
+    "original Shot 20 grand reveal",
+    "other AI employees"
+  ],
+  "license_plate": "FLORIDA / BBY TIGR",
+  "video_model": {
+    "animated_shots": {
+      "model": "grok_video_v15",
+      "resolution": "720p",
+      "cost_per_s": 4.5,
+      "clip_s": "2-3",
+      "why": "user prefers the non-smooth Grok look of Ep01/Ep02"
+    },
+    "continuous_takes": {
+      "model": "minimax_h3",
+      "duration_s": 10,
+      "cost": 20,
+      "shots": [
+        "01",
+        "20"
+      ]
+    },
+    "lipsync_shots": {
+      "model": "wan2_7",
+      "cost_per_3s": 4.5,
+      "why": "grok audio_references failed 3x (refunded); Wan takes start_image + audio_references"
+    }
+  },
+  "lipsync": {
+    "model": "sync_so",
+    "cost_per_s": 3.6,
+    "rule": "speaking portion only; default face detection"
+  },
+  "voices": {
+    "NOELLE": "Sloane (b57b22a0-f287-405b-bc82-6f08f5e6bb1f)",
+    "SANTIAGO": "Bram (549ff70a-3ee7-4f04-a4d9-89a24fab7709)",
+    "LINDA": "Soraya (5c1d2f7f-cdb4-5b1d-bca9-156439e3275e), elevenlabs_v4 preset"
+  },
+  "shots": [
+    {
+      "id": "01",
+      "beat": "Arrival",
+      "keyframe": "S01_exterior_arrival_nologo.png (badges painted out; original kept)",
+      "model": "minimax_h3",
+      "dur_s": 10,
+      "motion": "Locked-off camera. Ferrari rolls the last few feet to a stop at the curb, brake lights flare, palms sway, wet-road reflections shimmer.",
+      "use_s": 4
+    },
+    {
+      "id": "02",
+      "beat": "Santiago buried in contracts",
+      "keyframe": "S04_santiago_overwhelmed.png",
+      "model": "grok_video_v15",
+      "dur_s": 3,
+      "motion": "Santiago rubs his temple, sighs, eyes closed; small paper flutter; TV glows."
+    },
+    {
+      "id": "03",
+      "beat": "Noelle walks in (OTS)",
+      "keyframe": "S05_ots_noelle_enters.png",
+      "model": "grok_video_v15",
+      "dur_s": 3,
+      "motion": "Santiago turns a page; Noelle walks in through the glass door, confident stride."
+    },
+    {
+      "id": "04",
+      "beat": "Welcome to the party",
+      "keyframe": "S06_santiago_fine_print.png",
+      "model": "grok_video_v15",
+      "dur_s": 3,
+      "motion": "Santiago throws his hand up in the air, holding MORE FINE PRINT, wry exasperated grin; Noelle's shoulder in foreground shifts slightly.",
+      "dialogue": {
+        "speaker": "SANTIAGO",
+        "voice": "Bram",
+        "text": "Welcome to the party."
+      },
+      "lipsync": true
+    },
+    {
+      "id": "05",
+      "beat": "Noelle leans on the desk",
+      "keyframe": "S07_noelle_leans_desk.png",
+      "model": "grok_video_v15",
+      "dur_s": 3,
+      "motion": "Noelle leans on the desk with both hands, amused smile, small head tilt; Santiago's shoulder shifts in the foreground.",
+      "dialogue": {
+        "speaker": "NOELLE",
+        "voice": "Sloane",
+        "text": "That's a lot of fine print."
+      },
+      "lipsync": true
+    },
+    {
+      "id": "06",
+      "beat": "Callback",
+      "keyframe": "S08_santiago_know_a_guy.png",
+      "model": "grok_video_v15",
+      "dur_s": 3,
+      "motion": "Head tilt, eyebrow lift, knowing smile, pointing gesture; resting hand stays on paperwork.",
+      "dialogue": {
+        "speaker": "SANTIAGO",
+        "voice": "Bram",
+        "text": "Let me guess... you know a guy?"
+      },
+      "lipsync": true
+    },
+    {
+      "id": "07",
+      "beat": "Fourth-wall break",
+      "keyframe": "S09_noelle_glasses_lower.png",
+      "model": "grok_video_v15",
+      "dur_s": 3,
+      "motion": "Lowers sunglasses, direct eye contact with camera, knowing smile, slight push-in.",
+      "dialogue": {
+        "speaker": "NOELLE",
+        "voice": "Sloane",
+        "text": "Actually, I know a whole team."
+      },
+      "lipsync": true
+    },
+    {
+      "id": "08",
+      "beat": "Back to business",
+      "keyframe": "S09_noelle_glasses_lower.png (last frame of shot 07 clip)",
+      "model": "grok_video_v15",
+      "dur_s": 2,
+      "motion": "Turns head and eyes from camera to Santiago (screen right).",
+      "dialogue": {
+        "speaker": "NOELLE",
+        "voice": "Sloane",
+        "text": "But let's start with Linda."
+      },
+      "lipsync": true
+    },
+    {
+      "id": "09",
+      "beat": "Client agreement",
+      "keyframe": "S11_client_agreement.png",
+      "model": "grok_video_v15",
+      "dur_s": 2,
+      "motion": "Noelle gestures toward the monitor; Santiago strokes his chin. Monitor text held still (composite from keyframe if it drifts)."
+    },
+    {
+      "id": "10",
+      "beat": "Meet Linda",
+      "keyframe": "S12_meet_linda.png",
+      "model": "grok_video_v15",
+      "dur_s": 2,
+      "motion": "Both watch the monitor; progress bar fills. Interface composited from the keyframe."
+    },
+    {
+      "id": "11",
+      "beat": "Analysis complete",
+      "keyframe": "S12B_contract_analysis.png",
+      "model": "grok_video_v15",
+      "dur_s": 2,
+      "motion": "Both lean in slightly; check icons glow."
+    },
+    {
+      "id": "12",
+      "beat": "Contract analysis close-up",
+      "keyframe": "S13A_contract_analysis_closeup.png",
+      "model": "post (ffmpeg push-in + glow on checks and Items for Review)",
+      "dur_s": 2.5,
+      "cost": 0,
+      "motion": "Slow push-in; check icons glow in sequence. No generative animation, so text stays readable."
+    },
+    {
+      "id": "13",
+      "beat": "Plain-English summary close-up",
+      "keyframe": "S13B_plain_english_summary.png",
+      "model": "post (ffmpeg push-in + sequential highlight glows)",
+      "dur_s": 2.5,
+      "cost": 0,
+      "motion": "Slow push-in; Payment Terms, Cancellation Policy, Your Obligations, Items to Review highlight one by one."
+    },
+    {
+      "id": "14",
+      "beat": "Santiago's reaction",
+      "keyframe": "S12B_contract_analysis.png (user pick: chin-on-hand)",
+      "model": "grok_video_v15",
+      "dur_s": 2,
+      "motion": "Santiago's eyebrows rise as he reads the monitor, curiosity turns to an impressed smile, slight nod; Noelle watches him with a knowing smile. Monitor text held still."
+    },
+    {
+      "id": "15",
+      "beat": "Legal review reminder",
+      "keyframe": "S15_legal_review_reminder.png",
+      "model": "grok_video_v15",
+      "dur_s": 4,
+      "motion": "Open-hand explanatory gesture; Santiago listens, nods.",
+      "dialogue": {
+        "speaker": "NOELLE",
+        "voice": "Sloane",
+        "text": "Important legal matters should be reviewed by a qualified attorney."
+      },
+      "lipsync": true
+    },
+    {
+      "id": "16",
+      "beat": "Payoff",
+      "keyframe": "S16_santiago_payoff.png",
+      "model": "grok_video_v15",
+      "dur_s": 3,
+      "motion": "Relaxed shoulders, genuine smile, subtle nod, open-hand gesture toward Noelle.",
+      "dialogue": {
+        "speaker": "SANTIAGO",
+        "voice": "Bram",
+        "text": "Less fine print, more party."
+      },
+      "lipsync": true,
+      "flags": [
+        "Pocket square is gold here; burgundy in every other frame"
+      ]
+    },
+    {
+      "id": "17",
+      "beat": "Invitation",
+      "keyframe": "S17_invitation.png",
+      "model": "grok_video_v15",
+      "dur_s": 3,
+      "motion": "Noelle extends the black gold-key card; card stays rigid.",
+      "dialogue": {
+        "speaker": "NOELLE",
+        "id": "L6b",
+        "text": "Unlocking AI Challenge. Grab your seat at the link.",
+        "file": "audio/voices/events/evergreen/L6b.mp3",
+        "note": "existing evergreen invite VO; voiceover, no lip sync"
+      }
+    },
+    {
+      "id": "18",
+      "beat": "Handoff",
+      "keyframe": "S18_santiago_holds_card.png",
+      "model": "grok_video_v15",
+      "dur_s": 2,
+      "motion": "Santiago holds the card up, admiring it, grin widens; one card only."
+    },
+    {
+      "id": "19",
+      "beat": "Walkaway",
+      "keyframe": "S19_walkaway.png",
+      "model": "grok_video_v15",
+      "dur_s": 3,
+      "motion": "Over Santiago's shoulder: Noelle walks out through the open glass door with a glance back; Santiago turns the card in his hands. Locked-off camera; Ferrari stays parked outside, nothing added to the car.",
+      "flags": [
+        "Ferrari outside faces right, not left as the brief says; this suits the departure in S20"
+      ]
+    },
+    {
+      "id": "20",
+      "beat": "Ferrari sunset departure",
+      "keyframe": "S20_ferrari_departure.png",
+      "model": "minimax_h3",
+      "dur_s": 10,
+      "use_s": 4,
+      "motion": "Locked-off static camera, never orbits. The Ferrari pulls away from camera along the waterfront road and recedes toward the sunset, wheels turning, perspective shrinking, reflections on wet road, palms sway. No spoiler, nothing added to the car, no badges.",
+      "flags": [
+        "Clean: no rear badges, BBY TIGR plate correct, Noelle's curls visible through the rear window"
+      ]
+    }
+  ],
+  "superseded": [
+    "keyframes/superseded/S13_monitor_closeup_3x4_items_for_review.png (3:4; replaced by 9:16 S13A_contract_analysis_closeup.png)"
+  ],
+  "status": "delivered v2 2026-11-29: exports/vertical/EP07_linda (52.04s); lip sync = Wan 2.7 base + sync_so; Linda voice Soraya",
+  "retired_takes": [
+    "clips/v/S07_take1_glasses_off.mp4 (sunglasses came off)",
+    "clips/v/S01_v1_parked.mp4 (v1 locked-off arrival; replaced by chase-cam S01)",
+    "clips/v/S09_v1_talking.mp4 (mouths moved with no line)",
+    "clips/v/S04_wan_wrongframe.mp4 (generated from the wrong keyframe)",
+    "clips/v/S04/S05/S07/S08/S16/S17 Grok takes (replaced by Wan 2.7 audio-driven lip sync)",
+    "shot 14 deleted at user request (both look at camera)",
+    "clips/v/S08_wan.mp4 (line moved to the S09 two-shot at user request)",
+    "Wan-only talking takes S04/S05/S07/S16/S17_wan.mp4 (kept as sync_so input; user: lip sync off)"
+  ],
+  "spend_credits": 286.42,
+  "v2_spend_credits": 129.35
+}
