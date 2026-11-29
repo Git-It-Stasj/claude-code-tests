@@ -6,21 +6,21 @@
       "job": "abe26b7e-e6f1-41a2-89fe-91723d0fce8f",
       "shots": "S01",
       "qa": "PASS",
-      "status": "pending director approval"
+      "status": "kept by director as the entry reference (cars drive in from the right)"
     },
     "ROAD": {
       "file": "approved/PIER_ROAD_R01.png",
       "job": "3a58e489-bf6c-4828-a00b-c04612e75fd6",
       "shots": "S02",
       "qa": "PASS",
-      "status": "pending director approval"
+      "status": "REJECTED by director 2026-11-29 (see layout_v2); retake R02 pending approval"
     },
     "STOP": {
       "file": "approved/PIER_STOP_R01.png",
       "job": "ca221c74-a4cf-47b1-a120-85c032eec982",
       "shots": "S03-05",
       "qa": "PASS",
-      "status": "pending director approval",
+      "status": "superseded by layout_v2 (side-on-to-barrier stop no longer matches nose-to-ocean); retake R02 pending approval",
       "note": "Palm shadows fall from off-screen palms at the right (same as the director's source image), not strictly from the screen-left sun; acceptable stylisation, can be relit in post."
     },
     "ENSEMBLE": {
@@ -31,5 +31,10 @@
       "status": "pending director approval",
       "note": "Palm shadows fall from off-screen palms at the right (same as the director's source image), not strictly from the screen-left sun; acceptable stylisation, can be relit in post."
     }
+  },
+  "layout_v2_director_2026-11-29": {
+    "feedback": "ROAD not open enough; should be a large parking lot; no palm trees on the right. All cars drive in from the right (as in AERIAL), then point toward the ocean (nose-in at the pier edge). The low tracking shot runs almost parallel to the pier edge; that is where everybody rolls up, then the individual driver-side front-tyre roll-up-and-stop shots.",
+    "geometry": "Camera axis parallel to the ocean barrier, barrier receding along screen-left with ocean and sun beyond it. Cars enter from screen-right travelling toward the ocean, cross right-to-left, and stop nose-in at the barrier in profile, driver side (left) toward camera. Matches directive S06-12 (wheel enters screen-right, rolls screen-left).",
+    "proposed_retakes": "ROAD R02 (S02) and STOP R02 (S03-05) on the new axis; ENSEMBLE R02 optional (remove right palms, more lot space, open drift lane behind the parked row)."
   }
 }
