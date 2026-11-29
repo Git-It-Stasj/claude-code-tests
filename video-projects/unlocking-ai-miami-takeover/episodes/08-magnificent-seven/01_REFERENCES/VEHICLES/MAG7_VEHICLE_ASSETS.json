@@ -228,7 +228,7 @@
       ]
     },
     "ALLISON_FERRARI": {
-      "status": "BODY CHANGE 2026-11-29: director chose the N-Largo-style WIDEBODY 812 with rear wing. R01 (stock body) retired; R02 widebody views pending generation authorization",
+      "status": "R02 widebody generated 2026-11-29, pending director approval",
       "spec": "812 Superfast WIDEBODY (director 2026-11-29): flared front and rear arches, carbon front splitter and side skirts, wide rear haunches, raised rear wing on uprights; shape from photos 7 (IMG_9142 side, master) and 11 (IMG_9144 front). Deep ruby red, polished silver 5 twin-spoke (10-spoke) wheels as IMG_9142, red calipers, plain centre caps, no prancing horses, shields, tuner marks",
       "retired_R01_stock_body": {
         "SIDE_L": {
@@ -255,7 +255,36 @@
       "source_clean_widebody": [
         "source/clean/IMG_9142_widebody_side_MASTER_clean.png",
         "source/clean/IMG_9144_widebody_front_clean.png"
-      ]
+      ],
+      "SIDE_L": {
+        "file": "approved/ALLISON_FERRARI_SIDE_L_R02.png",
+        "job": "b1d527ae-317d-449a-96f3-0ef4444cab8e",
+        "qa": "PASS (style anchor for the other views)"
+      },
+      "FRONT3Q_L": {
+        "file": "approved/ALLISON_FERRARI_FRONT3Q_L_R02.png",
+        "job": "976d6d6e-6f13-4ac2-8ff8-659338679122",
+        "qa": "PASS"
+      },
+      "WHEEL_FL": {
+        "file": "approved/ALLISON_FERRARI_WHEEL_FL_R02.png",
+        "job": "e005a677-6048-4772-9b25-1e6bdd6b7db3",
+        "qa": "PASS"
+      },
+      "DOOR_OPEN_L": {
+        "file": "approved/ALLISON_FERRARI_DOOR_OPEN_L_R03.png",
+        "job": "49deafa6-598a-48ab-b07a-38b7d7865b8d",
+        "qa": "SOFT PASS: reads as the two-seat widebody; open door drawn slightly fin-like; the car is small in frame (footwear shot crops in)"
+      },
+      "retired_R02_door": {
+        "file": "retired/ALLISON_FERRARI_DOOR_OPEN_L_R02.png",
+        "job": "e46b3cd2-4611-4702-9a0f-221d8084e7bf",
+        "qa": "FAIL: read as a sedan (tall glasshouse, B-pillar)"
+      },
+      "source_uploads_widebody": {
+        "IMG_9142_side": "aaa9a313-d369-494f-a9e5-6fec38bae00d",
+        "IMG_9144_front": "253b6d4e-4ab6-42c4-9b72-278eed45d2bb"
+      }
     }
   },
   "_lesson": "Use each car's own approved SIDE_L as the style anchor for its other views. Using another car's illustration as the style reference leaked that car's body (Penny R01)."
