@@ -1,0 +1,35 @@
+{
+  "_note": "MAG7 pier views from the director's pier image (source/PIER_promenade_sunset_9x16.png, upload 3ac944ef). gpt_image_2_6 medium. Shared geography: ocean and sun screen-left, gate pillars and entrance screen-right, Art Deco skyline back right.",
+  "views": {
+    "AERIAL": {
+      "file": "approved/PIER_AERIAL_R01.png",
+      "job": "abe26b7e-e6f1-41a2-89fe-91723d0fce8f",
+      "shots": "S01",
+      "qa": "PASS",
+      "status": "pending director approval"
+    },
+    "ROAD": {
+      "file": "approved/PIER_ROAD_R01.png",
+      "job": "3a58e489-bf6c-4828-a00b-c04612e75fd6",
+      "shots": "S02",
+      "qa": "PASS",
+      "status": "pending director approval"
+    },
+    "STOP": {
+      "file": "approved/PIER_STOP_R01.png",
+      "job": "ca221c74-a4cf-47b1-a120-85c032eec982",
+      "shots": "S03-05",
+      "qa": "PASS",
+      "status": "pending director approval",
+      "note": "Palm shadows fall from off-screen palms at the right (same as the director's source image), not strictly from the screen-left sun; acceptable stylisation, can be relit in post."
+    },
+    "ENSEMBLE": {
+      "file": "approved/PIER_ENSEMBLE_R01.png",
+      "job": "b6e387c2-9853-46cf-acb0-8a3ac69a2ff3",
+      "shots": "S20-27",
+      "qa": "PASS",
+      "status": "pending director approval",
+      "note": "Palm shadows fall from off-screen palms at the right (same as the director's source image), not strictly from the screen-left sun; acceptable stylisation, can be relit in post."
+    }
+  }
+}
