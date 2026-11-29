@@ -1,256 +1,262 @@
 {
- "_note": "MAG7 vehicle reference recreations (logo-free, series style). Model gpt_image_2_6 medium, 1 credit each (quote 2026-11-29). Status 'pending director approval' until GATE 01 sign-off. higgsfield_job_id can be passed as a media value for later generations.",
- "style_anchor": {
-  "job": "ab432076-e5b5-42db-a6d1-7de661e3028c",
-  "file": "RACHEL_LAMBORGHINI/approved/RACHEL_LAMBORGHINI_SIDE_L_R01.png"
- },
- "source_uploads": {
-  "STYLE_series_car_side (badges painted out)": "3fdc578e-1018-4ba5-b49e-52f688d58f12",
-  "RACHEL IMG_9087_side": "5d1ebcaa-7b1c-4828-8579-8467852cda4c",
-  "RACHEL IMG_9085_front": "2e63ebf3-1399-4d2b-aa95-003e8bbd9ec2",
-  "RACHEL IMG_9083_wheel": "1d4cbb0c-bdde-43c9-9a5a-fa4800ca8997",
-  "EVA IMG_9068_side": "cb6ff741-eb78-46df-a993-af5e93f14549",
-  "EVA IMG_9069_front": "98e27562-01fc-4f26-857d-2fdb35577e36",
-  "EVA IMG_9071_front3q": "272f3a28-9869-413c-b27b-6396f6b224f3",
-  "EVA IMG_9072_wheel": "1774129d-82ef-4f36-be16-6e0c23be1747",
-  "EVA IMG_9078_door_open": "c832f397-2a6c-4388-b727-948e826535cf",
-  "SONNY IMG_9073_wheel": "1fe74cfd-ffd6-4202-a07f-883c30575d23",
-  "SONNY IMG_9075_side": "6bbb254a-7bcd-4fad-b4e1-bca040bd5324",
-  "SONNY IMG_9079_570S_door_open": "cc2a1d61-cb66-44e3-910c-c0728b23abba",
-  "STAN IMG_9102_side_TWOTONE_MASTER": "a4627ac2-d460-45ed-afdd-4423b96a0d3e",
-  "STAN IMG_9103_front3q_carbon": "c4c20a68-a818-468c-a879-def3821c3b50",
-  "STAN IMG_9104_front": "7068ae43-c718-4238-a108-76b4fe46c0ab",
-  "PENNY IMG_9107_front": "b26c53d3-6496-4d84-8302-6328384e52a2",
-  "PENNY IMG_9108_front3q": "4840c387-8ebc-4d55-8092-00c2bb228c58",
-  "PENNY IMG_9109_wheel": "185e6c95-23f1-4503-afc6-136fc4f41469",
-  "WALTER IMG_9111_front3q": "3233b1be-560a-4019-a99d-61ab4a8f4c39",
-  "WALTER IMG_9112_side": "8643f6c8-737f-4606-818a-f00047ca98d0",
-  "WALTER IMG_9114_front": "025e6f1c-f2f7-4985-84ef-6306faf7d289",
-  "WALTER IMG_9116_wheel": "8c68e856-1ad1-46b7-9d10-3faa58c24dda",
-  "LINDA IMG_9134_VANTAGE_wheel (paint+wheel only)": "ff80c82b-d2d1-4fc5-9f2c-55bc93b15a60",
-  "LINDA IMG_9132_front3q": "870400ba-4c32-4324-949e-9da289450b3d",
-  "LINDA IMG_9129_side": "79680ede-4e09-40cc-ad8f-a9e9d4b3a5d6",
-  "ALLISON IMG_9138_front3q": "cf991263-e1bc-4e11-ad68-fafb4407f94d",
-  "ALLISON IMG_9136_front3q_dark_wheels": "97fdac54-c25c-4f2d-bceb-ca1408c78594"
- },
- "vehicles": {
-  "RACHEL_LAMBORGHINI": {
-   "spec": "Huracan EVO, coupe roof (director), gloss obsidian black, 5-spoke Y-fork black/machined wheels, black calipers, no wing",
-   "SIDE_L": {
-    "file": "approved/RACHEL_LAMBORGHINI_SIDE_L_R01.png",
+  "_note": "MAG7 vehicle reference recreations (logo-free, series style). Model gpt_image_2_6 medium, 1 credit each (quote 2026-11-29). Status 'pending director approval' until GATE 01 sign-off. higgsfield_job_id can be passed as a media value for later generations.",
+  "style_anchor": {
     "job": "ab432076-e5b5-42db-a6d1-7de661e3028c",
-    "qa": "PASS"
-   },
-   "FRONT3Q_L": {
-    "file": "approved/RACHEL_LAMBORGHINI_FRONT3Q_L_R01.png",
-    "job": "157dfa45-64d1-4ded-b8f5-d52df3415a67",
-    "qa": "PASS"
-   },
-   "WHEEL_FL": {
-    "file": "approved/RACHEL_LAMBORGHINI_WHEEL_FL_R01.png",
-    "job": "ec57d8b5-5d6b-411f-9c31-7124960a4ec2",
-    "qa": "PASS"
-   },
-   "DOOR_OPEN_L": {
-    "file": "approved/RACHEL_LAMBORGHINI_DOOR_OPEN_L_R02.png",
-    "job": "18849395-2569-40a1-9263-f8c8391edb2a",
-    "qa": "PASS (R02)"
-   },
-   "retired": [
-    {
-     "file": "approved/retired/RACHEL_LAMBORGHINI_DOOR_OPEN_L_R01.png",
-     "job": "d5481572-bbfc-4046-8a59-fdef7ab5cd2c",
-     "reason": "cabin drawn tall like a sedan with a rear-door frame"
-    }
-   ],
-   "status": "APPROVED by director 2026-11-29"
+    "file": "RACHEL_LAMBORGHINI/approved/RACHEL_LAMBORGHINI_SIDE_L_R01.png"
   },
-  "EVA_ROLLSROYCE": {
-   "spec": "Wraith, pearl white, red leather interior (director), silver 7-spoke plain caps, no bonnet ornament, no grille badge, rear-hinged coach doors",
-   "SIDE_L": {
-    "file": "approved/EVA_ROLLSROYCE_SIDE_L_R01.png",
-    "job": "8e827ad7-f281-40cd-8377-5956a50ea13e",
-    "qa": "PASS"
-   },
-   "FRONT3Q_L": {
-    "file": "approved/EVA_ROLLSROYCE_FRONT3Q_L_R01.png",
-    "job": "7a6d101b-6013-47f3-a5fc-94342ab7df06",
-    "qa": "PASS"
-   },
-   "WHEEL_FL": {
-    "file": "approved/EVA_ROLLSROYCE_WHEEL_FL_R01.png",
-    "job": "feedb290-fdbf-43d2-a027-14b27bba0161",
-    "qa": "PASS"
-   },
-   "DOOR_OPEN_L": {
-    "file": "approved/EVA_ROLLSROYCE_DOOR_OPEN_L_R01.png",
-    "job": "691229a6-81f8-45e1-8a18-c5b1b0183f63",
-    "qa": "PASS: coach door hinged at the rear, swings toward screen-right; red interior. Wide view, so the footwear-shot camera master is still to be framed (GATE 02)"
-   },
-   "status": "APPROVED by director 2026-11-29"
+  "source_uploads": {
+    "STYLE_series_car_side (badges painted out)": "3fdc578e-1018-4ba5-b49e-52f688d58f12",
+    "RACHEL IMG_9087_side": "5d1ebcaa-7b1c-4828-8579-8467852cda4c",
+    "RACHEL IMG_9085_front": "2e63ebf3-1399-4d2b-aa95-003e8bbd9ec2",
+    "RACHEL IMG_9083_wheel": "1d4cbb0c-bdde-43c9-9a5a-fa4800ca8997",
+    "EVA IMG_9068_side": "cb6ff741-eb78-46df-a993-af5e93f14549",
+    "EVA IMG_9069_front": "98e27562-01fc-4f26-857d-2fdb35577e36",
+    "EVA IMG_9071_front3q": "272f3a28-9869-413c-b27b-6396f6b224f3",
+    "EVA IMG_9072_wheel": "1774129d-82ef-4f36-be16-6e0c23be1747",
+    "EVA IMG_9078_door_open": "c832f397-2a6c-4388-b727-948e826535cf",
+    "SONNY IMG_9073_wheel": "1fe74cfd-ffd6-4202-a07f-883c30575d23",
+    "SONNY IMG_9075_side": "6bbb254a-7bcd-4fad-b4e1-bca040bd5324",
+    "SONNY IMG_9079_570S_door_open": "cc2a1d61-cb66-44e3-910c-c0728b23abba",
+    "STAN IMG_9102_side_TWOTONE_MASTER": "a4627ac2-d460-45ed-afdd-4423b96a0d3e",
+    "STAN IMG_9103_front3q_carbon": "c4c20a68-a818-468c-a879-def3821c3b50",
+    "STAN IMG_9104_front": "7068ae43-c718-4238-a108-76b4fe46c0ab",
+    "PENNY IMG_9107_front": "b26c53d3-6496-4d84-8302-6328384e52a2",
+    "PENNY IMG_9108_front3q": "4840c387-8ebc-4d55-8092-00c2bb228c58",
+    "PENNY IMG_9109_wheel": "185e6c95-23f1-4503-afc6-136fc4f41469",
+    "WALTER IMG_9111_front3q": "3233b1be-560a-4019-a99d-61ab4a8f4c39",
+    "WALTER IMG_9112_side": "8643f6c8-737f-4606-818a-f00047ca98d0",
+    "WALTER IMG_9114_front": "025e6f1c-f2f7-4985-84ef-6306faf7d289",
+    "WALTER IMG_9116_wheel": "8c68e856-1ad1-46b7-9d10-3faa58c24dda",
+    "LINDA IMG_9134_VANTAGE_wheel (paint+wheel only)": "ff80c82b-d2d1-4fc5-9f2c-55bc93b15a60",
+    "LINDA IMG_9132_front3q": "870400ba-4c32-4324-949e-9da289450b3d",
+    "LINDA IMG_9129_side": "79680ede-4e09-40cc-ad8f-a9e9d4b3a5d6",
+    "ALLISON IMG_9138_front3q": "cf991263-e1bc-4e11-ad68-fafb4407f94d",
+    "ALLISON IMG_9136_front3q_dark_wheels": "97fdac54-c25c-4f2d-bceb-ca1408c78594"
   },
-  "SONNY_MCLAREN": {
-   "spec": "720S, metallic scarlet (director), bronze 5-split-spoke wheels, dihedral doors",
-   "SIDE_L": {
-    "file": "approved/SONNY_MCLAREN_SIDE_L_R01.png",
-    "job": "28fa367b-1190-4426-a788-b4f067958330",
-    "qa": "PASS"
-   },
-   "FRONT3Q_L": {
-    "file": "approved/SONNY_MCLAREN_FRONT3Q_L_R01.png",
-    "job": "faa30a78-125d-4d49-ba82-1026968aafbe",
-    "qa": "PASS (tiny unreadable mark at the bonnet tip; paint out in post if it is visible in a shot)"
-   },
-   "WHEEL_FL": {
-    "file": "approved/SONNY_MCLAREN_WHEEL_FL_R01.png",
-    "job": "4288f20b-b0e7-4f71-83f0-415fa6ed86b1",
-    "qa": "PASS"
-   },
-   "DOOR_OPEN_L": {
-    "file": "approved/SONNY_MCLAREN_DOOR_OPEN_L_R01.png",
-    "job": "ecb20dff-3e55-4d97-9ec5-25ecf944d968",
-    "qa": "PASS: dihedral door up and forward with a roof section; wide sill. Wide view, so the footwear master is still to be framed"
-   },
-   "status": "APPROVED by director 2026-11-29"
-  },
-  "STAN_BUGATTI": {
-   "status": "APPROVED by director 2026-11-29 (two-tone confirmed)",
-   "spec": "Chiron, two-tone: sky blue front/doors + midnight-blue rear, polished silver C-line (director: 'sky blue pops'; directive said midnight blue), blue calipers, horseshoe grille without badge",
-   "SIDE_L": {
-    "file": "approved/STAN_BUGATTI_SIDE_L_R01.png",
-    "job": "bb0b42c8-3077-4877-b074-da51d6e7f52c",
-    "qa": "PASS"
-   },
-   "FRONT3Q_L": {
-    "file": "approved/STAN_BUGATTI_FRONT3Q_L_R01.png",
-    "job": "b02ff0d8-743f-4cdd-b01e-e5430cbf9bf4",
-    "qa": "PASS"
-   },
-   "WHEEL_FL": {
-    "file": "approved/STAN_BUGATTI_WHEEL_FL_R01.png",
-    "job": "ff602c49-12b0-415d-ba07-8d77b6f1253f",
-    "qa": "PASS"
-   },
-   "DOOR_OPEN_L": {
-    "file": "approved/STAN_BUGATTI_DOOR_OPEN_L_R01.png",
-    "job": "95aebe12-d9d1-4a96-bf0c-cbee4d0a8d5d",
-    "qa": "PASS: conventional door forward, tan leather"
-   }
-  },
-  "PENNY_LOTUS": {
-   "status": "pending director approval (all-emerald redo)",
-   "spec": "Emira, ALL metallic emerald (director 2026-11-29: no yellow stripe), black/machined 10-spoke, red calipers",
-   "SIDE_L": {
-    "file": "approved/PENNY_LOTUS_SIDE_L_R03.png",
-    "job": "a8b06474-4d19-4035-9823-ce29c25fab2c",
-    "qa": "PASS"
-   },
-   "FRONT3Q_L": {
-    "file": "approved/PENNY_LOTUS_FRONT3Q_L_R02.png",
-    "job": "344d87d8-5386-4d47-91c7-38d627d27ded",
-    "qa": "PASS"
-   },
-   "WHEEL_FL": {
-    "file": "approved/PENNY_LOTUS_WHEEL_FL_R02.png",
-    "job": "5b930b72-bc8d-49fc-8304-54a3905623e4",
-    "qa": "PASS"
-   },
-   "DOOR_OPEN_L": {
-    "file": "approved/PENNY_LOTUS_DOOR_OPEN_L_R02.png",
-    "job": "384cc140-7d29-4c88-80a6-65ceb0f96d48",
-    "qa": "PASS"
-   },
-   "retired": [
-    {
-     "file": "approved/retired/PENNY_LOTUS_SIDE_L_R01.png",
-     "job": "c04d8391-b5cb-4ec0-89b3-34e278871277",
-     "reason": "took Rachel's Huracan body from the style reference; reads as a green Huracan, not an Emira"
+  "vehicles": {
+    "RACHEL_LAMBORGHINI": {
+      "spec": "Huracan EVO, coupe roof (director), gloss obsidian black, 5-spoke Y-fork black/machined wheels, black calipers, no wing",
+      "SIDE_L": {
+        "file": "approved/RACHEL_LAMBORGHINI_SIDE_L_R01.png",
+        "job": "ab432076-e5b5-42db-a6d1-7de661e3028c",
+        "qa": "PASS"
+      },
+      "FRONT3Q_L": {
+        "file": "approved/RACHEL_LAMBORGHINI_FRONT3Q_L_R01.png",
+        "job": "157dfa45-64d1-4ded-b8f5-d52df3415a67",
+        "qa": "PASS"
+      },
+      "WHEEL_FL": {
+        "file": "approved/RACHEL_LAMBORGHINI_WHEEL_FL_R01.png",
+        "job": "ec57d8b5-5d6b-411f-9c31-7124960a4ec2",
+        "qa": "PASS"
+      },
+      "DOOR_OPEN_L": {
+        "file": "approved/RACHEL_LAMBORGHINI_DOOR_OPEN_L_R02.png",
+        "job": "18849395-2569-40a1-9263-f8c8391edb2a",
+        "qa": "PASS (R02)"
+      },
+      "retired": [
+        {
+          "file": "approved/retired/RACHEL_LAMBORGHINI_DOOR_OPEN_L_R01.png",
+          "job": "d5481572-bbfc-4046-8a59-fdef7ab5cd2c",
+          "reason": "cabin drawn tall like a sedan with a rear-door frame"
+        }
+      ],
+      "status": "APPROVED by director 2026-11-29"
     },
-    {
-     "files": "approved/retired/*_STRIPE.png",
-     "reason": "director switched to all emerald"
+    "EVA_ROLLSROYCE": {
+      "spec": "Wraith, pearl white, red leather interior (director), silver 7-spoke plain caps, no bonnet ornament, no grille badge, rear-hinged coach doors",
+      "SIDE_L": {
+        "file": "approved/EVA_ROLLSROYCE_SIDE_L_R01.png",
+        "job": "8e827ad7-f281-40cd-8377-5956a50ea13e",
+        "qa": "PASS"
+      },
+      "FRONT3Q_L": {
+        "file": "approved/EVA_ROLLSROYCE_FRONT3Q_L_R01.png",
+        "job": "7a6d101b-6013-47f3-a5fc-94342ab7df06",
+        "qa": "PASS"
+      },
+      "WHEEL_FL": {
+        "file": "approved/EVA_ROLLSROYCE_WHEEL_FL_R01.png",
+        "job": "feedb290-fdbf-43d2-a027-14b27bba0161",
+        "qa": "PASS"
+      },
+      "DOOR_OPEN_L": {
+        "file": "approved/EVA_ROLLSROYCE_DOOR_OPEN_L_R01.png",
+        "job": "691229a6-81f8-45e1-8a18-c5b1b0183f63",
+        "qa": "PASS: coach door hinged at the rear, swings toward screen-right; red interior. Wide view, so the footwear-shot camera master is still to be framed (GATE 02)"
+      },
+      "status": "APPROVED by director 2026-11-29"
+    },
+    "SONNY_MCLAREN": {
+      "spec": "720S, metallic scarlet (director), bronze 5-split-spoke wheels, dihedral doors",
+      "SIDE_L": {
+        "file": "approved/SONNY_MCLAREN_SIDE_L_R01.png",
+        "job": "28fa367b-1190-4426-a788-b4f067958330",
+        "qa": "PASS"
+      },
+      "FRONT3Q_L": {
+        "file": "approved/SONNY_MCLAREN_FRONT3Q_L_R01.png",
+        "job": "faa30a78-125d-4d49-ba82-1026968aafbe",
+        "qa": "PASS (tiny unreadable mark at the bonnet tip; paint out in post if it is visible in a shot)"
+      },
+      "WHEEL_FL": {
+        "file": "approved/SONNY_MCLAREN_WHEEL_FL_R01.png",
+        "job": "4288f20b-b0e7-4f71-83f0-415fa6ed86b1",
+        "qa": "PASS"
+      },
+      "DOOR_OPEN_L": {
+        "file": "approved/SONNY_MCLAREN_DOOR_OPEN_L_R01.png",
+        "job": "ecb20dff-3e55-4d97-9ec5-25ecf944d968",
+        "qa": "PASS: dihedral door up and forward with a roof section; wide sill. Wide view, so the footwear master is still to be framed"
+      },
+      "status": "APPROVED by director 2026-11-29"
+    },
+    "STAN_BUGATTI": {
+      "status": "APPROVED by director 2026-11-29 (two-tone confirmed)",
+      "spec": "Chiron, two-tone: sky blue front/doors + midnight-blue rear, polished silver C-line (director: 'sky blue pops'; directive said midnight blue), blue calipers, horseshoe grille without badge",
+      "SIDE_L": {
+        "file": "approved/STAN_BUGATTI_SIDE_L_R01.png",
+        "job": "bb0b42c8-3077-4877-b074-da51d6e7f52c",
+        "qa": "PASS"
+      },
+      "FRONT3Q_L": {
+        "file": "approved/STAN_BUGATTI_FRONT3Q_L_R01.png",
+        "job": "b02ff0d8-743f-4cdd-b01e-e5430cbf9bf4",
+        "qa": "PASS"
+      },
+      "WHEEL_FL": {
+        "file": "approved/STAN_BUGATTI_WHEEL_FL_R01.png",
+        "job": "ff602c49-12b0-415d-ba07-8d77b6f1253f",
+        "qa": "PASS"
+      },
+      "DOOR_OPEN_L": {
+        "file": "approved/STAN_BUGATTI_DOOR_OPEN_L_R01.png",
+        "job": "95aebe12-d9d1-4a96-bf0c-cbee4d0a8d5d",
+        "qa": "PASS: conventional door forward, tan leather"
+      }
+    },
+    "PENNY_LOTUS": {
+      "status": "APPROVED by director 2026-11-29 (all emerald)",
+      "spec": "Emira, ALL metallic emerald (director 2026-11-29: no yellow stripe), black/machined 10-spoke, red calipers",
+      "SIDE_L": {
+        "file": "approved/PENNY_LOTUS_SIDE_L_R03.png",
+        "job": "a8b06474-4d19-4035-9823-ce29c25fab2c",
+        "qa": "PASS"
+      },
+      "FRONT3Q_L": {
+        "file": "approved/PENNY_LOTUS_FRONT3Q_L_R02.png",
+        "job": "344d87d8-5386-4d47-91c7-38d627d27ded",
+        "qa": "PASS"
+      },
+      "WHEEL_FL": {
+        "file": "approved/PENNY_LOTUS_WHEEL_FL_R02.png",
+        "job": "5b930b72-bc8d-49fc-8304-54a3905623e4",
+        "qa": "PASS"
+      },
+      "DOOR_OPEN_L": {
+        "file": "approved/PENNY_LOTUS_DOOR_OPEN_L_R02.png",
+        "job": "384cc140-7d29-4c88-80a6-65ceb0f96d48",
+        "qa": "PASS"
+      },
+      "retired": [
+        {
+          "file": "approved/retired/PENNY_LOTUS_SIDE_L_R01.png",
+          "job": "c04d8391-b5cb-4ec0-89b3-34e278871277",
+          "reason": "took Rachel's Huracan body from the style reference; reads as a green Huracan, not an Emira"
+        },
+        {
+          "files": "approved/retired/*_STRIPE.png",
+          "reason": "director switched to all emerald"
+        }
+      ]
+    },
+    "WALTER_PORSCHE": {
+      "status": "pending director approval",
+      "spec": "911 GT3 RS, metallic silver with dark aero, swan-neck rear wing kept (part of the reference car), dark-grey centre-lock wheels, no crest, no GT3 RS decal",
+      "SIDE_L": {
+        "file": "approved/WALTER_PORSCHE_SIDE_L_R01.png",
+        "job": "66491a64-688c-47c7-b975-8acf13fa1ddd",
+        "qa": "PASS"
+      },
+      "FRONT3Q_L": {
+        "file": "approved/WALTER_PORSCHE_FRONT3Q_L_R01.png",
+        "job": "118879a2-82f9-496b-b62e-007bf7023496",
+        "qa": "PASS"
+      },
+      "WHEEL_FL": {
+        "file": "approved/WALTER_PORSCHE_WHEEL_FL_R01.png",
+        "job": "653748ba-9ef0-40d3-aa6b-d3be79ceb151",
+        "qa": "PASS"
+      },
+      "DOOR_OPEN_L": {
+        "file": "approved/WALTER_PORSCHE_DOOR_OPEN_L_R01.png",
+        "job": "4724c172-8d26-4610-a28e-767c09f66f46",
+        "qa": "PASS: bucket seat, red cage bar"
+      }
+    },
+    "LINDA_ASTONMARTIN": {
+      "status": "APPROVED by director 2026-11-29 (Vantage-design wheels kept as shown; DOOR_OPEN_L R02)",
+      "spec": "DBS Superleggera body (photos 3-6); deep aubergine metallic and two-tone Y-spoke wheels taken from photos 1-2, which are a Vantage (paint/wheel only); no winged badge or scripts; swan-wing doors",
+      "SIDE_L": {
+        "file": "approved/LINDA_ASTONMARTIN_SIDE_L_R01.png",
+        "job": "59af6d10-247b-44b2-a63c-fa468f2c1f81",
+        "qa": "PASS"
+      },
+      "FRONT3Q_L": {
+        "file": "approved/LINDA_ASTONMARTIN_FRONT3Q_L_R01.png",
+        "job": "0729a488-c759-4d1a-8543-b007b03b632e",
+        "qa": "PASS"
+      },
+      "WHEEL_FL": {
+        "file": "approved/LINDA_ASTONMARTIN_WHEEL_FL_R01.png",
+        "job": "d95189d6-88c0-46f7-95b7-c11ca222c03a",
+        "qa": "PASS"
+      },
+      "DOOR_OPEN_L": {
+        "file": "approved/LINDA_ASTONMARTIN_DOOR_OPEN_L_R02.png",
+        "job": "7f7d9ae4-71e6-4b3a-ab23-7ec1bf3f0a34",
+        "qa": "SOFT PASS: swan-wing door forward with a slight upward tilt; door panel reads a little flat"
+      },
+      "retired": [
+        {
+          "file": "approved/retired/LINDA_ASTONMARTIN_DOOR_OPEN_L_R01.png",
+          "job": "9d313ebc-931c-4a01-9b77-047efd62a5be",
+          "reason": "door rose steeply like a scissor door; the DBS swan-wing tilts only ~10 degrees"
+        }
+      ]
+    },
+    "ALLISON_FERRARI": {
+      "status": "BODY CHANGE 2026-11-29: director chose the N-Largo-style WIDEBODY 812 with rear wing. R01 (stock body) retired; R02 widebody views pending generation authorization",
+      "spec": "812 Superfast WIDEBODY (director 2026-11-29): flared front and rear arches, carbon front splitter and side skirts, wide rear haunches, raised rear wing on uprights; shape from photos 7 (IMG_9142 side, master) and 11 (IMG_9144 front). Deep ruby red, polished silver 5 twin-spoke (10-spoke) wheels as IMG_9142, red calipers, plain centre caps, no prancing horses, shields, tuner marks",
+      "retired_R01_stock_body": {
+        "SIDE_L": {
+          "file": "retired/ALLISON_FERRARI_SIDE_L_R01.png",
+          "job": "f88329cc-ae9d-42b9-8b5f-11504b94ae65",
+          "qa": "PASS"
+        },
+        "FRONT3Q_L": {
+          "file": "retired/ALLISON_FERRARI_FRONT3Q_L_R01.png",
+          "job": "735a8ebb-3f4a-4edd-baa2-93d14b8d63c9",
+          "qa": "PASS"
+        },
+        "WHEEL_FL": {
+          "file": "retired/ALLISON_FERRARI_WHEEL_FL_R01.png",
+          "job": "41ca2841-bbc5-44ca-bf54-966e6d0662a7",
+          "qa": "PASS"
+        },
+        "DOOR_OPEN_L": {
+          "file": "retired/ALLISON_FERRARI_DOOR_OPEN_L_R01.png",
+          "job": "33187afe-510d-4cf0-8995-f7e8100bdc79",
+          "qa": "PASS"
+        }
+      },
+      "source_clean_widebody": [
+        "source/clean/IMG_9142_widebody_side_MASTER_clean.png",
+        "source/clean/IMG_9144_widebody_front_clean.png"
+      ]
     }
-   ]
   },
-  "WALTER_PORSCHE": {
-   "status": "pending director approval",
-   "spec": "911 GT3 RS, metallic silver with dark aero, swan-neck rear wing kept (part of the reference car), dark-grey centre-lock wheels, no crest, no GT3 RS decal",
-   "SIDE_L": {
-    "file": "approved/WALTER_PORSCHE_SIDE_L_R01.png",
-    "job": "66491a64-688c-47c7-b975-8acf13fa1ddd",
-    "qa": "PASS"
-   },
-   "FRONT3Q_L": {
-    "file": "approved/WALTER_PORSCHE_FRONT3Q_L_R01.png",
-    "job": "118879a2-82f9-496b-b62e-007bf7023496",
-    "qa": "PASS"
-   },
-   "WHEEL_FL": {
-    "file": "approved/WALTER_PORSCHE_WHEEL_FL_R01.png",
-    "job": "653748ba-9ef0-40d3-aa6b-d3be79ceb151",
-    "qa": "PASS"
-   },
-   "DOOR_OPEN_L": {
-    "file": "approved/WALTER_PORSCHE_DOOR_OPEN_L_R01.png",
-    "job": "4724c172-8d26-4610-a28e-767c09f66f46",
-    "qa": "PASS: bucket seat, red cage bar"
-   }
-  },
-  "LINDA_ASTONMARTIN": {
-   "status": "pending director approval",
-   "spec": "DBS Superleggera body (photos 3-6); deep aubergine metallic and two-tone Y-spoke wheels taken from photos 1-2, which are a Vantage (paint/wheel only); no winged badge or scripts; swan-wing doors",
-   "SIDE_L": {
-    "file": "approved/LINDA_ASTONMARTIN_SIDE_L_R01.png",
-    "job": "59af6d10-247b-44b2-a63c-fa468f2c1f81",
-    "qa": "PASS"
-   },
-   "FRONT3Q_L": {
-    "file": "approved/LINDA_ASTONMARTIN_FRONT3Q_L_R01.png",
-    "job": "0729a488-c759-4d1a-8543-b007b03b632e",
-    "qa": "PASS"
-   },
-   "WHEEL_FL": {
-    "file": "approved/LINDA_ASTONMARTIN_WHEEL_FL_R01.png",
-    "job": "d95189d6-88c0-46f7-95b7-c11ca222c03a",
-    "qa": "PASS"
-   },
-   "DOOR_OPEN_L": {
-    "file": "approved/LINDA_ASTONMARTIN_DOOR_OPEN_L_R02.png",
-    "job": "7f7d9ae4-71e6-4b3a-ab23-7ec1bf3f0a34",
-    "qa": "SOFT PASS: swan-wing door forward with a slight upward tilt; door panel reads a little flat"
-   },
-   "retired": [
-    {
-     "file": "approved/retired/LINDA_ASTONMARTIN_DOOR_OPEN_L_R01.png",
-     "job": "9d313ebc-931c-4a01-9b77-047efd62a5be",
-     "reason": "door rose steeply like a scissor door; the DBS swan-wing tilts only ~10 degrees"
-    }
-   ]
-  },
-  "ALLISON_FERRARI": {
-   "status": "pending director approval",
-   "spec": "STOCK 812 Superfast (photos 8, 10; photos 7 and 11 are a Novitec N-Largo widebody with a rear wing, not used for shape), deep ruby red (directive), polished silver 5 double-spoke, red calipers, no prancing horses or shields",
-   "SIDE_L": {
-    "file": "approved/ALLISON_FERRARI_SIDE_L_R01.png",
-    "job": "f88329cc-ae9d-42b9-8b5f-11504b94ae65",
-    "qa": "PASS"
-   },
-   "FRONT3Q_L": {
-    "file": "approved/ALLISON_FERRARI_FRONT3Q_L_R01.png",
-    "job": "735a8ebb-3f4a-4edd-baa2-93d14b8d63c9",
-    "qa": "PASS"
-   },
-   "WHEEL_FL": {
-    "file": "approved/ALLISON_FERRARI_WHEEL_FL_R01.png",
-    "job": "41ca2841-bbc5-44ca-bf54-966e6d0662a7",
-    "qa": "PASS"
-   },
-   "DOOR_OPEN_L": {
-    "file": "approved/ALLISON_FERRARI_DOOR_OPEN_L_R01.png",
-    "job": "33187afe-510d-4cf0-8995-f7e8100bdc79",
-    "qa": "PASS"
-   }
-  }
- },
- "_lesson": "Use each car's own approved SIDE_L as the style anchor for its other views. Using another car's illustration as the style reference leaked that car's body (Penny R01)."
+  "_lesson": "Use each car's own approved SIDE_L as the style anchor for its other views. Using another car's illustration as the style reference leaked that car's body (Penny R01)."
 }

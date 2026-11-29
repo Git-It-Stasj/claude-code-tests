@@ -38,3 +38,11 @@
 - **FRONT3Q_L:** same, front three-quarter from the left, low angle. [VSET] [VSTYLE] [VNEG]
 - **WHEEL_FL:** "Hub-height close-up of the front-left wheel: bronze forged 5-split-spoke wheel, plain centre cap, drilled disc, metallic-scarlet front wing and the dark eye-socket headlight edge." [VSTYLE] [VNEG]
 - **DOOR_OPEN_L:** "Pavement-level view of the open **dihedral driver door** raised up and forward at the same angle as the attached open-door photo (use its hinge motion only; ignore its orange colour and wheels), the door taking a section of the roof with it as on the 720S, wide high carbon sill the foot must step over, black racing-seat footwell." [VSTYLE] [VNEG]
+
+## ALLISON_FERRARI R02: WIDEBODY (director, 2026-11-29). Pending authorization
+**Refs:** `source/clean/IMG_9142_widebody_side_MASTER_clean.png`, `IMG_9144_widebody_front_clean.png`, the neutral style crop (3fdc578e). The new SIDE_L R02 then becomes the anchor for the other 3 views (anchor lesson).
+- **SIDE_L:** "Left side profile of a deep ruby-red front-engine V12 grand-touring coupé in widebody form, exactly like the attached side photo: long bonnet with a vent, flared front and rear arches, deep side scallop behind the front wheel, carbon side skirts, wide rear haunches, a **raised rear wing on uprights** above the tail, polished silver 5 twin-spoke wheels, red calipers, plain silver centre caps." [VSET] [VSTYLE] [VNEG; the rear wing is part of this car and must be kept]
+- **FRONT3Q_L:** same car, front three-quarter from the left, low angle; mesh lower grille **without any emblem**; carbon splitter; slim swept headlights lit; wing visible above the roofline. [VSET] [VSTYLE] [VNEG]
+- **WHEEL_FL:** hub-height close-up of the front-left wheel: polished silver 5 twin-spoke, plain cap, red caliper without lettering, drilled disc, flared ruby-red arch above. [VSTYLE] [VNEG]
+- **DOOR_OPEN_L:** pavement-level view of the open conventional front-hinged driver door, carbon sill, black-and-red leather footwell. [VSTYLE] [VNEG]
+- **Cost:** 4 images + about 1 retry ≈ 5 credits, run 2 at a time.

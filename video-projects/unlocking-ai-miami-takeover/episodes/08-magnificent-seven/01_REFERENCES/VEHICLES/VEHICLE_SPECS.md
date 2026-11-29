@@ -54,3 +54,11 @@ All cars are left-hand drive and travel screen-right → screen-left, so the **l
 
 ## Batch 1 recreations (2026-11-29)
 12 views generated (plus 1 retake), all PASS internal QA and **pending director approval** (GATE 01). Contact sheet: `07_QA/MAG7_VEHICLES_BATCH1_contact.jpg`. Files, job IDs and QA notes: `MAG7_VEHICLE_ASSETS.json`.
+
+## Director approvals and changes (2026-11-29, after Batch 3)
+- **Approved:** Rachel, Eva, Sonny, Stan, **Penny (all emerald)**, **Linda (Vantage-design wheels kept, door R02)**.
+- **Walter:** still pending approval.
+- **Allison, body change:** director chose the **widebody 812 with the rear wing** (shape from IMG_9142 side and IMG_9144 front, previously "not for generation"). The stock-body R01 set has moved to `ALLISON_FERRARI/retired/`.
+  - **Widebody locks:** flared front and rear arches; carbon front splitter, side skirts and rear diffuser; deeper front intakes; raised rear wing on uprights above the tail; quad exhausts; polished silver 5 twin-spoke wheels; red calipers.
+  - **Remove:** prancing-horse shields on the wings, bonnet badge, grille horse, the yellow centre caps (make them plain), tuner marks.
+  - The R02 views await generation authorization.
