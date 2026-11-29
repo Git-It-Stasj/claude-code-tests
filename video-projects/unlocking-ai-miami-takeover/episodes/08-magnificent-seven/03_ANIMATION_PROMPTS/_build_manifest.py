@@ -3,7 +3,7 @@ out = sys.argv[1]
 STYLE = "[STYLE] Premium 2.5D Miami graphic-novel illustration: refined ink contours, cinematic cel shading, magenta and orange sunset, purple shadows, golden highlights, tropical surroundings, realistic automotive proportions, believable human anatomy. Same rendering as the attached approved references."
 NEG = "[NEG] No text, letters, typography, speech bubbles, motion lines, logos, badges, emblems, wordmarks, model scripts or watermarks. No photorealism, no anime. No extra people, limbs, cars or duplicated objects."
 PIER = "[PIER] The approved Miami waterfront pier at sunset: ocean and low sun toward SCREEN-LEFT, vehicle entrance toward SCREEN-RIGHT, concrete barrier, smooth pavement, skyline across the water, palms; sun position and shadows exactly as the pier master."
-CARNOTE = "Match the attached vehicle reference exactly: body geometry, paint, wheel design and proportions; left-hand drive; no badges or emblems (series no-logo rule, pending B3); nothing added to the car."
+CARNOTE = "Match the attached vehicle reference exactly: body geometry, paint, wheel design and proportions; left-hand drive; recreated WITHOUT any badges, emblems, wordmarks or model scripts (director, 2026-11-29); nothing added to the car."
 
 cars = [
  # shot wheel, shot foot, name, car, door, footwear, lower
@@ -72,66 +72,60 @@ for w,f,name,car,door,shoe,lower in cars:
      f"Static camera. {door} is open (as the start frame). The foot in the {shoe} extends naturally from the footwell, crosses the sill, lowers and lands firmly on the pavement at about 1.25–1.5s, then a subtle weight transfer and fabric settle. Correct ankle anatomy, one foot only visible stepping, shoe orientation correct. No face, no full body.",
      "Door mechanism correct for this car; contact firm (no float/slide); shoe matches the sheet; one leg; framing identical to the other six")
 
-shot("20","00:40–00:44","Lateral reveal: the seven by the ocean",
+shot("20","00:40–00:43","Lateral reveal: the seven by the ocean",
  ["START (TEAM_01, layered)"],"TEAM_01 (approved), all 7 character sheets, PIER ensemble view",
- "**Recommended: post 2.5D parallax** from layered TEAM_01 (separate layers: sky/ocean, far pier, characters, foreground). Faces are never regenerated. Wind: subtle hair/cloth via a Seedance start=end low-motion pass on the character layer, accepted only if faces hold",
- {"START":"TEAM_01: the seven original employees (Rachel, Eva, Sonny, Stan, Penny, Walter, Linda) standing together along the pier barrier, ocean and sunset behind to screen-left, each fully recognizable per their sheet, distinct poses, full-length, evenly lit by the sunset. Wide 9:16 frame with extra width on the sides for a lateral camera move (deliver at 1.5× width as layered PSD/PNGs). "+PIER},
- "Slow lateral camera slide (left to right) with controlled parallax between layers; subtle wind in hair and clothing. No face changes.",
- "All 7 recognizable; count = 7; no face morph; parallax consistent")
-shot("21","00:44–00:47","Hero shot: Noelle ahead of the seven, all looking screen-left",
- ["START (TEAM_01B)"],"TEAM_01B (approved), sheets, PIER",
- "Post slow push-in on TEAM_01B (+ optional Seedance start=end subtle motion, faces checked)",
- {"START":"TEAM_01B: Noelle standing ahead and centre, the seven behind her in a shallow V, ALL EIGHT looking toward screen-left over the ocean, distinct body language, sunset rim light, exact identities. "+PIER},
- "Slow cinematic push-in. Subtle wind only.",
- "Count = 8; gaze all screen-left; identities hold")
-shot("22","00:47–00:50","Horn beeps; staggered head turns to screen-right",
- ["START (= S21 last frame)","END (TEAM_01B_TURNED)"],"TEAM_01B, TEAM_01B_TURNED, sheets",
- "**Recommended:** per-character head-turn passes (8 face/upper-body crops, each start→end, MiniMax/Seedance), composited back into the plate with 2–6 frame staggered offsets. Fallback: a single full-frame Seedance start+end",
- {"END":"TEAM_01B_TURNED: identical composition, positions, lighting and camera to TEAM_01B; every character's head (and slightly the shoulders) turned toward screen-right, curious and amused expressions. No position swaps."},
- "Per crop: the character holds still for ~0.5s, then turns head toward screen-right over ~0.6s and settles. Body planted. Mouth closed.",
+ "**Recommended: post 2.5D parallax** from layered TEAM_01 (sky/ocean, far pier, characters, foreground). Faces are never regenerated. Optional Seedance start=end low-motion wind pass, accepted only if faces hold",
+ {"START":"TEAM_01: the seven original employees (Rachel, Eva, Sonny with his face visible, Stan, Penny, Walter, Linda) standing together along the pier barrier, ocean and sunset behind to screen-left, each fully recognizable per their sheet, distinct poses, full-length. Deliver about 1.5× frame width, layered. "+PIER},
+ "Slow lateral camera slide with controlled parallax between layers; subtle wind in hair and clothing. No face changes.",
+ "All 7 recognizable; count = 7; no face morph")
+shot("21","00:43–00:47.5","HERO POSE A: Noelle + the seven; title THE MAGNIFICENT SEVEN",
+ ["START (HERO_A, layered)"],"HERO_A formation (approved), 8 sheets, PIER; the parked row of 8 cars behind them",
+ "Post slow push-in on layered HERO_A (+ optional subtle wind pass). Title composited in post (clean + titled)",
+ {"START":"HERO_A: Noelle front and centre, the seven in a shallow V behind her, all looking toward screen-left over the ocean, distinct body language. **Behind the group, their eight cars parked in a row** (FERRARI_01 plus the seven), clear lane behind the row for the drift in S22. Leave an empty slot in the formation where Allison will stand in S27 (not obvious). Headroom for the title. Deliver layered: background / parked cars / characters / foreground. "+PIER},
+ "Slow cinematic push-in; subtle wind. Title 'THE MAGNIFICENT SEVEN' lands on the music hit and holds.",
+ "Count = 8; gaze screen-left; identities; title clear of faces")
+shot("22","00:47.5–00:50.5","Allison's ruby Ferrari drifts behind the parked cars, tyres screeching",
+ ["START","END"],"ALLISON_FERRARI sheet, HERO_A parked row, PIER",
+ "Seedance 2.5 start+end, 4–5s → 3.0s (fallback: MiniMax H3)",
+ {"START":"Low wide angle from the group's side of the parked row: the eight parked cars in the foreground and mid-ground, static. Far right, the deep ruby-red Ferrari 812 entering the lane behind the row, already sideways, rear sliding out, front wheels counter-steering, tyre smoke starting. "+CARNOTE+" "+PIER,
+  "END":"Same camera. The red Ferrari has drifted along behind the full row and is coming to a stop at its far end (screen-left), tyre smoke drifting across the lane, parked cars untouched."},
+ "The ruby-red Ferrari drifts from screen-right to screen-left in the lane behind the parked row: controlled oversteer, rear sliding, front wheels counter-steering, rear tyres spinning and smoking, smooth arc, then it straightens and stops at the end of the row. The parked cars stay perfectly still and are never touched. Static or very slow camera. Driver not revealed.",
+ "Drift physics (slip angle, counter-steer, smoke from the rear tyres); no contact with the parked cars; parked cars unchanged; driver hidden")
+shot("23","00:50.5–00:52.5","The eight turn to see who it is (staggered)",
+ ["START (= HERO_A)","END (HERO_A_TURNED)"],"HERO_A, HERO_A_TURNED, 8 sheets",
+ "**Recommended:** per-character head-turn passes (8 face/upper-body crops, start→end, MiniMax/Seedance), composited into the HERO_A plate with 2–6 frame staggered offsets. Fallback: full-frame Seedance start+end",
+ {"END":"HERO_A_TURNED: identical composition, positions, lighting and camera to HERO_A; every character's head (and slightly the shoulders) turned toward screen-right/back toward the drift, surprised and curious expressions, tyre smoke drifting in the background. No position swaps."},
+ "Per crop: brief hold, then the head turns toward screen-right over about 0.5s and settles; mouths closed; bodies planted.",
  "No position exchange; environment static; stagger natural; identities hold")
-shot("23","00:50–00:53","Ruby-red Ferrari enters: front three-quarter tracking",
- ["START"],"ALLISON_FERRARI sheet (front 3/4), PIER road view",
- "Seedance 2.5 start_image, 4s → 3.0s",
- {"START":"Low front three-quarter view of the deep ruby-red Ferrari 812 Superfast entering the pier from screen-right, heading toward screen-left, headlights on, glossy paint catching the sunset, driver hidden by windscreen reflection. "+CARNOTE+" "+PIER},
- "Camera tracks alongside and slightly ahead of the car as it rolls in at moderate speed, wheels turning naturally, reflections sliding over the bodywork. Driver not revealed. No other vehicles.",
- "Driver hidden; direction right→left; wheel rotation; no badges")
-shot("24","00:53–00:55","Front-wheel arrival: Allison's Ferrari 812 (same master)",
- ["START (= CAMERA_MASTER_WHEEL)","END"],"ALLISON_FERRARI sheet, CAMERA_MASTER_WHEEL",
- "Post-built, as S06–12 (identical stop mark)",
- {"END":"CAMERA_MASTER_WHEEL framing exactly; the ruby-red Ferrari 812's front wheel stopped on the central stop mark; fender and lower bodywork only. "+CARNOTE},
- "As S06–12.",
- "Identical stop pixel to S06–12")
-shot("25","00:55–00:57","Footwear exit: Allison",
+shot("24","00:52.5–00:54","(Optional callback) Allison's footwear hits the pavement",
  ["START","END"],"ALLISON sheet (footwear, lower garment), ALLISON_FERRARI door-open view, CAMERA_MASTER_FOOTWEAR",
- "Seedance 2.5 start+end → 2.0s",
- {"START":"CAMERA_MASTER_FOOTWEAR framing; the Ferrari 812's conventional front-hinged driver door open; Allison's approved footwear and lower garment inside the footwell. "+CARNOTE,
+ "Seedance 2.5 start+end → 1.5s; matches the Act III framing",
+ {"START":"CAMERA_MASTER_FOOTWEAR framing; the Ferrari 812's conventional front-hinged driver door open, tyre smoke wisps at the edges; Allison's approved footwear inside the footwell. "+CARNOTE,
   "END":"Same framing; Allison's shoe planted firmly on the pavement."},
- "As S13–19.",
+ "As S13–19, slightly quicker (1.5s).",
  "Matches S13–19 framing; footwear per sheet")
-shot("26","00:57–01:00","Allison reveal: tilt up from shoes to face; \"Room for one more?\"",
- ["START (tall full-body still)","(lip-sync face crop)"],"ALLISON sheet, ALLISON_FERRARI",
- "**Recommended:** one approved **tall full-body hero still** (about 1080×3800) of Allison beside the car → vertical camera pan in post (identity can't drift), plus subtle Seedance start=end motion on the final face section; lip sync on a face crop (EP06 method). Alternative per directive: a matched cut to the full-body hero frame",
- {"START":"Tall vertical full-body image of ALLISON standing beside the ruby-red Ferrari 812 (door open behind her), from shoes at the bottom to face at the top, confident smile toward screen-right (toward the team). Exact Allison sheet. "+PIER},
- "Camera tilts up from her shoes to her face (post pan). At the top: confident smile; optional line \"Room for one more?\" lip-synced.",
- "Identity per sheet; lip sync if the line is used; non-speakers N/A")
-shot("27","01:00–01:02","Noelle lowers her sunglasses slightly; \"Always.\"",
- ["START","END"],"NOELLE_MASTER_CLOSEUP, NOELLE_EXPR_GLASSES_LOWER",
- "MiniMax H3 / Seedance start+end; per B7: glasses lower 0–1.0s, line 1.0–2.0s with the glasses held; lip sync on the second half only",
- {"START":"Close-up of Noelle, sunglasses on, facing screen-right toward Allison, sunset rim light, mouth closed.",
-  "END":"Same framing; sunglasses lowered slightly down her nose with one finger, one eyebrow raised, warm smile, eyes visible over the frames."},
- "Noelle lowers her sunglasses slightly with one finger, raises an eyebrow and smiles; the glasses then hold still. Optional line \"Always.\" after the glasses stop.",
- "Glasses never slide over the mouth; shirt text if visible")
-shot("28","01:02–01:05","Final hero: all nine (TEAM_02); title composited separately",
- ["START (TEAM_02, layered)"],"**TEAM_02 (approved, not yet supplied)**, all 9 sheets",
- "Post 2.5D parallax/push on layered TEAM_02 (+ subtle Seedance start=end wind pass, faces checked). Titles rendered separately: clean and titled masters",
- {"START":"TEAM_02 as approved: Noelle and all eight employees, exact identities, pier at sunset, the cars behind. Supply layered (background / characters / foreground) with headroom for the title."},
- "Slow cinematic push or drift; subtle ocean, wind and clothing motion. Title 'THE MAGNIFICENT SEVEN', then 'MAKE THAT EIGHT.' composited in post.",
- "Count = 9; identities; title not over faces; clean version has no text")
-
-L = ["# MAG7: Shot-by-Shot Animation Prompt Manifest (v1.0)",
+shot("25","00:54–00:57.5","Allison reveal: \"Did I miss it?\"",
+ ["START (tall full-body still)"],"ALLISON sheet, ALLISON_FERRARI",
+ "Tall full-body still → vertical pan up in post (identity locked) + subtle Seedance start=end on the face section; **lip sync on a face crop** (EP06 method)",
+ {"START":"Tall vertical full-body image of ALLISON standing beside the ruby-red Ferrari 812 (door open, smoke clearing), shoes at the bottom to face at the top, a playful apologetic grin toward screen-left (toward the team). Exact Allison sheet. "+PIER},
+ "Camera tilts up from her shoes to her face (post pan). At the top she says \"Did I miss it?\" (lip-synced).",
+ "Identity per sheet; lip sync quality; mouth closed before the line")
+shot("26","00:57.5–00:59","Noelle reacts: glasses lowered slightly, a smile (no dialogue)",
+ ["START","END"],"NOELLE compact-curls reference (v2, director supplying), NOELLE_EXPR_GLASSES_LOWER",
+ "MiniMax H3 / Seedance start+end, 5s → 1.5s. No lip sync (directive §8 S27 line 'Always.' dropped)",
+ {"START":"Close-up of Noelle (compact curls per the v2 reference) looking toward screen-right at Allison, sunglasses on, mouth closed.",
+  "END":"Same framing; sunglasses lowered slightly with one finger, one eyebrow raised, warm amused smile, mouth closed."},
+ "Noelle lowers her sunglasses slightly with one finger, raises an eyebrow and smiles. Mouth closed throughout.",
+ "Glasses move only as intended; shirt text if visible; mouth closed")
+shot("27","00:59–01:05","HERO POSE B: the exact same pose, now nine; title THE MAGNIFICENT ~~SEVEN~~ EIGHT",
+ ["START (HERO_B = HERO_A + Allison)"],"HERO_A layers, ALLISON hero-pose cutout (or TEAM_02 if supplied), 9 sheets",
+ "**Recommended:** build HERO_B by compositing Allison's approved pose into the HERO_A layers (empty slot), and park her Ferrari at the end of the row, so the 'redo' is pixel-identical. Same push-in move as S21. Titles in post: 'SEVEN' gets a strike-through, then 'EIGHT' is written in. Clean + titled versions",
+ {"START":"HERO_B: identical to HERO_A (same camera, poses, lighting, parked cars), plus ALLISON in the formation slot, looking screen-left like the others, and her ruby Ferrari parked at the end of the row. Layered."},
+ "Same slow push-in as S21. Title 'THE MAGNIFICENT SEVEN' reappears; 'SEVEN' is struck through, and 'EIGHT' is written in on the title accent. Hold to the end.",
+ "Count = 9; pose identical to S21 except Allison; titles clear of faces; clean version has no text")
+L = ["# MAG7: Shot-by-Shot Animation Prompt Manifest (v1.1)",
 "",
-"> Source: `00_ADMIN/MAG7_DIRECTIVE_v1.0.md`. **Nothing here has been generated.** The director supplies all reference and storyboard images. The START/END briefs say what each storyboard frame must contain; the motion prompts are what the video model receives at GATE 04.",
+"> Source: `00_ADMIN/MAG7_DIRECTIVE_v1.0.md` + `00_ADMIN/MAG7_CHANGES_v1.1.md` (new ending, 27 shots). **Nothing here has been generated.** The director supplies all reference and storyboard images. The START/END briefs say what each storyboard frame must contain; the motion prompts are what the video model receives at GATE 04.",
 "> Model notes (verified 2026-11-29): Seedance 2.5 supports `start_image`, `end_image` and up to 30 `image_references` in `omni_reference` mode, 4–30s, up to 1080p. Generated clips are 24 fps, conformed to the 30 fps timeline (blocker B8).",
 "> **Filenames:** `02_STORYBOARD/ACT_0N/MAG7_SHOT_NN_START_R01.png`, `…_END_R01.png`; clips `04_GENERATED_CLIPS/MAG7_SHOT_NN_ANIM_R01.mp4`. Approved versions are never overwritten: new revisions are R02, R03…",
 "> Every image brief and motion prompt carries **[STYLE]** and **[NEG]**:",
@@ -141,8 +135,8 @@ L = ["# MAG7: Shot-by-Shot Animation Prompt Manifest (v1.0)",
 "| Shot | Time | Beat | Frames to supply | Method |", "|---|---|---|---|---|"]
 for n,t,title,frames,refs,method,briefs,motion,qa in S:
     L.append(f"| {n} | {t} | {title} | {', '.join(frames)} | {re.split(r'[,(;]', method)[0].strip().replace('|','/')} |")
-L += ["", "Frames to supply: count each START/END marked above, except the shared wheel master (one image used by 8 shots) and derived frames.", ""]
-acts = {"01":"ACT I — THE ARCHITECT ARRIVES","06":"ACT II — THE SEVEN ARRIVE","13":"ACT III — THE FOOTSTEPS","20":"ACT IV — THE MAGNIFICENT SEVEN","23":"ACT V — THE EIGHTH ARRIVES"}
+L += ["", "Frames to supply: count each START/END marked above, except the shared wheel master (one image used by 7 shots) and derived frames.", ""]
+acts = {"01":"ACT I — THE ARCHITECT ARRIVES","06":"ACT II — THE SEVEN ARRIVE","13":"ACT III — THE FOOTSTEPS","20":"ACT IV — THE MAGNIFICENT SEVEN","22":"ACT V — THE EIGHTH ARRIVES (v1.1 ending)"}
 for n,t,title,frames,refs,method,briefs,motion,qa in S:
     if n in acts: L += ["---", f"## {acts[n]}", ""]
     L += [f"### MAG7_SHOT_{n} · {t} · {title}",
@@ -155,12 +149,13 @@ for n,t,title,frames,refs,method,briefs,motion,qa in S:
           f"- **QA focus:** {qa}", ""]
 L += ["---","## §R Reference requirements (GATE 01)","",
 "| Asset | Folder | Views / panels required |","|---|---|---|",
-"| Each character (×8 + Noelle approved) | `01_REFERENCES/CHARACTERS/<NAME>/` | Full body front, 3/4, side, back; face close-up; expressions; **footwear close-up (side and 3/4)**; **lower garment close-up**. Eva, Stan, Penny and Walter must match their locked EP02/04/05/06 portraits; Sonny per EP03 (face rule B5) |",
+"| Noelle compact-curls reference v2 (new file; the original sheet stays untouched) | `01_REFERENCES/CHARACTERS/NOELLE/` | Front, 3/4, close-up |",
+"| Each character (×8 + Noelle approved) | `01_REFERENCES/CHARACTERS/<NAME>/` | Full body front, 3/4, side, back; face close-up; expressions; **footwear close-up (side and 3/4)**; **lower garment close-up**. Eva, Stan, Penny and Walter must match their locked EP02/04/05/06 portraits; Sonny's face is now revealed (director, 2026-11-29), matching his EP03 app avatar |",
 "| Each vehicle (×8 + FERRARI_01 approved) | `01_REFERENCES/VEHICLES/<OWNER_MAKE>/` | Left side profile; front 3/4; **front-wheel close-up (exact wheel, tyre, caliper)**; **driver door open, low view** (shows the door mechanism); paint swatch. No badges (B3) |",
 "| Pier environment | `01_REFERENCES/ENVIRONMENTS/` | Aerial; road-level from the entrance; stop-position side view; ensemble background; all with the same sun position (screen-left) |",
 "| CAMERA_MASTER_WHEEL | `01_REFERENCES/CAMERA_MASTERS/` | Empty pier pavement at the fixed wheel-shot camera + one example car stopped on the mark (GATE 02) |",
 "| CAMERA_MASTER_FOOTWEAR | `01_REFERENCES/CAMERA_MASTERS/` | Fixed low sill-level framing + one example footfall (GATE 02) |",
-"| TEAM_01, TEAM_01B, TEAM_01B_TURNED, TEAM_02 | `01_REFERENCES/TEAM_FORMATIONS/` | Layered where possible (background / characters / foreground); widths per S20/S28 |",
+"| TEAM_01, HERO_A (Noelle + 7, parked row behind, empty slot for Allison), HERO_A_TURNED, Allison hero-pose cutout (→ HERO_B) | `01_REFERENCES/TEAM_FORMATIONS/` | Layered (background / parked cars / characters / foreground) |",
 ""]
 open(out,"w").write("\n".join(L))
 print(len(S),"shots")

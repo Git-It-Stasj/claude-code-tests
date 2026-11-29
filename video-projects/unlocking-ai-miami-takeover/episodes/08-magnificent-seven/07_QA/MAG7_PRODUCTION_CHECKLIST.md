@@ -1,16 +1,16 @@
 # MAG7 Production Checklist (shot by shot)
 
-Gates follow directive §13. **Nothing advances past an unresolved gate without explicit authorization.** Paid generation needs your approval in your own words naming the scope.
+Gates follow directive §13; shot list per v1.1 (27 shots). **Nothing advances past an unresolved gate without explicit authorization.** Paid generation needs your approval in your own words naming the scope.
 S = start frame, E = end frame. Blockers B1–B13 are in `MAG7_ASSET_INVENTORY_AND_BLOCKERS.md`.
 
 ## GATE 01: references
-- [ ] B1 Episode branches merged (or left; decision recorded)
-- [ ] B3 Vehicle badge/trademark policy decided
-- [ ] B5 Sonny face decision · [ ] B6 Noelle hair confirmed · [ ] B9 CTA end card decision
+- [ ] B1 Episode branches merged (recommended: now, before EP07)
+- [x] B3 Cars recreated without logos · [x] B5 Sonny's face revealed · [x] B6 compact curls (v2 ref pending) · [x] B7 "Always." dropped · [x] B8 30 fps conform
+- [ ] B9 CTA end card decision · [ ] B4 Allison sheet + voice
 - [ ] Characters approved: [ ] Noelle (existing) [ ] Rachel [ ] Eva [ ] Sonny [ ] Stan [ ] Penny [ ] Walter [ ] Linda [ ] Allison
 - [ ] Vehicles approved: [ ] FERRARI_01 (existing) [ ] Lamborghini [ ] Rolls-Royce [ ] McLaren [ ] Bugatti [ ] Lotus [ ] Porsche [ ] Aston Martin [ ] Ferrari 812
 - [ ] Pier environment views (aerial, road, stop position, ensemble), same sun position
-- [ ] Team formations: [ ] TEAM_01 [ ] TEAM_01B [ ] TEAM_01B_TURNED [ ] TEAM_02
+- [ ] Team formations: [ ] TEAM_01 [ ] HERO_A (parked row + Allison slot) [ ] HERO_A_TURNED [ ] Allison hero cutout → HERO_B
 
 ## GATE 02: masters
 - [ ] CAMERA_MASTER_WHEEL (stop mark defined in pixels; overlay template saved to `06_EDIT/`)
@@ -42,15 +42,14 @@ S = start frame, E = end frame. Blockers B1–B13 are in `MAG7_ASSET_INVENTORY_A
 | 17 | 00:34–00:36 | Footwear: PENNY | S+E | PENNY sheet (shoe), PENNY vehicle door, FOOTWEAR master | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
 | 18 | 00:36–00:38 | Footwear: WALTER | S+E | WALTER sheet (shoe), WALTER vehicle door, FOOTWEAR master | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
 | 19 | 00:38–00:40 | Footwear: LINDA | S+E | LINDA sheet (shoe), LINDA vehicle door, FOOTWEAR master | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
-| 20 | 00:40–00:44 | Lateral reveal of the seven | TEAM_01 (layered) | 7 sheets | ☐ | — | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
-| 21 | 00:44–00:47 | Hero: Noelle + seven, look left | TEAM_01B | 8 sheets | ☐ | — | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
-| 22 | 00:47–00:50 | Horns; staggered head turns right | TEAM_01B_TURNED | 8 sheets | ☐ | — | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
-| 23 | 00:50–00:53 | Ruby Ferrari enters, front 3/4 | S | ALLISON Ferrari | ☐ | — | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
-| 24 | 00:53–00:55 | Wheel arrival: Allison | E (+shared master) | ALLISON Ferrari, WHEEL master | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
-| 25 | 00:55–00:57 | Footwear: Allison | S+E | ALLISON sheet, Ferrari door, FOOTWEAR master | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
-| 26 | 00:57–01:00 | Tilt up to Allison; "Room for one more?" | Tall still | ALLISON sheet | ☐ | — | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
-| 27 | 01:00–01:02 | Noelle lowers glasses; "Always." | S+E | Noelle close-up | ☐ | — | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
-| 28 | 01:02–01:05 | Final nine; titles | TEAM_02 (layered) | 9 sheets, TEAM_02 | ☐ | — | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
+| 20 | 00:40–00:43 | Lateral reveal of the seven | TEAM_01 (layered) | 7 sheets | ☐ | — | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
+| 21 | 00:43–00:47.5 | HERO A: Noelle + 7; title SEVEN | HERO_A (layered) | 8 sheets, 8 cars parked | ☐ | — | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
+| 22 | 00:47.5–00:50.5 | Allison drifts behind the parked cars | S+E | ALLISON Ferrari, HERO_A row | ☐ | — | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
+| 23 | 00:50.5–00:52.5 | Eight turn (staggered) | HERO_A_TURNED | 8 sheets | ☐ | — | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
+| 24 | 00:52.5–00:54 | (Optional) Allison footwear | S+E | ALLISON sheet, Ferrari door, FOOTWEAR master | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
+| 25 | 00:54–00:57.5 | Allison reveal: "Did I miss it?" | Tall still | ALLISON sheet | ☐ | — | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
+| 26 | 00:57.5–00:59 | Noelle silent reaction, glasses | S+E | Noelle v2 (compact curls) | ☐ | — | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
+| 27 | 00:59–01:05 | HERO B: same pose + Allison; title SEVEN→EIGHT | HERO_B (composite) | HERO_A layers + Allison cutout | ☐ | — | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
 
 ## Per-clip QA (directive §12 plus series lessons)
 - [ ] ≥5 sampled frames per clip (start, 25/50/75%, end, plus contact moments), strip saved to `07_QA/`
@@ -62,4 +61,4 @@ S = start frame, E = end frame. Blockers B1–B13 are in `MAG7_ASSET_INVENTORY_A
 - [ ] Camera stable (static shots truly static; check the background with a difference image)
 - [ ] No extra limbs, duplicate characters, disappearing cars, text or watermarks
 - [ ] Duration and cut timing on the 30 fps timeline; hard cuts on the beat; no dissolves between cars or characters
-- [ ] Extra attention: S20, S21, S22, S28 (ensemble drift)
+- [ ] Extra attention: S20, S21, S23, S27 (ensemble drift); S22 drift physics (no contact with the parked cars)

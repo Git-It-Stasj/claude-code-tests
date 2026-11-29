@@ -1,4 +1,4 @@
-# MAG7: Asset Inventory and Production Blockers (pre-GATE 01)
+# MAG7: Asset Inventory and Production Blockers (pre-GATE 01) · updated with v1.1 decisions
 
 **Status: audit complete. Nothing has been generated. Production is blocked at GATE 01 (references).**
 Spec: `00_ADMIN/MAG7_DIRECTIVE_v1.0.md`. Audited 2026-11-29.
@@ -24,12 +24,12 @@ Spec: `00_ADMIN/MAG7_DIRECTIVE_v1.0.md`. Audited 2026-11-29.
 | 1 | **Noelle** | `references/noelle/` master sheet plus 8 crops (approved), all branches | ✅ **Available.** See B6: the directive says "compact dark curls"; the master sheet shows voluminous curls |
 | 2 | Rachel | **No visual in any episode** (EP01 shows only a phone waveform) | ❌ **Missing: you are supplying it** |
 | 3 | Eva | Head-and-shoulders portrait on the EP02 laptop (`claude/upbeat-pascal-xxoh4x`) | ⚠️ Face lock only. **Full body, white heel and lower garment missing: you are supplying them** |
-| 4 | Sonny | In person in EP03 (red suit, long black hair, **face always hidden**) (`claude/magical-franklin-jg6v12`) | ⚠️ Lower body (red trousers) partly visible in EP03 S03/S12B. **Black loafer and full sheet missing.** See B5 on his face in shots 20–28 |
+| 4 | Sonny | In person in EP03 (red suit, long black hair, face hidden then; **revealed in MAG7, v1.1**) (`claude/magical-franklin-jg6v12`) | ⚠️ Lower body (red trousers) partly visible in EP03 S03/S12B. **Black loafer and full sheet missing.** See B5 on his face in shots 20–28 |
 | 5 | Stan | Portrait on the EP04 laptop (`claude/lucid-ptolemy-gd6fhb`) | ⚠️ Face lock only. **Full body and footwear missing** |
 | 6 | Penny | Portrait on the EP05 phone (`claude/blissful-ramanujan-qzuufj`) | ⚠️ Face lock only. **Full body and footwear missing** |
 | 7 | Walter | Portrait on the EP06 monitor (`claude/nifty-heisenberg-hwe2th`) | ⚠️ Face lock only. **Full body and footwear missing** |
 | 8 | Linda | **No episode exists on any branch** | ❌ **Missing: you are generating it now** |
-| 9 | Allison | Not in the repo | ❌ **Missing: "separately approved character sheet" needed** |
+| 9 | Allison | Not in the repo | ❌ **Missing: "separately approved character sheet" needed** (full-body images arriving next) |
 
 ### Vehicles (directive §6)
 | Owner | Vehicle | In the repo | Door mechanism to animate (shots 13–19, 25) |
@@ -53,9 +53,9 @@ All cars are left-hand drive and travel right to left, so **the driver side face
 | CAMERA_MASTER_WHEEL: empty pier pavement at the fixed wheel-shot camera, with the stop mark | ❌ Missing (GATE 02) |
 | CAMERA_MASTER_FOOTWEAR: fixed low camera at the driver sill | ❌ Missing (GATE 02) |
 | TEAM_01: the seven standing by the ocean (S20) | ❌ Missing |
-| TEAM_01B: Noelle ahead of the seven, all looking screen-left (S21) | ❌ Missing (not named in the directive, but S21/S22 need it) |
-| TEAM_01B_TURNED: same, all heads turned screen-right (S22 end) | ❌ Missing |
-| **TEAM_02**: the final nine (S28), referenced as "approved" | ❌ **Not found in the repo or on any branch.** Please send it |
+| **HERO_A** (v1.1): Noelle ahead of the seven, the 8 cars parked in a row behind, a lane for the drift, an empty slot for Allison (S21, S23) | ❌ Missing |
+| HERO_A_TURNED: same, heads turned toward the drift (S23 end) | ❌ Missing |
+| Allison hero-pose cutout → **HERO_B** (S27) built by compositing into HERO_A (TEAM_02 not needed if this route is approved) | ❌ Missing |
 
 ## C. Production blockers and decisions (in priority order)
 
@@ -63,26 +63,26 @@ All cars are left-hand drive and travel right to left, so **the driver side face
 |---|---|---|---|
 | **B1** | **Episode assets are split across 6 branches**; nothing is merged | MAG7 needs the EP02–06 likenesses, plate artwork and scripts by path | Approve merging the 5 episode branches into `claude/unlocking-gtai` (non-destructive; I hand-merge the shared files and show you) |
 | **B2** | **Missing references:** 8 character sheets (all but Noelle), 8 vehicles, pier environment, 2 camera masters, 3–4 team formations | GATE 01 cannot pass | You supply them (as you said). Put each in its `01_REFERENCES/…` folder, or attach them in chat and I'll file them. Required views are listed in `03_ANIMATION_PROMPTS/MAG7_PROMPT_MANIFEST.md` §R |
-| **B3** | **Real car makes and logos.** The directive names eight real production cars. Your standing rule (EP01 v8 onward) is **no visible third-party logos**, and every episode painted Ferrari badges out | Image models often add badges and wordmarks. Recognisable branded cars in a commercial ad also carry trademark and trade-dress risk (implied endorsement) | Your call, ideally with brand/legal sign-off. Default I'll apply unless told otherwise: **recognisable silhouettes, no badges, emblems, wordmarks or model scripts, no plates except BBY TIGR**, with `emblem_swap.py` / `delogo_track.py` as the post fallback |
-| B4 | **Allison**: no sheet; no voice for "Room for one more?" | S23–28 are blocked | Send her sheet. If the line stays, I'll prepare 3 voice samples (about 1 credit) |
-| B5 | **Sonny's face.** The director's EP03 rule: his face is never visible in person. Shots 20, 21, 22 and 28 require all characters "individually recognizable" | Direct conflict | Either (a) reveal his face here as a deliberate finale moment (matching his EP03 app avatar), or (b) keep it hidden, recognisable by red suit and hair, with a three-quarter-back pose in the formations |
-| B6 | **Noelle's hair**: the directive says "compact dark curls"; the approved master sheet shows voluminous curls (EP03 drew them compact) | Identity lock | The master sheet wins unless you say otherwise |
-| B7 | **Shot 27 sunglasses vs lip sync.** The EP05 rule says Noelle *holds* her glasses, because models slide them over her mouth and break lip sync. S27 asks her to lower them *and* say "Always." | QA risk | Lower the glasses first (0–1.0s), then say "Always." with the glasses held still (1.0–2.0s); lip sync only that second half |
-| B8 | **30 fps.** The series ran at 24 fps, and generated clips come out at 24 fps | Duplicating frames from 24→30 makes spinning wheels and pans judder | Edit on a 30 fps timeline. Render post-built shots natively at 30. Conform generated clips with Topaz motion interpolation (`apo-8`), judged per shot. Re-quoted at the spend gate |
+| **B3** | **Real car makes and logos.** The directive names eight real production cars. Your standing rule (EP01 v8 onward) is **no visible third-party logos**, and every episode painted Ferrari badges out | Image models often add badges and wordmarks. Recognisable branded cars in a commercial ad also carry trademark and trade-dress risk (implied endorsement) | ✅ RESOLVED v1.1: director supplies car images; recreated without logos. |
+| B4 | **Allison**: no sheet; no voice for "Did I miss it?" (v1.1 line) | S23–28 are blocked | Send her sheet. If the line stays, I'll prepare 3 voice samples (about 1 credit) |
+| B5 | **Sonny's face.** The director's EP03 rule: his face is never visible in person. Shots 20, 21, 22 and 28 require all characters "individually recognizable" | Direct conflict | ✅ RESOLVED v1.1: Sonny's face is revealed. |
+| B6 | **Noelle's hair**: the directive says "compact dark curls"; the approved master sheet shows voluminous curls (EP03 drew them compact) | Identity lock | ✅ RESOLVED v1.1: compact curls; the director supplies a v2 reference (new file). |
+| B7 | **Shot 27 sunglasses vs lip sync.** The EP05 rule says Noelle *holds* her glasses, because models slide them over her mouth and break lip sync. S27 asks her to lower them *and* say "Always." | QA risk | ✅ RESOLVED v1.1: "Always." dropped; silent glasses reaction. |
+| B8 | **30 fps.** The series ran at 24 fps, and generated clips come out at 24 fps | Duplicating frames from 24→30 makes spinning wheels and pans judder | ✅ RESOLVED v1.1: approved as recommended. |
 | B9 | **No call to action.** Every episode ended on the evergreen end card and registration link. The directive ends on the title | Marketing | Confirm: title only, or add the evergreen end card after "MAKE THAT EIGHT." (a separate version) |
 | B10 | **Engine authenticity.** Generated engine SFX can suggest a V12, V10 or flat-six, but they are not recordings of these cars | §9 says "broadly correspond", which generated audio can meet | Generated, character-matched engines (cue sheet in `05_AUDIO/`). Licensed real recordings only if you supply them |
 | B11 | **Wheel montage precision** (identical stop position, beat sync, hard match cuts) | Generative video won't land 7 cars on the same pixel at the same frame | **Build shots 06–12 and 24 in post** from each car's approved end frame: cut out, translate right to left with an ease-out timed to the beat, wheel rotation = distance ÷ wheel radius, a 2–3px suspension settle, contact shadow. Identical stop guaranteed, 0 credits. Seedance start/end frames as the fallback |
 | B12 | **Ensemble identity drift** (S20–22, S28) | Highest-risk shots | Build S20 and S28 as **2.5D parallax from layered approved stills** (faces never regenerated). S21 is a post push-in. **S22 head turns**: per-character face crops animated individually (start/end), then composited with staggered offsets. Full-frame Seedance only as a fallback |
 | B13 | **16:9** | Needs native landscape assets | Deferred until you supply landscape frames |
 
-## D. Gate status
+## D. Gate status (v1.1)
 | Gate | Status | Blocked by |
 |---|---|---|
-| GATE 01 references | ⛔ Blocked | B1–B6, B13 (16:9 only) |
+| GATE 01 references | ⛔ Blocked | B2 (images incoming), B4; B1 merge decision; B13 (16:9 only) |
 | GATE 02 wheel and footwear masters | ⛔ | GATE 01 |
 | GATE 03 storyboard frames | ⛔ | GATE 02 |
 | GATE 04 clips | ⛔ | GATE 03 + spend authorization in your own words |
-| GATE 05 rough cut and sound | ⛔ | GATE 04, B7–B10 |
+| GATE 05 rough cut and sound | ⛔ | GATE 04, B10 |
 | GATE 06 titles and export | ⛔ | GATE 05, B9 |
 
 ## E. What's ready now
