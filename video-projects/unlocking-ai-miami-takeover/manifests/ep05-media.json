@@ -1,0 +1,80 @@
+{
+  "_note": "EP05 Higgsfield media IDs (uploaded keyframes) and generation jobs.",
+  "keyframes": {
+    "S07_noelle_closeup": "3b342f23-d28a-4e4c-923f-db251c5dc47e",
+    "S10_start_clean": "e8ce1a65-ff41-4355-b115-b5fff13e531f",
+    "S10_end_cards": "d320c891-05c9-4514-8ef0-85f3f49795ea",
+    "S11a_card_reveal": "eedc500c-eaed-4c24-991b-9197fa1da771",
+    "S11b_handoff": "5a713df2-a1fd-4997-a008-4eeee6a74dc6",
+    "S01_arrival": "492a7927-445d-4307-b6e4-6cffee60fa85",
+    "S02_enters": "75d46085-ae22-42cd-ba1c-2ee09d7e549d",
+    "S03_ambush": "05893a3a-09b6-4d12-a63a-0459cd8805c2",
+    "S04_sunglasses_referrals": "c48ce71e-fb6c-411c-9956-9798e18e52c1",
+    "S05_finger_count": "2fe7f0a7-8c19-43d1-8abf-71bf9545351d",
+    "S06_and_google": "46a08eb8-aa98-4e9c-b3b1-30409169e26c",
+    "S08_website": "b204f37e-6145-4a1d-bfac-6bd508b0df08",
+    "S09_penny_screen_clean": "33e28278-0acc-4602-9702-6316e549255f",
+    "S09_penny_screen_features": "fe2cca00-157b-45b1-9cd5-f2a0e8f3f4b7",
+    "S11c_retrieval": "4f17cfce-67d7-44d6-b543-53542e78b46c",
+    "S12A_walkout": "cf05cc4d-4579-42f3-81c7-0f097254f933",
+    "S12B_driveaway": "5e590e41-10fc-43d2-a6ef-03ba9c45b3fb"
+  },
+  "jobs": {
+    "S07_t1": {
+      "job": "75718faf-b3b9-4019-8ce7-75d81a5bb47b",
+      "model": "kling_o3_flf pro, sound off, 4s",
+      "qa": "Identity OK; glasses drop to mouth level from 2.6s (covers mouth). Usable 0-2.3s. Retake proposed."
+    },
+    "S10_t1": {
+      "job": "e940e39d-0380-4d77-b0a4-9c25ef651d89",
+      "model": "kling_o3_flf pro, sound off, 8s, start+end",
+      "qa": "0-3.2s good; cards garbled 3.4-4.6s and out of order (1,4,2,3); crisp from 5.2s; badge from 6.4s."
+    },
+    "S11a_t1": {
+      "job": "2cb91dd3-1af5-42a7-96ab-b9c24c5232c5",
+      "model": "kling_o3_flf pro, sound off, 4s, start+end",
+      "qa": "PASS: one card, one phone; card drawn from blazer at chest, extended at waist height; both characters move; identity and shirt hold across 8 sampled frames."
+    },
+    "S07_t2": {
+      "job": "a7631f40-937c-4663-9ef1-b6af8e60c250",
+      "model": "kling_o3_flf pro, sound off, 4s",
+      "prompt_fix": "glasses stop at tip of nose",
+      "qa": "FAIL: glasses cross the upper lip from 1.8s (qa/EP05_S07_t2_mouth.jpg). Retired."
+    },
+    "S07_lipsync_t1": {
+      "job": "884fb50a-a8a6-4986-b0a1-415abf41d9fb",
+      "model": "sync_so cut_off, default face detection",
+      "audio": "audio/voices/ep05/lipsync/S07_L06.mp3 (L06 at 0.3s, 2.9s)",
+      "audio_media_id": "daf1bf9f-4615-40b2-92a9-d5684e205e4f",
+      "cost": 10.35,
+      "qa": "PASS (visual): glasses stay at the nose, face not distorted, mouth closed before the line and opening on 'We need to talk' (1.7-2.3s). User to judge sync by ear."
+    }
+  },
+  "edits": {
+    "S10_cards_v1": {
+      "file": "episodes/05-penny-seo-content/clips/final/S10_cards_v1.mp4",
+      "script": "scripts/ep05_s10_cards.py",
+      "source": "S10_t1",
+      "len": 6.96,
+      "qa": "Cards fly out in order 1-2-3-4 (3.0-4.6s), exact text from the approved end frame, held on top through the tail; gold badge lights ~6.0s."
+    },
+    "S10_cards_v2": {
+      "file": "episodes/05-penny-seo-content/clips/final/S10_cards_v2.mp4",
+      "script": "scripts/ep05_s10_cards.py",
+      "len": 6.96,
+      "qa": "v1 plus the gold 'Draft ready for review' pill popping in at 5.0s (user's call); v1 retired."
+    },
+    "S07_slow_v1": {
+      "file": "episodes/05-penny-seo-content/clips/final/S07_slow_v1.mp4",
+      "source": "S07_t1 0-2.3s",
+      "filter": "setpts x1.2609, minterpolate blend",
+      "len": 2.875,
+      "media_id": "9e80b1eb-16ce-4fc3-a938-97941e607e28"
+    },
+    "S07_lipsync_v1": {
+      "file": "episodes/05-penny-seo-content/clips/final/S07_lipsync_v1.mp4",
+      "len": 2.875,
+      "has_audio": "L06 at 0.3s"
+    }
+  }
+}

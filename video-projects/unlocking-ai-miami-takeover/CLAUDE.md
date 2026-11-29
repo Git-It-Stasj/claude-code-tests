@@ -43,6 +43,7 @@
 - Voices (Ep03): Val = Ines (`023ebf5e-1970-40d8-825c-a5ef6a1dd4ff`, stab 0.4), Sonny = Caspian (`ef70cc83-3015-4bad-9359-0ea968c43ec0`, stab 0.6, phone `device_eq` on his app line).
 - Sonny's face stays hidden in person; his face on the app avatar is intentional (director, Ep03).
 - Voices (Ep02): Exec = Gia (`530df032-c311-483b-a750-cb3c9e1bcdfd`, stab 0.4), Eva = Imogen (`3811e986-0891-47cf-a1f5-78a1d62a547a`, stab 0.6, laptop `device_eq`). New supporting characters and employees still get 3 candidate samples before use.
+- Voices are approved and fixed: Noelle = Sloane, Owner = Marcus, Rachel = Emily, EP05 Penny = Tamsin, Eva (EP02) = Imogen (never reuse it), EP05 owner Mimi = Zoe with the `_fast` post-process (+12% speed, ~+1 semitone; IDs and filter in `manifests/reference-assets.json`).
 - In Ep01, Noelle is voiceover after shot 10: no lip sync or mouth animation from there on. Lip sync only shots where the speaker is on screen.
 - BBY TIGR is a recurring plate detail.
 - Registration: https://stan.store/noelleai/unlockingai. The link sits low in frame, under the car.
@@ -102,3 +103,7 @@
 - Iterate in this same session ("in [file], change X to Y, keep Z") rather than starting a new chat per change.
 - Before paid generation or a large build, state the scope and credit estimate and confirm before running it.
 - Before building an asset from scratch, check whether an existing script, template or clip can be extended instead.
+
+## Noelle's sunglasses (user's call, EP05)
+
+- Noelle holds her sunglasses without lowering them. Image-to-video models keep sliding them down over her mouth (EP05 S07, two takes), which breaks lip sync. Prompt: "holds her sunglasses where they are; they do not move or lower at all".

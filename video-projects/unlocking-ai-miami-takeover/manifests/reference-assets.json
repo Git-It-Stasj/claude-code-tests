@@ -194,6 +194,28 @@
    "similarity_boost": 0.8,
    "status": "approved (Ep03 director pick)",
    "fx": "device_eq (phone speaker) on L8 only"
-  }
+  },
+  "MIMI_VOICE": {
+   "provider": "ElevenLabs v4 via Higgsfield",
+   "model": "elevenlabs_v4",
+   "voice_type": "preset",
+   "voice_id": "d0374db1-44b9-4f05-939e-0a9ae9dbbe6a",
+   "preset_name": "Zoe",
+   "stability": 0.3,
+   "similarity_boost": 0.8,
+   "post": "ffmpeg -af asetrate=44100*1.06,aresample=44100,atempo=1.06 (+12% speed, ~+1 semitone)",
+   "status": "approved (EP05 owner Mimi, director picked fast take F)"
+  },
+  "PENNY_VOICE": {
+   "provider": "ElevenLabs v4 via Higgsfield",
+   "model": "elevenlabs_v4",
+   "voice_type": "preset",
+   "voice_id": "9eb5a147-c322-4f8a-8bc5-a30679dfaf5c",
+   "preset_name": "Tamsin",
+   "stability": 0.5,
+   "similarity_boost": 0.8,
+   "status": "approved (EP05 AI employee Penny)"
+  },
+  "EVA_VOICE_NOTE": "Imogen (3811e986-0891-47cf-a1f5-78a1d62a547a) is Eva's voice (EP02). Do not reuse for another character."
  }
 }

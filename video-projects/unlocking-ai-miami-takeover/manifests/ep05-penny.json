@@ -1,0 +1,355 @@
+{
+  "episode": "05",
+  "title": "Penny: The Best-Kept Secret in Miami",
+  "frame": [
+    1080,
+    1920
+  ],
+  "episode_dir": "episodes/05-penny-seo-content",
+  "event": "events/evergreen.json",
+  "invite_slot": "L6b_ep05",
+  "music_file": "audio/music/ep05_synthwave_55s.mp3",
+  "_note": "Long cut v6 (user call): v5 picture + music bed + Comment CHALLENGE invite VO and end card tag.",
+  "shots": [
+    {
+      "id": "S01",
+      "t": [
+        0.0,
+        3.0
+      ],
+      "file": "clips/final/S01_delogo.mp4",
+      "in": 0.0,
+      "native_audio_db": -4
+    },
+    {
+      "id": "S02",
+      "t": [
+        3.0,
+        7.8
+      ],
+      "file": "clips/raw/S02_t3.mp4",
+      "in": 0.0,
+      "orig_file": "clips/raw/S02_t2.mp4",
+      "retired_file": "clips/raw/S02_wan.mp4",
+      "gen": "kling_o3_flf pro, Mimi turns to Noelle (VO-style, no lip sync), Noelle silent eyebrow"
+    },
+    {
+      "id": "S03",
+      "t": [
+        7.8,
+        11.8
+      ],
+      "file": "clips/final/S03_ls.mp4",
+      "in": 0.0,
+      "orig_file": "clips/raw/S03_t3.mp4",
+      "lipsynced": true
+    },
+    {
+      "id": "S04",
+      "t": [
+        11.8,
+        12.95
+      ],
+      "file": "clips/final/S04_ls.mp4",
+      "in": 0.0,
+      "orig_file": "clips/raw/S04_t1.mp4",
+      "lipsynced": true
+    },
+    {
+      "id": "S04b",
+      "t": [
+        12.95,
+        15.9
+      ],
+      "file": "clips/final/S04b_ls.mp4",
+      "in": 0.0,
+      "lipsynced": true,
+      "gen": "Kling o3 extension from S04_ls@1.125s (Mimi counts on fingers) + sync_so; replaces S05 (user call)",
+      "retired": "S05 finger-count shot (Noelle pose mismatch)"
+    },
+    {
+      "id": "S06",
+      "t": [
+        15.9,
+        18.95
+      ],
+      "file": "clips/final/S06_ls.mp4",
+      "in": 0.0,
+      "orig_file": "clips/raw/S06_t1.mp4",
+      "lipsynced": true
+    },
+    {
+      "id": "S07",
+      "t": [
+        18.95,
+        21.825
+      ],
+      "file": "clips/final/S07_lipsync_v1.mp4",
+      "in": 0.0
+    },
+    {
+      "id": "S08",
+      "t": [
+        21.825,
+        26.65
+      ],
+      "file": "clips/final/S08_ls5.mp4",
+      "in": 0.0,
+      "orig_file": "clips/raw/S08_t1.mp4",
+      "lipsynced": true,
+      "retired_file": "clips/final/S08_ls4.mp4",
+      "gen": "S08_ls2 0-3.1s + Kling flf start=end S08_ext_start, Mimi turns face to camera (t3a) 0.1-1.833s with sync_so L08"
+    },
+    {
+      "id": "S09",
+      "t": [
+        26.65,
+        30.65
+      ],
+      "file": "clips/raw/S09_t1.mp4",
+      "in": 0.9
+    },
+    {
+      "id": "S10",
+      "t": [
+        30.65,
+        35.65
+      ],
+      "file": "clips/final/S10_cards_v4.mp4",
+      "in": 0.0
+    },
+    {
+      "id": "S11a",
+      "t": [
+        35.65,
+        39.492
+      ],
+      "file": "clips/final/S11a_ls2.mp4",
+      "in": 0.0,
+      "orig_file": "clips/raw/S11a_t1.mp4",
+      "lipsynced": true,
+      "retired_file": "clips/raw/S11a_wan.mp4",
+      "gen": "kling_o3_flf take 2 (start+end) + sync_so segments"
+    },
+    {
+      "id": "S11b",
+      "t": [
+        39.492,
+        42.45
+      ],
+      "file": "clips/final/S11b_hold_long.mp4",
+      "in": 0.0,
+      "retired_file": "clips/final/S11b_handoff_long.mp4",
+      "gen": "S11a_ls2 tail (card held out, slowed) dissolved into S11b_t1 0-2.0; no Kling bridge, so Noelle never pulls the card back"
+    },
+    {
+      "id": "S11bc",
+      "t": [
+        42.45,
+        43.95
+      ],
+      "file": "clips/raw/S11bc_handoff_c.mp4",
+      "in": 0.0,
+      "speed": 2.0,
+      "gen": "Kling flf start=S11b_t1@2.0, end=S11c_ls@0.2 (take c), played 2x; arm retract reduced to a flick"
+    },
+    {
+      "id": "S11c",
+      "t": [
+        43.95,
+        45.95
+      ],
+      "file": "clips/final/S11c_ls.mp4",
+      "in": 0.2,
+      "orig_file": "clips/raw/S11c_t1.mp4",
+      "lipsynced": true
+    },
+    {
+      "id": "S12A",
+      "t": [
+        45.95,
+        47.95
+      ],
+      "file": "clips/raw/S12A_t1.mp4",
+      "in": 0.0
+    },
+    {
+      "id": "S12B",
+      "t": [
+        47.95,
+        52.95
+      ],
+      "file": "clips/raw/S12B_t1.mp4",
+      "in": 0.0,
+      "native_audio_db": -3
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "L01",
+      "who": "MIMI",
+      "at": 3.3,
+      "file": "audio/voices/ep05/L01_mimi.mp3",
+      "text": "Hiiii! Oh my gosh! That outfit! Are you here for a facial?"
+    },
+    {
+      "id": "L02",
+      "who": "NOELLE",
+      "at": 8.2,
+      "file": "audio/voices/ep05/L02_noelle.mp3",
+      "text": "Love the energy. How do people find you?"
+    },
+    {
+      "id": "L03",
+      "who": "MIMI",
+      "at": 12.1,
+      "file": "audio/voices/ep05/L03_mimi.mp3",
+      "text": "Referrals! Friends, cousins\u2014even someone's dentist!",
+      "cap_parts": [
+        [
+          0,
+          "Referrals!"
+        ],
+        [
+          0.95,
+          "Friends, cousins\u2014even someone's dentist!"
+        ]
+      ]
+    },
+    {
+      "id": "L04",
+      "who": "NOELLE",
+      "at": 16.1,
+      "file": "audio/voices/ep05/L04_noelle.mp3",
+      "text": "And Google?"
+    },
+    {
+      "id": "L05",
+      "who": "MIMI",
+      "at": 17.5,
+      "file": "audio/voices/ep05/L05_mimi.mp3",
+      "text": "Does Google do referrals?"
+    },
+    {
+      "id": "L06",
+      "who": "NOELLE",
+      "at": 19.25,
+      "file": "audio/voices/ep05/L06_noelle.mp3",
+      "text": "Girl. We need to talk."
+    },
+    {
+      "id": "L07",
+      "who": "NOELLE",
+      "at": 22.05,
+      "file": "audio/voices/ep05/L07_noelle.mp3",
+      "text": "Beautiful business. Where's your content?"
+    },
+    {
+      "id": "L08",
+      "who": "MIMI",
+      "at": 25.2,
+      "file": "audio/voices/ep05/L08_mimi.mp3",
+      "text": "I don't know what to write!"
+    },
+    {
+      "id": "L09",
+      "who": "NOELLE",
+      "at": 26.95,
+      "file": "audio/voices/ep05/L09_noelle.mp3",
+      "text": "Relax. I know a gal. Meet Penny.",
+      "cap_y": 1660
+    },
+    {
+      "id": "L10",
+      "who": "PENNY",
+      "at": 33.15,
+      "file": "audio/voices/ep05/L10_penny.mp3",
+      "text": "Your first article is ready for review.",
+      "cap_y": 150
+    },
+    {
+      "id": "L11",
+      "who": "MIMI",
+      "at": 35.892,
+      "file": "audio/voices/ep05/L11_mimi.mp3",
+      "text": "She writes blogs about MY business?!"
+    },
+    {
+      "id": "L12",
+      "who": "NOELLE",
+      "at": 38.092,
+      "file": "audio/voices/ep05/L12_noelle.mp3",
+      "text": "Exactly."
+    },
+    {
+      "id": "L13",
+      "who": "NOELLE",
+      "at": 39.492,
+      "slot": "L6b_ep05",
+      "text": "Unlocking AI Challenge. Grab your seat at the link if you're ready.",
+      "cap_through": "S11bc"
+    },
+    {
+      "id": "L14",
+      "who": "MIMI",
+      "at": 44.05,
+      "file": "audio/voices/ep05/L14_mimi.mp3",
+      "text": "Oh, ABSOLUTELY!"
+    }
+  ],
+  "overlays": [
+    {
+      "kind": "title",
+      "t": [
+        0.3,
+        2.8
+      ]
+    },
+    {
+      "kind": "endcard",
+      "t": [
+        48.95,
+        52.95
+      ]
+    }
+  ],
+  "end_card": {
+    "lines": [
+      "UNLOCKING AI CHALLENGE",
+      "BUILD AN AI-AMPLIFIED BUSINESS",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "registration": "stan.store/noelleai/unlockingai"
+  },
+  "show_promo": false,
+  "music_db": -16,
+  "sfx": [
+    {
+      "shot": "S10",
+      "off": 0.75,
+      "file": "audio/sfx/ping_1.wav",
+      "gain_db": -14
+    },
+    {
+      "shot": "S10",
+      "off": 1.15,
+      "file": "audio/sfx/ping_2.wav",
+      "gain_db": -14
+    },
+    {
+      "shot": "S10",
+      "off": 1.55,
+      "file": "audio/sfx/ping_3.wav",
+      "gain_db": -14
+    },
+    {
+      "shot": "S10",
+      "off": 1.95,
+      "file": "audio/sfx/ping_4.wav",
+      "gain_db": -14
+    }
+  ]
+}

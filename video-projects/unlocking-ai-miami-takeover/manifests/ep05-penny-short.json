@@ -1,0 +1,319 @@
+{
+  "episode": "05",
+  "title": "Penny: The Best-Kept Secret in Miami",
+  "frame": [
+    1080,
+    1920
+  ],
+  "episode_dir": "episodes/05-penny-seo-content",
+  "event": "events/evergreen.json",
+  "invite_slot": "L6b_ep05",
+  "music_file": "audio/music/ep05_synthwave_55s.mp3",
+  "_note": "v7-short (user calls): full S02 + full L01; S07 removed; \"Exactly.\" back with the invite starting right after it; end card CTA \"Comment KEY\" via events/evergreen-comment-key.json. Earlier v6-short trims kept.",
+  "shots": [
+    {
+      "id": "S01",
+      "t": [
+        0,
+        1.0
+      ],
+      "file": "clips/final/S01_delogo.mp4",
+      "in": 2.0,
+      "native_audio_db": -4
+    },
+    {
+      "id": "S02",
+      "t": [
+        1.0,
+        5.8
+      ],
+      "file": "clips/raw/S02_t3.mp4",
+      "in": 0.0
+    },
+    {
+      "id": "S03",
+      "t": [
+        5.8,
+        9.8
+      ],
+      "file": "clips/final/S03_ls.mp4",
+      "in": 0.0
+    },
+    {
+      "id": "S04",
+      "t": [
+        9.8,
+        10.75
+      ],
+      "file": "clips/final/S04_ls.mp4",
+      "in": 0.2
+    },
+    {
+      "id": "S04b",
+      "t": [
+        10.75,
+        13.6
+      ],
+      "file": "clips/final/S04b_ls.mp4",
+      "in": 0.0
+    },
+    {
+      "id": "S06",
+      "t": [
+        13.6,
+        16.5
+      ],
+      "file": "clips/final/S06_ls.mp4",
+      "in": 0.15
+    },
+    {
+      "id": "S08",
+      "t": [
+        16.5,
+        19.58
+      ],
+      "file": "clips/final/S08_ls5.mp4",
+      "in": 1.75,
+      "retired_file": "clips/final/S08_ls4.mp4",
+      "gen": "S08_ls2 0-3.1s + Kling flf start=end S08_ext_start, Mimi turns face to camera (t3a) 0.1-1.833s with sync_so L08"
+    },
+    {
+      "id": "S09",
+      "t": [
+        19.58,
+        22.18
+      ],
+      "file": "clips/raw/S09_t1.mp4",
+      "in": 1.4
+    },
+    {
+      "id": "S10",
+      "t": [
+        22.18,
+        25.68
+      ],
+      "file": "clips/final/S10_cards_short.mp4",
+      "in": 0.0
+    },
+    {
+      "id": "S11a",
+      "t": [
+        25.68,
+        28.98
+      ],
+      "file": "clips/final/S11a_ls2.mp4",
+      "in": 0.0
+    },
+    {
+      "id": "S11b",
+      "t": [
+        28.98,
+        31.938
+      ],
+      "file": "clips/final/S11b_hold_short.mp4",
+      "in": 0.042,
+      "retired_file": "clips/final/S11b_handoff_short.mp4",
+      "gen": "S11a_ls2 tail (card held out, slowed) dissolved into S11b_t1 0-2.0; no Kling bridge, so Noelle never pulls the card back"
+    },
+    {
+      "id": "S11bc",
+      "t": [
+        31.938,
+        33.438
+      ],
+      "file": "clips/raw/S11bc_handoff_c.mp4",
+      "in": 0.0,
+      "speed": 2.0,
+      "gen": "Kling flf start=S11b_t1@2.0, end=S11c_ls@0.2 (take c), played 2x; arm retract reduced to a flick"
+    },
+    {
+      "id": "S11c",
+      "t": [
+        33.438,
+        34.938
+      ],
+      "file": "clips/final/S11c_ls.mp4",
+      "in": 0.2
+    },
+    {
+      "id": "S12A",
+      "t": [
+        34.938,
+        36.538
+      ],
+      "file": "clips/raw/S12A_t1.mp4",
+      "in": 0.2
+    },
+    {
+      "id": "S12B",
+      "t": [
+        36.538,
+        39.538
+      ],
+      "file": "clips/raw/S12B_t1.mp4",
+      "in": 0.5,
+      "native_audio_db": -3
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "L01",
+      "who": "MIMI",
+      "at": 1.3,
+      "file": "audio/voices/ep05/L01_mimi.mp3",
+      "text": "Hiiii! Oh my gosh! That outfit! Are you here for a facial?"
+    },
+    {
+      "id": "L02",
+      "who": "NOELLE",
+      "at": 6.2,
+      "file": "audio/voices/ep05/L02_noelle.mp3",
+      "text": "Love the energy. How do people find you?"
+    },
+    {
+      "id": "L03",
+      "who": "MIMI",
+      "at": 9.9,
+      "file": "audio/voices/ep05/L03_mimi.mp3",
+      "text": "Referrals! Friends, cousins\u2014even someone's dentist!",
+      "cap_parts": [
+        [
+          0,
+          "Referrals!"
+        ],
+        [
+          0.95,
+          "Friends, cousins\u2014even someone's dentist!"
+        ]
+      ]
+    },
+    {
+      "id": "L04",
+      "who": "NOELLE",
+      "at": 13.65,
+      "file": "audio/voices/ep05/L04_noelle.mp3",
+      "text": "And Google?"
+    },
+    {
+      "id": "L05",
+      "who": "MIMI",
+      "at": 15.05,
+      "file": "audio/voices/ep05/L05_mimi.mp3",
+      "text": "Does Google do referrals?"
+    },
+    {
+      "id": "L07",
+      "who": "NOELLE",
+      "at": 16.715,
+      "file": "audio/voices/ep05/short/L07s.mp3",
+      "text": "Where's your content?"
+    },
+    {
+      "id": "L08",
+      "who": "MIMI",
+      "at": 18.125,
+      "file": "audio/voices/ep05/L08_mimi.mp3",
+      "text": "I don't know what to write!"
+    },
+    {
+      "id": "L09",
+      "who": "NOELLE",
+      "at": 19.73,
+      "file": "audio/voices/ep05/short/L09s.mp3",
+      "text": "I know a gal. Meet Penny.",
+      "cap_y": 1660
+    },
+    {
+      "id": "L10",
+      "who": "PENNY",
+      "at": 23.18,
+      "file": "audio/voices/ep05/L10_penny.mp3",
+      "text": "Your first article is ready for review.",
+      "cap_y": 150
+    },
+    {
+      "id": "L11",
+      "who": "MIMI",
+      "at": 25.922,
+      "file": "audio/voices/ep05/L11_mimi.mp3",
+      "text": "She writes blogs about MY business?!"
+    },
+    {
+      "id": "L12",
+      "who": "NOELLE",
+      "at": 28.122,
+      "file": "audio/voices/ep05/L12_noelle.mp3",
+      "text": "Exactly."
+    },
+    {
+      "id": "L13",
+      "who": "NOELLE",
+      "at": 28.98,
+      "slot": "L6b_ep05",
+      "text": "Unlocking AI Challenge. Grab your seat at the link if you're ready.",
+      "cap_through": "S11bc"
+    },
+    {
+      "id": "L14",
+      "who": "MIMI",
+      "at": 33.538,
+      "file": "audio/voices/ep05/L14_mimi.mp3",
+      "text": "Oh, ABSOLUTELY!"
+    }
+  ],
+  "overlays": [
+    {
+      "kind": "title",
+      "t": [
+        0.1,
+        2.2
+      ]
+    },
+    {
+      "kind": "endcard",
+      "t": [
+        36.738,
+        39.538
+      ]
+    }
+  ],
+  "end_card": {
+    "lines": [
+      "UNLOCKING AI CHALLENGE",
+      "BUILD AN AI-AMPLIFIED BUSINESS",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "registration": "stan.store/noelleai/unlockingai"
+  },
+  "show_promo": false,
+  "music_db": -16,
+  "sfx": [
+    {
+      "shot": "S10",
+      "off": 0.3,
+      "file": "audio/sfx/ping_1.wav",
+      "gain_db": -14
+    },
+    {
+      "shot": "S10",
+      "off": 0.55,
+      "file": "audio/sfx/ping_2.wav",
+      "gain_db": -14
+    },
+    {
+      "shot": "S10",
+      "off": 0.8,
+      "file": "audio/sfx/ping_3.wav",
+      "gain_db": -14
+    },
+    {
+      "shot": "S10",
+      "off": 1.05,
+      "file": "audio/sfx/ping_4.wav",
+      "gain_db": -14
+    }
+  ]
+}
