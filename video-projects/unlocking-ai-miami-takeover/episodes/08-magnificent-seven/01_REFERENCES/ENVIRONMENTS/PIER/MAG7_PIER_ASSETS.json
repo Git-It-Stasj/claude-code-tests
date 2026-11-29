@@ -9,27 +9,51 @@
       "status": "kept by director as the entry reference (cars drive in from the right)"
     },
     "ROAD": {
-      "file": "approved/PIER_ROAD_R01.png",
-      "job": "3a58e489-bf6c-4828-a00b-c04612e75fd6",
+      "file": "approved/PIER_ROAD_R02.png",
+      "job": "96451370-f0fd-4869-956c-f3842bb57da5",
       "shots": "S02",
       "qa": "PASS",
-      "status": "REJECTED by director 2026-11-29 (see layout_v2); retake R02 pending approval"
+      "status": "pending director approval",
+      "note": "Low camera (~40 cm), axis parallel to barrier; barrier screen-left; wide-open lot, no right palms.",
+      "retired_R01": {
+        "file": "retired/PIER_ROAD_R01.png",
+        "job": "3a58e489-bf6c-4828-a00b-c04612e75fd6",
+        "shots": "S02",
+        "qa": "PASS",
+        "status": "RETIRED (layout v2)"
+      }
     },
     "STOP": {
-      "file": "approved/PIER_STOP_R01.png",
-      "job": "ca221c74-a4cf-47b1-a120-85c032eec982",
+      "file": "approved/PIER_STOP_R02.png",
+      "job": "6fc367fb-197b-40bd-b72a-4332c89b5929",
       "shots": "S03-05",
       "qa": "PASS",
-      "status": "superseded by layout_v2 (side-on-to-barrier stop no longer matches nose-to-ocean); retake R02 pending approval",
-      "note": "Palm shadows fall from off-screen palms at the right (same as the director's source image), not strictly from the screen-left sun; acceptable stylisation, can be relit in post."
+      "status": "pending director approval",
+      "note": "Waist height, same axis; FERRARI_01 nose-in at barrier, profile, nose screen-left, driver side to camera. Refs: pier source, aerial, CAR_MASTER_SIDE 89b14725.",
+      "retired_R01": {
+        "file": "retired/PIER_STOP_R01.png",
+        "job": "ca221c74-a4cf-47b1-a120-85c032eec982",
+        "shots": "S03-05",
+        "qa": "PASS",
+        "status": "RETIRED (layout v2)",
+        "note": "Palm shadows fall from off-screen palms at the right (same as the director's source image), not strictly from the screen-left sun; acceptable stylisation, can be relit in post."
+      }
     },
     "ENSEMBLE": {
-      "file": "approved/PIER_ENSEMBLE_R01.png",
-      "job": "b6e387c2-9853-46cf-acb0-8a3ac69a2ff3",
+      "file": "approved/PIER_ENSEMBLE_R02.png",
+      "job": "c3106619-0209-46ad-9052-da08b9fae857",
       "shots": "S20-27",
       "qa": "PASS",
       "status": "pending director approval",
-      "note": "Palm shadows fall from off-screen palms at the right (same as the director's source image), not strictly from the screen-left sun; acceptable stylisation, can be relit in post."
+      "note": "Eye height, same axis as ROAD R02 (anchor), wider; open lot for group, nose-in row and drift lane; no right palms. Very close to ROAD R02 by design.",
+      "retired_R01": {
+        "file": "retired/PIER_ENSEMBLE_R01.png",
+        "job": "b6e387c2-9853-46cf-acb0-8a3ac69a2ff3",
+        "shots": "S20-27",
+        "qa": "PASS",
+        "status": "RETIRED (layout v2)",
+        "note": "Palm shadows fall from off-screen palms at the right (same as the director's source image), not strictly from the screen-left sun; acceptable stylisation, can be relit in post."
+      }
     }
   },
   "layout_v2_director_2026-11-29": {
