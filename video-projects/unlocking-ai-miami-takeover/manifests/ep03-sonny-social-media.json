@@ -1,0 +1,1148 @@
+{
+ "episode": 3,
+ "title": "Sonny: The Invisible Business",
+ "version": 1,
+ "featured_ai_employee": {
+  "name": "Sonny",
+  "role": "AI Social Media Manager",
+  "vendor": "Marblism",
+  "claim_scope": "Drafts social posts for the owner to review and approve. Nothing is shown as published; no follower, engagement or sales numbers. Demo is a dramatization."
+ },
+ "business_problem": "Neglected Instagram, no time to post",
+ "characters": [
+  "NOELLE_01",
+  "SHOP_OWNER_03 (Valentina 'Val' Cruz)",
+  "SONNY (face concealed)"
+ ],
+ "duration_s": 35.0,
+ "deliverable_scope": "VERTICAL first (9:16 1080x1920). 16:9 needs native widescreen frames from the director; reframe plan in the production sheet.",
+ "keyframe_source": "User-supplied images - DO NOT REGENERATE. episodes/03-sonny-social-media/keyframes/user/",
+ "license_plate": "BBY TIGR visible in S13 frame 0.",
+ "video_model": {
+  "model": "grok_video_v15",
+  "resolution": "720p",
+  "cost_per_s": 4.5,
+  "anchored": "minimax_h3_max 768p, 12.5 per 5s (verified 2026-11-22)"
+ },
+ "shots": [
+  {
+   "id": "01",
+   "t": [
+    0.0,
+    1.8
+   ],
+   "dur": 1.8,
+   "ratio": "9:16",
+   "keyframe": "S01_user.jpg",
+   "src_dims": [
+    662,
+    1182
+   ],
+   "sha256_12": "88571e764121",
+   "approval": "approved (user-supplied storyboard frame)",
+   "gen": "grok_video_v15 720p start_image",
+   "gen_s": 3,
+   "desc": "Arrival: Ferrari settles at the curb outside Val Cruz BOUTIQUE",
+   "prompt": "Low-angle shot. The yellow hardtop coupe rolls the last few inches to a stop at the curb and settles on its suspension. Palm fronds sway gently, neon reflections shimmer on the wet pavement, people stroll in the far background. Slow push-in toward the car. Keep identity, wardrobe, car geometry (fixed hardtop roof) and cel-shaded graphic-novel style exactly as the start frame. Exactly two arms and two hands per person. No other cars, no new people, no duplicated props, no new text.",
+   "must_stay_still": [
+    "boutique awning text 'Val Cruz BOUTIQUE'",
+    "mannequins",
+    "roof and body geometry"
+   ],
+   "camera": "slow push-in",
+   "file": "S01_raw_nologo.mp4",
+   "qc": "PASS take 1: single car, hardtop, sign stable, smooth push-in (8 frames 0-2.95s)",
+   "revisions": [],
+   "flags": [
+    "Source is a 662x1182 JPEG: upscales soft to 1080x1920. Ask for the full-res original."
+   ],
+   "media_id": "54f134d9-cfde-4668-9d02-56113f679ee4",
+   "job": "c81587bf-e22d-4833-863b-7401d58210e6",
+   "raw": "S01_raw.mp4",
+   "src_in": 0.0,
+   "post": "v5: car-brand badges removed (scripts/ep03/logo_clean.py; re-run it after re-rendering the source clip)"
+  },
+  {
+   "id": "02",
+   "t": [
+    1.8,
+    3.8
+   ],
+   "dur": 2.0,
+   "ratio": "9:16",
+   "keyframe": "S02_user.jpg",
+   "src_dims": [
+    660,
+    1183
+   ],
+   "sha256_12": "8e8e2c03a7e3",
+   "approval": "approved (director confirmed corrected signage revision, 2026-11-22)",
+   "gen": "minimax_h3_max 768p start=end=keyframe",
+   "gen_s": 5,
+   "desc": "Noelle asks Sonny if he's coming in (src 0-2.0s used)",
+   "prompt": "Noelle turns her head slightly toward the passenger and smiles, speaking a short line, curls moving softly. Her hands stay on the wheel and gear knob. The passenger's hand and phone stay still at the left edge. Static camera. Keep identity, wardrobe, car geometry (fixed hardtop roof) and cel-shaded graphic-novel style exactly as the start frame. Exactly two arms and two hands per person. No other cars, no new people, no duplicated props, no new text.",
+   "must_stay_still": [
+    "gear shifter",
+    "console",
+    "storefront sign in window",
+    "Sonny's sleeve and phone"
+   ],
+   "camera": "static",
+   "dialogue": "L1",
+   "file": "S02t_lipsync.mp4",
+   "qc": "v2: minimax talking take b191b8dd (src 1.6-3.6) + sync_so 315ca2f5. PASS: mouth motion follows audio (peaks 12.2/7.9/7.2 vs v1 7.2/1.2/2.2)",
+   "revisions": [],
+   "flags": [
+    "Source is a 660x1183 JPEG (soft when upscaled).",
+    "Director confirmed S02 is the corrected signage revision."
+   ],
+   "lipsync": "sync_so 33c6d312 take 1 used (take 2 68b3534e identical result). 'Hey,' articulated; 'you coming in?' low mouth motion. DIRECTOR REVIEW",
+   "media_id": "177b26b5-6b5a-4673-b5ac-69641dad25aa",
+   "job": "5c65d7ee-a863-4de7-919a-49cdac7b19a5",
+   "raw": "S02_raw.mp4",
+   "src_in": 0.0,
+   "retired": [
+    "S02_lipsync.mp4 (v1: mouth barely moved)"
+   ]
+  },
+  {
+   "id": "03",
+   "t": [
+    3.8,
+    5.6
+   ],
+   "dur": 1.8,
+   "ratio": "9:16",
+   "keyframe": "S03_user.png",
+   "src_dims": [
+    941,
+    1671
+   ],
+   "sha256_12": "b2c91a363e25",
+   "approval": "approved (user-supplied storyboard frame)",
+   "gen": "grok_video_v15 720p start_image",
+   "gen_s": 2,
+   "desc": "Mystery passenger: Sonny answers off-camera, thumb moving on phone",
+   "prompt": "Sonny, seen from the neck down in his red suit, scrolls his glowing phone with a small thumb movement and settles back in the seat. Neon light flickers across the cabin from the boulevard outside. Sonny's face stays hidden (cropped by frame and covered by his long black hair); he never turns toward camera. Static camera. Keep identity, wardrobe, car geometry (fixed hardtop roof) and cel-shaded graphic-novel style exactly as the start frame. Exactly two arms and two hands per person. No other cars, no new people, no duplicated props, no new text.",
+   "must_stay_still": [
+    "gear shifter",
+    "console knobs",
+    "Noelle's curls in the right foreground"
+   ],
+   "camera": "static",
+   "dialogue": "L2",
+   "file": "S03_raw.mp4",
+   "qc": "PASS take 2 (minimax anchored): framing locked, head never enters frame, phone + thumb + foreground curls stable (8 frames 0-4.5s)",
+   "revisions": [],
+   "media_id": "2610979a-c600-4c86-afb5-af6d0e6c833f",
+   "job": "45cdd28b-659f-4ccd-94cf-aa4cca8c18d1",
+   "retired": [
+    "S03_take1_face_reveal.mp4 (grok fffc0078: camera pulls back at ~1.1s, Sonny's head enters frame with a blank face, phone and Noelle's curls vanish)"
+   ],
+   "raw": "S03_raw.mp4",
+   "src_in": 0.0
+  },
+  {
+   "id": "04",
+   "t": [
+    5.6,
+    6.9
+   ],
+   "dur": 1.3,
+   "ratio": "9:16",
+   "keyframe": "S04_user.png",
+   "src_dims": [
+    942,
+    1670
+   ],
+   "sha256_12": "accca6fd0e7a",
+   "approval": "approved (user-supplied storyboard frame)",
+   "gen": "grok_video_v15 720p start_image",
+   "gen_s": 2,
+   "desc": "Noelle walks into the boutique alone, Ferrari parked outside",
+   "prompt": "Noelle walks forward into the boutique toward camera with a confident stride, smiling, curls bouncing slightly. The yellow coupe stays parked outside the doorway; nobody follows her. Static camera. Keep identity, wardrobe, car geometry (fixed hardtop roof) and cel-shaded graphic-novel style exactly as the start frame. Exactly two arms and two hands per person. No other cars, no new people, no duplicated props, no new text.",
+   "must_stay_still": [
+    "parked Ferrari",
+    "door frames",
+    "mannequin on the right"
+   ],
+   "camera": "static",
+   "file": "S04_raw.mp4",
+   "qc": "PASS take 1: walk natural, face/suit stable, 2 arms, car parked outside (8 frames 0-1.95s)",
+   "revisions": [],
+   "media_id": "908a0649-5f10-4809-ad41-dff897659f74",
+   "job": "993cd302-cfef-4144-9bf2-ba189f7a60e1",
+   "raw": "S04_raw.mp4",
+   "src_in": 0.0
+  },
+  {
+   "id": "05",
+   "t": [
+    6.9,
+    9.3
+   ],
+   "dur": 2.4,
+   "ratio": "9:16",
+   "keyframe": "S05_user.png",
+   "src_dims": [
+    942,
+    1670
+   ],
+   "sha256_12": "4f2109fe32f8",
+   "approval": "approved (user-supplied storyboard frame)",
+   "gen": "grok_video_v15 720p start_image",
+   "gen_s": 3,
+   "desc": "Val overwhelmed, juggling dresses; looks up and greets Noelle",
+   "prompt": "Val shifts the armfuls of dresses on their hangers, struggling to keep hold, fabric swaying under its own weight, then looks up, surprised but still frazzled (no smile yet), and calls out. The customer at the right edge stays at the counter, turned toward Val. The white palm-print T-shirt stays on her shoulder and the purple phone stays in her pocket. Static camera. Keep identity, wardrobe, car geometry (fixed hardtop roof) and cel-shaded graphic-novel style exactly as the start frame. Exactly two arms and two hands per person. No other cars, no new people, no duplicated props, no new text.",
+   "must_stay_still": [
+    "neon sign",
+    "mannequin",
+    "chandelier",
+    "phone in pocket"
+   ],
+   "camera": "static",
+   "dialogue": "L3",
+   "file": "S05_lipsync.mp4",
+   "qc": "v2: grok 7090d388 customer takes bags and exits right, src 0.5-2.9 + sync_so b6335e43. PASS: shapes on 'No-elle' and 'Girl'",
+   "revisions": [],
+   "lipsync": "sync_so bf92d71c PASS: distinct shapes on 'Noelle!' / 'Girl!'",
+   "flags": [
+    "Right-edge figure is a customer Val is helping before Noelle arrives (director). Keep full frame, no crop."
+   ],
+   "media_id": "65286c1a-b92a-43f5-970a-078ffd72bbae",
+   "job": "a02d214b-1cd2-49f9-81ce-a1dc692bb6ab",
+   "raw": "S05_raw.mp4",
+   "src_in": 0.0,
+   "retired": [
+    "S05_take1_customer_stays.mp4 + S05_take1_lipsync.mp4 (customer stayed, new bag prop)"
+   ]
+  },
+  {
+   "id": "06",
+   "t": [
+    9.3,
+    11.8
+   ],
+   "dur": 2.5,
+   "ratio": "9:16",
+   "keyframe": "S06_user.png",
+   "src_dims": [
+    941,
+    1671
+   ],
+   "sha256_12": "cc81ba523666",
+   "approval": "approved (user-supplied storyboard frame)",
+   "gen": "minimax_h3_max 768p start=end=keyframe",
+   "gen_s": 5,
+   "desc": "Friendly reunion: shared laugh (src 0-2.0s used)",
+   "prompt": "Noelle and Val laugh together warmly; Noelle gives Val a gentle side hug, Val keeps holding all the hangers. Small natural head and shoulder movement only, curls moving softly. Static camera. Keep identity, wardrobe, car geometry (fixed hardtop roof) and cel-shaded graphic-novel style exactly as the start frame. Exactly two arms and two hands per person. No other cars, no new people, no duplicated props, no new text.",
+   "must_stay_still": [
+    "neon sign",
+    "chandelier",
+    "dresses on hangers"
+   ],
+   "camera": "static",
+   "dialogue": "L4",
+   "file": "S06_lipsync_v3h.mp4",
+   "qc": "v3: minimax take 3 (Val silent) + sync_so on Noelle (610,330, job 69422f4d); Val's opening open-grin held to closed smile in post (frames 0-17 mouth patch from frame 18)",
+   "revisions": [],
+   "lipsync": "sync_so on Noelle (speaker coords)",
+   "notes": "Arm check passed at 4x: Noelle has one arm across Val's back and one hand at Val's waist.",
+   "media_id": "99792e2a-ffce-450d-9600-846ef774f666",
+   "job": "69422f4d-fb40-4ecc-ba8f-8bece972af3c",
+   "raw": "S06_raw.mp4",
+   "src_in": 0,
+   "retired": [
+    "S06_raw.mp4 (v1 laugh, no talking)",
+    "S06_take2_lipsync_wrong_speaker.mp4 (auto-detect synced Val)",
+    "S06_lipsync.mp4 (v2 partial sync: Noelle articulated only 'Val!')"
+   ]
+  },
+  {
+   "id": "08",
+   "t": [
+    11.8,
+    14.1
+   ],
+   "dur": 2.3,
+   "ratio": "9:16",
+   "keyframe": "S08_user_instagram.png",
+   "src_dims": [
+    941,
+    1672
+   ],
+   "sha256_12": "e22b72ab8550",
+   "approval": "approved (user-supplied storyboard frame)",
+   "gen": "minimax_h3_max 768p start=end=keyframe + sync_so (L5) + re-composited screen",
+   "gen_s": 5,
+   "desc": "Noelle calls out the ghost-town Instagram",
+   "prompt": "Noelle holds the phone steady toward camera and points at it, with a small playful head tilt and a knowing smirk while she talks. The phone does not move or rotate. Val's hair at the left edge sways slightly. Static camera. Keep identity, wardrobe, car geometry (fixed hardtop roof) and cel-shaded graphic-novel style exactly as the start frame. Exactly two arms and two hands per person. No other cars, no new people, no duplicated props, no new text.",
+   "must_stay_still": [
+    "phone size, position, angle and screen",
+    "neon sign"
+   ],
+   "camera": "static",
+   "dialogue": [
+    "L5"
+   ],
+   "file": "S08.mp4",
+   "qc": "v2: 11.80-14.10, L5 only. sync_so 4fa63382 (v1) + re-composited screen",
+   "revisions": [],
+   "screen": "The keyframe's own sparse-grid screen is masked and re-composited each frame so text can't warp.",
+   "flags": [
+    "Instagram-style profile shows '12 Posts' but only 3 tiles are filled. Harmless; leave it (no numbers are animated)."
+   ],
+   "media_id": "1acc722a-8d29-4d69-92b1-af55515d0173",
+   "job": "ddbf0d28-dde8-4002-a3ba-cd8902d155a8",
+   "raw": "S08_raw.mp4",
+   "src_in": 0.0,
+   "lipsync": "sync_so 4fa63382 (L5, src 0-2.45) PASS + 83b9daf4 (L7, src 4.25-5.57) WEAK: grin held, slight lip motion. Spliced S08_spliced.mp4, then screen re-composite + push-in -> S08.mp4",
+   "post": "scripts/ep03/screen_comp.py S08: crisp user screen re-composited per frame (tracked), push-in last 0.35s",
+   "retired": [
+    "S08_spliced (v1 single shot for L5-L7, replaced by 08/08V/08B split)"
+   ]
+  },
+  {
+   "id": "08V",
+   "t": [
+    14.1,
+    16.2
+   ],
+   "dur": 2.1,
+   "ratio": "9:16",
+   "keyframe": "S08V_user_val.png",
+   "src_dims": [
+    941,
+    1672
+   ],
+   "sha256_12": "a0a5bc2d2006",
+   "approval": "approved (user-supplied storyboard frame)",
+   "gen": "minimax_h3_max 768p start=end=keyframe, talking prompt + sync_so (L6)",
+   "gen_s": 5,
+   "desc": "Val leans in to the phone: 'I barely have time to post!' (director-supplied frame, 2026-11-22)",
+   "prompt": "Val leans toward the phone, eyes wide, and complains with playful exasperation, saying 'I barely have time to post!'. Her mouth clearly opens and closes with each word. Noelle's hand holding the purple phone in the right foreground stays still. Static camera. Keep identity, wardrobe, car geometry (fixed hardtop roof) and cel-shaded graphic-novel style exactly as the start frame. Exactly two arms and two hands per person. No other cars, no new people, no duplicated props, no new text.",
+   "must_stay_still": [
+    "Noelle's hand and phone",
+    "neon sign",
+    "mannequin"
+   ],
+   "camera": "static",
+   "dialogue": [
+    "L6"
+   ],
+   "file": "S08V_lipsync.mp4",
+   "qc": "v2 NEW (director frame): minimax 8e3a16c4 talking take src 0.2-2.3 + sync_so 8017f9ce. PASS",
+   "revisions": [],
+   "media_id": "dcb59579-aa62-4d0b-8909-03579b831d94",
+   "src_in": 0.0
+  },
+  {
+   "id": "08B",
+   "t": [
+    16.2,
+    17.35
+   ],
+   "dur": 1.15,
+   "ratio": "9:16",
+   "keyframe": "S08_user_instagram.png",
+   "src_dims": [
+    941,
+    1672
+   ],
+   "sha256_12": "e22b72ab8550",
+   "approval": "approved (user-supplied storyboard frame)",
+   "gen": "minimax_h3_max 768p start=end=keyframe, talking prompt + sync_so (L7) + re-composited screen + push-in",
+   "gen_s": 5,
+   "desc": "Noelle: 'I know a guy.' Push-in toward the phone into S09",
+   "prompt": "Noelle leans in with a knowing smirk and says 'I know a guy.', her mouth clearly opening and closing with each word. She holds the phone steady toward camera and points at it. The phone does not move or rotate. Static camera. Keep identity, wardrobe, car geometry (fixed hardtop roof) and cel-shaded graphic-novel style exactly as the start frame. Exactly two arms and two hands per person. No other cars, no new people, no duplicated props, no new text.",
+   "must_stay_still": [
+    "phone size, position, angle and screen",
+    "neon sign"
+   ],
+   "camera": "static; last 0.35s digital push-in toward the phone",
+   "dialogue": [
+    "L7"
+   ],
+   "file": "S08B.mp4",
+   "qc": "v2: minimax 721edb17 talking take src 1.55-2.70 + sync_so f5dd6840 (3x v1 motion) + re-composited screen (phone offset -13px measured) + push-in; v4: phone-matched push-in (last 0.6s, x1.32, phone centre -> S09 phone centre) + 5-frame dissolve into S09 frame 0",
+   "revisions": [],
+   "media_id": "1acc722a-8d29-4d69-92b1-af55515d0173",
+   "src_in": 0.0
+  },
+  {
+   "id": "09",
+   "t": [
+    17.35,
+    20.35
+   ],
+   "dur": 3.0,
+   "ratio": "9:16",
+   "keyframe": "S09_user_sonny_drafts.png",
+   "src_dims": [
+    941,
+    1670
+   ],
+   "sha256_12": "baa44140915a",
+   "approval": "approved (user-supplied storyboard frame)",
+   "gen": "minimax_h3_max 768p start=end=keyframe (src 0-3.5s) + post-built screen animation",
+   "gen_s": 5,
+   "desc": "Noelle shows Sonny at work on her phone: drafts appear and get queued for Val's review",
+   "prompt": "Noelle holds the phone up close to camera and points at the screen with her other hand, confident smirk, curls moving softly. The phone does not move or rotate. Val's shoulder and hair stay in the left foreground. Static camera. Keep identity, wardrobe, car geometry (fixed hardtop roof) and cel-shaded graphic-novel style exactly as the start frame. Exactly two arms and two hands per person. No other cars, no new people, no duplicated props, no new text.",
+   "must_stay_still": [
+    "phone size, position, angle and screen (screen animated in post)",
+    "neon sign",
+    "chandelier"
+   ],
+   "camera": "static",
+   "dialogue": [
+    "L8"
+   ],
+   "file": "S09.mp4",
+   "qc": "v2: fingertip kept above post-built screen (keep_skin mask); v4: nail tip added to keep mask (pale, low-saturation pixels hugging the finger), tighter edge",
+   "revisions": [],
+   "cut_in": "Punch-in on a whoosh at 15.5: S08 ends on a digital push toward the phone, so the bigger S09 phone reads as Noelle thrusting it at Val, not as a jump cut between near-identical frames.",
+   "screen": "post-built over the user's frame (scripts/ep03/sonny_ui_anim.py, Stage B): 15.5 Sonny header, waveform animating while L8 plays; banner '3 Posts Drafted for Your Approval' types in; Posts 1-3 pop in at 15.9/16.5/17.1 tagged 'Draft'; each 'Review' chip lights green with a tick 17.6/17.9/18.2; 'Queue to Instagram' and the Schedule tab pulse at 18.4 (highlighted, not pressed: Val still has to approve). All elements cut from this frame with feathered masks, so the layout is exactly the user's.",
+   "notes": "Sonny's face on the app avatar is intentional (director): concealed in person, revealed only as his app profile. Keep as drawn.",
+   "extra_timing": "drafts pop +0.35/+0.75/+1.15s, Review ticks +1.6/+1.9/+2.2s, Queue+Schedule pulse +2.55s (shot-relative)",
+   "media_id": "73589236-6bcf-4b82-acf2-e3d161e160ea",
+   "job": "c5fe7fc7-fc6e-44eb-bacb-3d0356fe1a86",
+   "raw": "S09_raw.mp4",
+   "src_in": 0.0,
+   "post": "scripts/ep03/screen_comp.py S09: banner wipe, posts pop (Draft), chips grey->green, waveform from L8 level, Queue+Schedule pulse (not pressed)"
+  },
+  {
+   "id": "10",
+   "t": [
+    20.35,
+    23.9
+   ],
+   "dur": 3.55,
+   "ratio": "9:16",
+   "keyframe": "S10_user.png",
+   "src_dims": [
+    941,
+    1672
+   ],
+   "sha256_12": "1c49862e9c38",
+   "approval": "approved (user-supplied storyboard frame)",
+   "gen": "minimax_h3_max 768p start=end=keyframe",
+   "gen_s": 5,
+   "desc": "Val's amazed reaction (src 0-2.6s)",
+   "prompt": "Val's eyes widen and she gasps in delighted disbelief, hand at her mouth, then speaks excitedly, holding her clothes. Noelle beside her smiles calmly at her phone. Small natural movement only. Static camera. Keep identity, wardrobe, car geometry (fixed hardtop roof) and cel-shaded graphic-novel style exactly as the start frame. Exactly two arms and two hands per person. No other cars, no new people, no duplicated props, no new text.",
+   "must_stay_still": [
+    "phones",
+    "clothes bundle",
+    "neon sign",
+    "Noelle's curls (compact)"
+   ],
+   "camera": "static",
+   "dialogue": "L9",
+   "file": "S10_final.mp4",
+   "qc": "v2: minimax 8698a515 start-only take 3 (Val drops hand, talks; Noelle still) src 1.2-4.52 + sync_so 1ce0a6ae. PASS | v3: L9 split, voice +0.08s (part 1) / +0.30s (part 2) to match measured mouth lag; last frame held 0.23s",
+   "revisions": [],
+   "lipsync": "sync_so 46c2eecf PASS: syllable shapes, closes in pause, no hand ghosting (1.8-2.2s)",
+   "media_id": "3fcd56a3-9c4e-4440-977b-913f5c1213dc",
+   "job": "e2c1b656-505d-4d1a-a6d6-720ef72db875",
+   "raw": "S10_raw.mp4",
+   "src_in": 0.0,
+   "retired": [
+    "S10_take2_roles_swapped.mp4 (minimax 0dd8ee05, start-only: Noelle does the gasp and talks, Val only smiles; director note v1: Val must say the line)",
+    "S10_take1_lipsync_gasp.mp4 (hand covered mouth, line not visible)"
+   ]
+  },
+  {
+   "id": "11G",
+   "t": [
+    23.9,
+    25.1
+   ],
+   "dur": 1.2,
+   "ratio": "9:16",
+   "keyframe": "S11G_user_sunglasses.png",
+   "src_dims": [
+    941,
+    1672
+   ],
+   "sha256_12": "0ed5cd3b471e",
+   "approval": "approved (user-supplied storyboard frame)",
+   "gen": "grok_video_v15 720p start_image",
+   "gen_s": 2,
+   "desc": "Signature gesture: Noelle lowers her sunglasses ('Glad you asked.' VO)",
+   "prompt": "Noelle slowly slides her sunglasses a little further down her nose with her right hand, revealing her eyes, raising one eyebrow with a knowing smirk, lips closed. Curls move slightly. Static camera. Keep identity, wardrobe, car geometry (fixed hardtop roof) and cel-shaded graphic-novel style exactly as the start frame. Exactly two arms and two hands per person. No other cars, no new people, no duplicated props, no new text.",
+   "must_stay_still": [
+    "neon sign",
+    "clothing rack",
+    "doorway and parked car in background"
+   ],
+   "camera": "static",
+   "dialogue": "L6a",
+   "file": "S11G_raw.mp4",
+   "qc": "PASS take 1: glasses go up 0.25-0.75s then slide down revealing eyes + eyebrow raise 0.75-1.95s; use src 0.75-1.95 (single lowering gesture). Face/curls/shirt stable, lips closed (8 frames 0-1.95s)",
+   "revisions": [],
+   "notes": "Director-supplied reference (image 2, 2026-11-22). Placed at the invitation reveal, the only sunglasses beat in the episode.",
+   "flags": [
+    "Car through the door reads as a modern yellow coupe; small, background. Acceptable."
+   ],
+   "media_id": "3f89974a-5871-47a8-be02-197b7f408bd9",
+   "job": "df1f0c34-4856-49a9-9a5f-296e1d538a00",
+   "raw": "S11G_raw.mp4",
+   "src_in": 0.75
+  },
+  {
+   "id": "11",
+   "t": [
+    25.1,
+    28.1
+   ],
+   "dur": 3.0,
+   "ratio": "9:16",
+   "keyframe": "S11_user.png",
+   "src_dims": [
+    941,
+    1672
+   ],
+   "sha256_12": "72a1b8e442a7",
+   "approval": "approved (user-supplied storyboard frame)",
+   "gen": "grok_video_v15 720p start_image",
+   "gen_s": 3,
+   "desc": "Black-key invitation handoff; Val juggles clothes to take it",
+   "prompt": "Noelle holds out the black card with the gold key; Val, juggling her armful of clothes and hangers, fumbles slightly, then takes the card with one hand. Exactly one card, always held, never floating. Noelle's other hand stays in her pocket and her lips stay closed. Static camera. Keep identity, wardrobe, car geometry (fixed hardtop roof) and cel-shaded graphic-novel style exactly as the start frame. Exactly two arms and two hands per person. No other cars, no new people, no duplicated props, no new text.",
+   "must_stay_still": [
+    "neon sign",
+    "chandelier",
+    "gold key emblem on card"
+   ],
+   "camera": "static",
+   "dialogue": [
+    "L6b"
+   ],
+   "file": "S11_raw.mp4",
+   "qc": "PASS take 1: Val fumbles hangers then takes the single key card ~2.0s, Noelle returns hand to pocket, card always held, 2 arms each (8 frames 0-2.95s)",
+   "revisions": [],
+   "notes": "Arm check passed at 4x: Noelle has one hand in her pocket and one holding the card; Val has one hand on the hangers and one on the card.",
+   "media_id": "6c1f98cb-dda8-4f64-97ce-9945c4a3b27e",
+   "job": "08545676-a178-4260-b5cc-e49b725bff36",
+   "raw": "S11_raw.mp4",
+   "src_in": 0.0
+  },
+  {
+   "id": "12",
+   "t": [
+    28.1,
+    29.4
+   ],
+   "dur": 1.3,
+   "ratio": "9:16",
+   "keyframe": "S12_user.png",
+   "src_dims": [
+    941,
+    1672
+   ],
+   "sha256_12": "c0091c9a2e19",
+   "approval": "approved (user-supplied storyboard frame)",
+   "gen": "grok_video_v15 720p start_image",
+   "gen_s": 2,
+   "desc": "Exit: Noelle walks out, Val stays inside with the card",
+   "prompt": "Noelle walks away from camera through the open glass doors toward the parked yellow coupe, steady stride, heels on the floor. Val in the left foreground holds the card and clothes, smiling after her. Static camera. Keep identity, wardrobe, car geometry (fixed hardtop roof) and cel-shaded graphic-novel style exactly as the start frame. Exactly two arms and two hands per person. No other cars, no new people, no duplicated props, no new text.",
+   "must_stay_still": [
+    "door frames",
+    "neon sign",
+    "parked car"
+   ],
+   "camera": "static",
+   "dialogue": [
+    "L6b (tail)"
+   ],
+   "file": "S12_raw.mp4",
+   "qc": "PASS take 1: steady walk to door, Val holds card + clothes smiling, door geometry stable, car parked (8 frames 0-1.95s)",
+   "revisions": [],
+   "flags": [
+    "The car through the door reads as a modern yellow coupe (round tail lamps), not exactly the 80s wedge. Background and small, so acceptable."
+   ],
+   "media_id": "4a6526ae-3d47-4c4f-a366-048093d5c611",
+   "job": "e40faa51-93b6-4af6-8490-0ee3c6174148",
+   "raw": "S12_raw.mp4",
+   "src_in": 0.0
+  },
+  {
+   "id": "12A",
+   "t": [
+    29.4,
+    30.5
+   ],
+   "dur": 1.1,
+   "ratio": "9:16",
+   "keyframe": "S12A_user_rev03.png",
+   "src_dims": [
+    941,
+    1671
+   ],
+   "sha256_12": "a491a14c28b1",
+   "approval": "approved Rev03 (director confirmed hardtop, 2026-11-22)",
+   "gen": "grok_video_v15 720p start_image",
+   "gen_s": 2,
+   "desc": "Noelle settles into the driver's seat (Rev03)",
+   "prompt": "Noelle lowers herself the last few inches into the driver's seat and pulls the door toward her with her right hand. The fixed yellow hardtop roof stays in place above her; the door panel stays rigid. Static camera. Keep identity, wardrobe, car geometry (fixed hardtop roof) and cel-shaded graphic-novel style exactly as the start frame. Exactly two arms and two hands per person. No other cars, no new people, no duplicated props, no new text.",
+   "must_stay_still": [
+    "door panel shape",
+    "side strakes",
+    "wheel",
+    "boutique signage"
+   ],
+   "camera": "static",
+   "file": "S12A_raw_nologo.mp4",
+   "qc": "DIRECTOR REVIEW: motion PASS (settles into seat, 2 arms, door/strakes rigid); roofline: no roof visible above her once seated (1.2-1.95s), reads open-top. Inherited from Rev03 keyframe; a retake from the same frame cannot add a roof (8 frames 0-1.95s)",
+   "revisions": [],
+   "qc_watch": "Roofline: check for any open-top read across sampled frames; regenerate only if the roof changes.",
+   "media_id": "23a62701-59d7-41ea-9644-653bbf117ab9",
+   "job": "de3dc9a4-2cec-4a8a-a987-4d00ac8a568a",
+   "raw": "S12A_raw.mp4",
+   "src_in": 0.0,
+   "post": "v5: car-brand badges removed (scripts/ep03/logo_clean.py; re-run it after re-rendering the source clip)"
+  },
+  {
+   "id": "12B",
+   "t": [
+    30.5,
+    32.5
+   ],
+   "dur": 2.0,
+   "ratio": "9:16",
+   "keyframe": "S12B_user.png",
+   "src_dims": [
+    942,
+    1670
+   ],
+   "sha256_12": "27b81d92e800",
+   "approval": "approved (user-supplied storyboard frame)",
+   "gen": "minimax_h3_max 768p start=end=keyframe + post-built phone screen",
+   "gen_s": 5,
+   "desc": "Payoff: Sonny never stopped working, 3 drafts ready for Val's review",
+   "prompt": "Sonny's index finger taps the phone screen twice; his other hand holds the phone steady. His red trouser legs shift slightly. The phone does not move. Sonny's face stays hidden (cropped by frame and covered by his long black hair); he never turns toward camera. Static camera. Keep identity, wardrobe, car geometry (fixed hardtop roof) and cel-shaded graphic-novel style exactly as the start frame. Exactly two arms and two hands per person. No other cars, no new people, no duplicated props, no new text.",
+   "must_stay_still": [
+    "phone position and size",
+    "gear knob",
+    "console",
+    "dash badge"
+   ],
+   "camera": "static",
+   "file": "S12B_nologo.mp4",
+   "qc": "PASS take 1: finger taps, phone steady, face hidden (hair only), console stable (8 frames 0-3.0s); screen animated in post",
+   "revisions": [],
+   "screen": "post: re-use the Sonny UI from PH, one tap highlights 'Review' on Post 2 in sync with the finger. No counts, follower or engagement numbers.",
+   "flags": [
+    "App avatar face is intentional (director).",
+    "Prancing-horse dash badge is a real brand mark, as in Ep01/Ep02 user frames. Flagged; not altered."
+   ],
+   "media_id": "d58005a6-f137-4506-a24a-532f3afb1259",
+   "job": "aa4e6e83-ec14-4bf2-b646-eab3d929f334",
+   "raw": "S12B_raw.mp4",
+   "src_in": 0.0,
+   "post": "v3: tap glows removed (director); v5: car-brand badges removed (scripts/ep03/logo_clean.py; re-run it after re-rendering the source clip)"
+  },
+  {
+   "id": "13",
+   "t": [
+    32.5,
+    35.0
+   ],
+   "dur": 2.5,
+   "ratio": "9:16",
+   "keyframe": "S13_user.png",
+   "src_dims": [
+    941,
+    1671
+   ],
+   "sha256_12": "8536f8690bdd",
+   "approval": "approved (user-supplied storyboard frame)",
+   "gen": "grok_video_v15 720p start_image",
+   "gen_s": 4,
+   "desc": "Ferrari departs into the sunset; end card from 32.1s",
+   "prompt": "The yellow hardtop coupe accelerates gently away from camera down the boulevard toward the setting sun, wheels turning, tail lights glowing, reflections following on the wet road. Camera stays still. Single car only. Keep identity, wardrobe, car geometry (fixed hardtop roof) and cel-shaded graphic-novel style exactly as the start frame. Exactly two arms and two hands per person. No other cars, no new people, no duplicated props, no new text.",
+   "must_stay_still": [
+    "license plate 'BBY TIGR'",
+    "roofline",
+    "quad exhaust",
+    "palms"
+   ],
+   "camera": "static",
+   "file": "S13_raw_nologo.mp4",
+   "qc": "PASS take 1: single car, hardtop/louvers/quad exhaust stable, pulls away toward sunset; plate BBY TIGR legible at 0/0.8/1.6/2.5s (2x crops) (8 frames 0-3.0s)",
+   "revisions": [],
+   "notes": "Plate is already readable in frame 0, so no separate plate pull-back (12M) is needed. Plate legibility is QA'd frame-by-frame.",
+   "media_id": "109a6dec-e33f-4ac0-834a-321eb044e834",
+   "job": "ea6bb9fd-657b-4946-b5c3-3d4887a4f09f",
+   "raw": "S13_raw.mp4",
+   "src_in": 0.0,
+   "post": "v5: car-brand badges removed (scripts/ep03/logo_clean.py; re-run it after re-rendering the source clip)"
+  }
+ ],
+ "dialogue": [
+  {
+   "id": "L1",
+   "speaker": "NOELLE",
+   "text": "Hey, you coming in?",
+   "shot": "02",
+   "mode": "lipsync"
+  },
+  {
+   "id": "L2",
+   "speaker": "SONNY",
+   "text": "Nah, I'm good here.",
+   "shot": "03",
+   "mode": "off-camera, no sync"
+  },
+  {
+   "id": "L3",
+   "speaker": "VAL",
+   "text": "Noelle! Girl!",
+   "shot": "05",
+   "mode": "lipsync"
+  },
+  {
+   "id": "L4",
+   "speaker": "NOELLE",
+   "text": "Val! What is going on here?",
+   "shot": "06",
+   "mode": "over laugh (sync test)"
+  },
+  {
+   "id": "L5",
+   "speaker": "NOELLE",
+   "text": "Your Instagram's a ghost town!",
+   "shot": "08",
+   "mode": "lipsync"
+  },
+  {
+   "id": "L6",
+   "speaker": "VAL",
+   "text": "I barely have time to post!",
+   "shot": "08V",
+   "mode": "off-camera"
+  },
+  {
+   "id": "L7",
+   "speaker": "NOELLE",
+   "text": "I know a guy.",
+   "shot": "08B",
+   "mode": "lipsync"
+  },
+  {
+   "id": "L8",
+   "speaker": "SONNY",
+   "text": "Three posts ready for your approval.",
+   "shot": "09",
+   "mode": "device audio (phone EQ)"
+  },
+  {
+   "id": "L9",
+   "speaker": "VAL",
+   "text": "Wait! He did all that? How do I get this?",
+   "shot": "10",
+   "mode": "lipsync"
+  },
+  {
+   "id": "L6a",
+   "speaker": "NOELLE",
+   "text": "(event slot)",
+   "shot": "11G",
+   "mode": "VO, lips closed"
+  },
+  {
+   "id": "L6b",
+   "speaker": "NOELLE",
+   "text": "(event slot)",
+   "shot": "11",
+   "mode": "VO"
+  }
+ ],
+ "captions": [
+  {
+   "id": "c1",
+   "text": "Hey, you coming in?",
+   "t": [
+    2.1,
+    3.53
+   ]
+  },
+  {
+   "id": "c2",
+   "text": "Nah, I'm good here.",
+   "t": [
+    3.85,
+    5.56
+   ]
+  },
+  {
+   "id": "c3",
+   "text": "Noelle! Girl!",
+   "t": [
+    7.55,
+    9.3
+   ]
+  },
+  {
+   "id": "c4",
+   "text": "Val! What is going on here?",
+   "t": [
+    9.35,
+    11.8
+   ]
+  },
+  {
+   "id": "c5",
+   "text": "Your Instagram's a ghost town!",
+   "t": [
+    11.85,
+    14.08
+   ],
+   "y": 1600
+  },
+  {
+   "id": "c6",
+   "text": "I barely have time to post!",
+   "t": [
+    14.1,
+    16.18
+   ]
+  },
+  {
+   "id": "c7",
+   "text": "I know a guy.",
+   "t": [
+    16.2,
+    17.35
+   ],
+   "y": 1600
+  },
+  {
+   "id": "c8",
+   "text": "\"Three posts ready for your approval.\"",
+   "t": [
+    17.45,
+    19.88
+   ],
+   "y": 1660
+  },
+  {
+   "id": "c9",
+   "text": "Wait! He did all that? How do I get this?",
+   "t": [
+    20.48,
+    23.9
+   ]
+  },
+  {
+   "id": "c10",
+   "text": "",
+   "t": [
+    23.9,
+    25.05
+   ]
+  },
+  {
+   "id": "c11",
+   "text": "",
+   "t": [
+    25.2,
+    28.15
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "file": "title.png",
+   "t": [
+    0.3,
+    1.7
+   ]
+  },
+  {
+   "file": "sonny_lt.png",
+   "t": [
+    17.45,
+    20.25
+   ]
+  },
+  {
+   "file": "endcard.png",
+   "t": [
+    33.1,
+    35.0
+   ]
+  }
+ ],
+ "audio_edit": {
+  "L1": {
+   "file": "audio/voices/ep03/L1_noelle.mp3",
+   "at": 2.08,
+   "segs": [
+    [
+     0,
+     99
+    ]
+   ]
+  },
+  "L2": {
+   "file": "audio/voices/ep03/L2_sonny.mp3",
+   "at": 3.83,
+   "segs": [
+    [
+     0,
+     99
+    ]
+   ]
+  },
+  "L3": {
+   "file": "audio/voices/ep03/L3_val.mp3",
+   "at": 7.54,
+   "segs": [
+    [
+     0,
+     99
+    ]
+   ]
+  },
+  "L4": {
+   "file": "audio/voices/ep03/L4_noelle.mp3",
+   "at": 9.35,
+   "segs": [
+    [
+     0,
+     0.82
+    ],
+    [
+     1.02,
+     2.69
+    ]
+   ]
+  },
+  "L5": {
+   "file": "audio/voices/ep03/L5_noelle.mp3",
+   "at": 11.83,
+   "segs": [
+    [
+     0,
+     99
+    ]
+   ]
+  },
+  "L6": {
+   "file": "audio/voices/ep03/L6_val.mp3",
+   "at": 14.09,
+   "segs": [
+    [
+     0,
+     99
+    ]
+   ]
+  },
+  "L7": {
+   "file": "audio/voices/ep03/L7_noelle.mp3",
+   "at": 16.18,
+   "segs": [
+    [
+     0,
+     99
+    ]
+   ]
+  },
+  "L8": {
+   "file": "audio/voices/ep03/L8_sonny.mp3",
+   "at": 17.5,
+   "segs": [
+    [
+     0,
+     99
+    ]
+   ],
+   "device_eq": true
+  },
+  "L9": {
+   "file": "audio/voices/ep03/L9_val.mp3",
+   "at": 20.53,
+   "segs": [
+    [
+     0,
+     0.57
+    ],
+    [
+     0.83,
+     2.14
+    ]
+   ]
+  },
+  "L9b": {
+   "file": "audio/voices/ep03/L9_val.mp3",
+   "at": 22.63,
+   "segs": [
+    [
+     2.5,
+     3.87
+    ]
+   ]
+  }
+ },
+ "sfx_cues": [
+  {
+   "type": "native",
+   "shot": "01",
+   "file": "S01_raw.mp4",
+   "at": 0.0,
+   "dur": 1.8,
+   "gain_db": -4,
+   "_note": "native engine settle"
+  },
+  {
+   "type": "engine_idle_bed",
+   "at": 1.8,
+   "dur": 3.8,
+   "gain_db": -18,
+   "_note": "muffled cabin idle"
+  },
+  {
+   "type": "boutique_ambience",
+   "at": 5.6,
+   "dur": 23.799999999999997,
+   "gain_db": -24
+  },
+  {
+   "type": "door_chime",
+   "at": 5.7
+  },
+  {
+   "type": "fabric_rustle",
+   "at": 7.0
+  },
+  {
+   "type": "fabric_rustle",
+   "at": 8.4
+  },
+  {
+   "type": "whoosh",
+   "at": 17.25,
+   "_note": "punch-in to S09"
+  },
+  {
+   "type": "ping",
+   "at": 17.7
+  },
+  {
+   "type": "ping",
+   "at": 18.1
+  },
+  {
+   "type": "ping",
+   "at": 18.5
+  },
+  {
+   "type": "click",
+   "at": 18.95
+  },
+  {
+   "type": "click",
+   "at": 19.25
+  },
+  {
+   "type": "click",
+   "at": 19.55
+  },
+  {
+   "type": "chime",
+   "at": 19.9
+  },
+  {
+   "type": "glint",
+   "at": 24.2,
+   "_note": "sunglasses"
+  },
+  {
+   "type": "card_accent",
+   "at": 25.7
+  },
+  {
+   "type": "door_open",
+   "at": 29.45
+  },
+  {
+   "type": "door_close",
+   "at": 30.55
+  },
+  {
+   "type": "click",
+   "at": 31.12
+  },
+  {
+   "type": "click",
+   "at": 32.0
+  },
+  {
+   "type": "native",
+   "shot": "13",
+   "file": "S13_raw.mp4",
+   "at": 32.5,
+   "dur": 2.5,
+   "gain_db": 2,
+   "_note": "native drive-off engine (Ep02 pattern)"
+  }
+ ],
+ "end_card": {
+  "lines": [
+   "UNLOCKING AI CHALLENGE",
+   "BUILD AN AI-AMPLIFIED BUSINESS"
+  ],
+  "registration": "",
+  "window": [
+   33.1,
+   35.0
+  ]
+ },
+ "music_file": "audio/music/ep03_retro_action_35s.mp3",
+ "episode_dir": "episodes/03-sonny-social-media",
+ "lower_third": {
+  "name": "SONNY",
+  "role": "AI SOCIAL MEDIA MANAGER",
+  "file": "sonny_lt.png"
+ },
+ "event": "events/evergreen-ep03.json",
+ "event_slots": {
+  "L6a": {
+   "shot": "11G",
+   "beat": "Noelle lowers her sunglasses",
+   "at": 23.95,
+   "max_s": 1.15,
+   "caption": "c10",
+   "guide": "2-3 words, no date"
+  },
+  "L6b": {
+   "shot": "11",
+   "beat": "Noelle hands Val the black key card",
+   "at": 25.2,
+   "max_s": 2.9,
+   "caption": "c11",
+   "guide": "<=8 words"
+  }
+ },
+ "voices": {
+  "NOELLE": "Sloane b57b22a0-f287-405b-bc82-6f08f5e6bb1f (locked)",
+  "VAL": "Ines 023ebf5e-1970-40d8-825c-a5ef6a1dd4ff (stab 0.4, sim 0.8) - director pick",
+  "SONNY": "Caspian ef70cc83-3015-4bad-9359-0ea968c43ec0 (stab 0.6, sim 0.8) - director pick",
+  "_jobs": "L1 39edc790, L2 4b796695, L3 5f7fcb1d, L4 f4b1b0c0, L5 d0610711, L6 65fc3665, L7 a28b779b, L8 0e40dfb5, L9 5f515d1c, L6a 32b6a94f"
+ },
+ "director_decisions_2026-11-22": [
+  "S02 corrected signage approved",
+  "S12A hardtop confirmed, keep",
+  "Sonny's face on the app avatar is intentional",
+  "Sunglasses frame supplied (S11G)",
+  "S05 right-edge figure is a customer, keep",
+  "Voice candidate plan approved",
+  "No Sonny reference sheet: frames are the reference",
+  "Budget approved (~250 credits)"
+ ],
+ "open_items": [
+  "Sonny UI: Queue/Schedule highlighted, not pressed (default unless director says otherwise)"
+ ],
+ "approval_status": "Stage B authorized: voice candidates next",
+ "retired_takes": [],
+ "timing_version": "A (director-approved 2026-11-22): measured dialogue, 35.0s"
+}

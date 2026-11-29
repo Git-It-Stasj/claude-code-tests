@@ -15,7 +15,18 @@
 - Before waiting on a MiniMax H3 job, schedule a `send_later` check-in (about 5 min) instead of polling. A 10s 2K render took over 8 minutes, and 15+ empty `jobs_wait` calls were wasted.
 - Before running the assembler, check that every `shots[].file` in the manifest exists on disk, and build the generation queue from the manifest's shot list. S02 was left out of the 16:9 queue and only showed up when the final render failed.
 - Before compositing post-built graphics onto a grok clip, measure the keyframe-to-clip mapping by scaling the keyframe, cropping, and comparing with the clip's first frame. Grok outputs in Ep02 were the keyframe scaled 0.765 with a 0–7px crop. Guessing the scale would misplace overlays and break seamless cuts.
-- Before building a crop-zoomed QA strip (mouths, plates, UI), grab one full frame and locate the target first. In Ep02 the lip-sync crops for S04 and S08 both missed the face on the first try and had to be redone.
+- Before building a crop-zoomed QA strip (mouths, plates, UI), grab one frame at full clip resolution from the timestamp you will analyse, overlay a 100px grid (`ffmpeg -vf drawgrid=w=100:h=100`), and read the coordinates off it. Characters move during a shot, so a frame-0 estimate is not enough. In Ep02 the crops for S04 and S08 both missed the face. In Ep03 S06, the first two mouth crops (estimated from a half-scale frame) landed on hair and background.
+
+- Before lip-syncing Noelle, expect weak results on frames where she holds a toothy grin: in Ep03 S02 and S08b, sync_so articulated only the first word, and an identical re-run gave the same result. Val's neutral/open mouths synced well. Measure mouth-band motion against the audio level (`scripts/ep03/lipsync_check.py`) instead of eyeballing a few crops.
+- Before lip-syncing a two-person shot, pass `active_speaker_detection` {frame_number, coordinates} on the speaker. In Ep03 S06 auto-detect synced Val to Noelle's line. (The default-detection rule above is for single-speaker shots.)
+- Before animating a talking line, prompt the speaker by appearance and position ("the woman on the RIGHT with the copper bob...") and say who stays silent. Ep03 S10 take 2 swapped roles.
+- Before running ffmpeg inside a `while read` loop, pass `-nostdin`. In Ep03 ffmpeg consumed the loop's stdin and chopped the first letter off five filenames.
+- Before uploading more than ~10 files with media_upload, request at least 15 slots so the response is saved to a file you can read with jq; an inline response forces copying long signed URLs by hand.
+- Before timing a post-built tap highlight, measure fingertip contact (skin coverage near the target per frame). In Ep03 S12B the second tap landed on a different chip than planned.
+- When blanking areas of a post-built UI, blend the app's background colour in through a feathered mask. cv2.inpaint over large regions produced diagonal streaks and pulled colour from neighbouring art.
+- Before calling a post-built screen finished when a finger touches it, compare the composite with the raw clip side by side: fingertip crops at 2x zoom, at least 6 timestamps across the touch. A hue/saturation skin mask misses the pale, low-saturation nail, so the screen layer chops the fingertip off. Add bright, unsaturated pixels within ~12px of the skin blob to the mask, and keep the edge dilation at 3px or less, or the raw screen bleeds through around the finger. In Ep03 S09 this shipped twice and the user caught it both times.
+- Before animating a shot where one character must stay silent, check the keyframe's mouth. If they start with an open-mouth smile, the animation closes it in the first ~0.6s, which reads as talking. Measure mouth-band motion for the silent character too (`lipsync_check.py`). To fix it in post, hold a later closed-mouth frame with a feathered, phase-correlation-aligned patch. Don't re-generate. (Ep03 S06 Val)
+- Before submitting sync_so with `active_speaker_detection` coordinates, expect a queue of 10–20 minutes. Schedule a check-in with `send_later` instead of polling, and delete it once the job has been handled. (Ep03 S06 v3: completed after ~15 min.)
 
 ## Campaign decisions (user's calls)
 
@@ -23,6 +34,8 @@
 - 16:9 is a native re-shoot from user-supplied 16:9 keyframes (`keyframes/user/16x9/`). No AI reframe or blurred pillarbox; the user rejected both as "tacky" for the main YouTube asset. `manifests/*-16x9.json` inherits audio, captions and event from the 9:16 manifest via `"base"` and overrides only picture and layout.
 - No visible third-party logos (user's call, EP01 v8 / 16:9 v3). The Ferrari badge and Apple logos were painted out in post with `scripts/delogo_track.py` (`--badge` mode for round badges). In keyframe QA for new episodes, flag any logo before animating so it can be fixed in the image instead.
 - Voices are approved and fixed: Noelle = Sloane, Owner = Marcus, Rachel = Emily (IDs in `manifests/reference-assets.json`).
+- Voices (Ep03): Val = Ines (`023ebf5e-1970-40d8-825c-a5ef6a1dd4ff`, stab 0.4), Sonny = Caspian (`ef70cc83-3015-4bad-9359-0ea968c43ec0`, stab 0.6, phone `device_eq` on his app line).
+- Sonny's face stays hidden in person; his face on the app avatar is intentional (director, Ep03).
 - Voices (Ep02): Exec = Gia (`530df032-c311-483b-a750-cb3c9e1bcdfd`, stab 0.4), Eva = Imogen (`3811e986-0891-47cf-a1f5-78a1d62a547a`, stab 0.6, laptop `device_eq`). New supporting characters and employees still get 3 candidate samples before use.
 - In Ep01, Noelle is voiceover after shot 10: no lip sync or mouth animation from there on. Lip sync only shots where the speaker is on screen.
 - BBY TIGR is a recurring plate detail.
@@ -35,6 +48,7 @@
 - The supporting character stays stressed until the AI employee is revealed: no smiles, no turning away from Noelle before the demo. Ep02 S04 take 1 was rejected for an early smile.
 - Never jump-cut between two near-identical keyframes (for example "desk" then "desk + notifications"). Merge them into one shot and add the new elements in post. The user asked for notification cards to pop in one at a time to build stress.
 - The ending must flow continuously into the drive-off. No static plate cutaway, and no zoom on a still where the car is frozen. Use the approved pattern: Minimax with first frame = plate close-up crop and last frame = the drive-off clip's first frame, played at about 2× (see `manifests/ep02-eva-executive-assistant.json`, shot 12M).
+- When cutting between two different user keyframes of the same scene (e.g. phone-in-hand frames S08 → S09, where the phone differs in size and position), never hard-cut. End the outgoing shot with a push-in that scales and translates the phone's centre onto the incoming shot's phone, then dissolve over 5 frames into the incoming shot's frame 0 (`screen_comp.py` `pushin` with `target`/`blend_to`). The user flagged the hard cut as a jump.
 
 ## Evergreen event swaps
 
@@ -54,6 +68,8 @@
 - Don't pixel-diff two user keyframes to extract the elements that differ between them. They are separate renders and not pixel-aligned (Ep02 S03A/S03B differed in 32% of pixels everywhere). Cut the element with a mask instead.
 - Captions on 3:4 shots that show a demo screen go at y≈1600, below the screen and just under the "Dramatization" note. The default y=1330 covered Eva's UI, and y=1700 ran into the phone app's bottom bar. Use the per-caption `"y"` key.
 - When moving files by name prefix, match the exact filename (`S12_user.png`), not a glob (`S12*`). In Ep02 `ls S12*.png | head -1` picked `S12P_plate_crop.png` and retired the wrong file.
+- When an effect must land on a shot's last frame (push-in end, dissolve), time it from the edit's shot duration (frames actually shown), not the clip's file duration. Ep03 08B is 1.15s in the edit but 1.167s as a file, so the final frame would otherwise be cut before the effect completes.
+- When a speaker's mouth looks ahead of or behind their voice, measure the lag by cross-correlating mouth-band motion with the audio level, then shift the voice line by that many frames in `retime_A.py`. Don't nudge by ear. In Ep03 S10, "How do I get this?" was 7 frames late; after shifting the line, the lag measured ~0.
 
 - For a continuous multi-beat action (walk to car, get in, drive into the distance), animate it as one long take with MiniMax H3 (10s, about 20 credits) from one keyframe, with "locked-off static camera, never orbits" in the prompt. Don't stitch short grok clips or reuse one clip across slots on both sides of a cutaway. That gave a car that spun, a character still getting in after the cutaway, and a jump to a separate drive-off image (user-caught in 16:9 v1).
 - In clip QA, check camera stability and the order of events as well as the subject. A v1 frame check confirmed the head stayed below the roof but missed the camera orbiting the car.
