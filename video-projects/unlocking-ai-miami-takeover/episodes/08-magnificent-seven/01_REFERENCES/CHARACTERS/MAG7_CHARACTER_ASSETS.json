@@ -7,7 +7,7 @@
       "footwear": "teal pointed flats",
       "qa": "PASS",
       "note": "",
-      "status": "pending director approval"
+      "status": "APPROVED by director 2026-11-29"
     },
     "EVA": {
       "file": "EVA/approved/EVA_SHEET_R01.png",
@@ -15,7 +15,7 @@
       "footwear": "black stilettos",
       "qa": "PASS",
       "note": "",
-      "status": "pending director approval"
+      "status": "APPROVED by director 2026-11-29"
     },
     "SONNY": {
       "file": "SONNY/approved/SONNY_SHEET_R01.png",
@@ -23,7 +23,7 @@
       "footwear": "black penny loafers",
       "qa": "PASS",
       "note": "Looks down at phone in both views; hero poses need face forward (face revealed v1.1).",
-      "status": "pending director approval"
+      "status": "APPROVED by director 2026-11-29"
     },
     "STAN": {
       "file": "STAN/approved/STAN_SHEET_R01.png",
@@ -31,7 +31,7 @@
       "footwear": "tan brogues, navy socks",
       "qa": "PASS",
       "note": "Charcoal suit reads purple-tinted under sunset light.",
-      "status": "pending director approval"
+      "status": "APPROVED by director 2026-11-29"
     },
     "PENNY": {
       "file": "PENNY/approved/PENNY_SHEET_R01.png",
@@ -39,7 +39,7 @@
       "footwear": "teal pointed flats",
       "qa": "PASS",
       "note": "",
-      "status": "pending director approval"
+      "status": "APPROVED by director 2026-11-29"
     },
     "WALTER": {
       "file": "WALTER/approved/WALTER_SHEET_R01.png",
@@ -47,7 +47,7 @@
       "footwear": "black lace-up derbies",
       "qa": "PASS",
       "note": "",
-      "status": "pending director approval"
+      "status": "APPROVED by director 2026-11-29"
     },
     "LINDA": {
       "file": "LINDA/approved/LINDA_SHEET_R01.png",
@@ -55,7 +55,7 @@
       "footwear": "black patent pumps",
       "qa": "PASS",
       "note": "Tie reads dark red.",
-      "status": "pending director approval"
+      "status": "APPROVED by director 2026-11-29"
     },
     "ALLISON": {
       "file": "ALLISON/approved/ALLISON_SHEET_R01.png",
@@ -63,7 +63,7 @@
       "footwear": "black pointed pumps",
       "qa": "PASS",
       "note": "Designed from the stage face portrait + director presumption (red shirt, black skirt).",
-      "status": "pending director approval"
+      "status": "APPROVED by director 2026-11-29"
     },
     "NOELLE": {
       "file": "../../../../references/noelle/NOELLE_01_master_sheet.png",
