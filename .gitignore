@@ -25,3 +25,4 @@ dist-ssr
 
 # Claude Code internal
 .claude/
+__pycache__/

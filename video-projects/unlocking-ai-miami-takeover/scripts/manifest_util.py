@@ -26,10 +26,6 @@ def speech_len(path, a=0.0, b=None):
 
 def load(manifest_path, check=True):
     m = json.load(open(manifest_path))
-    if m.get("base"):  # derived cut (e.g. 16:9): inherit the base manifest, override top-level keys
-        b = json.load(open(os.path.join(ROOT, m["base"])))
-        b.update({k: v for k, v in m.items() if k != "base"})
-        m = b
     ev_path = m.get("event")
     if not ev_path:
         return m
@@ -39,8 +35,8 @@ def load(manifest_path, check=True):
     # 1. End card: lines[0], [1] are evergreen; [2..5] come from the event
     ec = m["end_card"]
     e = ev["end_card"]
-    # any of these may be omitted (fully evergreen pack = no date/time); the end card skips missing lines
-    ec["lines"] = ec["lines"][:2] + [e.get("event_line"), e.get("date_line"), e.get("time_line"), e.get("format_line")]
+    # evergreen packs may omit event_line/date_line/time_line (empty string = line not drawn)
+    ec["lines"] = ec["lines"][:2] + [e.get("event_line", ""), e.get("date_line", ""), e.get("time_line", ""), e.get("format_line", "LIVE")]
     ec["registration"] = e["registration"]
     if e.get("promo"):
         ec["promo"] = e["promo"]
