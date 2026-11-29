@@ -47,7 +47,10 @@ All cars are left-hand drive and travel screen-right → screen-left, so the **l
 
 ## Questions for the director
 - ~~Q1 STO vs EVO~~ **Resolved:** EVO (new photos).
-- **Q2 Sonny paint and wheels:** the photos' **burgundy colour-shift with bronze wheels**, or the directive's **metallic scarlet**? *Recommendation: metallic-scarlet body (matches his red suit) with the photographed bronze 10-spoke wheels.*
+- ~~Q2~~ **Resolved:** metallic scarlet + bronze wheels. (Was: **Q2 Sonny paint and wheels:** the photos' **burgundy colour-shift with bronze wheels**, or the directive's **metallic scarlet**? *Recommendation: metallic-scarlet body (matches his red suit) with the photographed bronze 10-spoke wheels.*
 - ~~Q3 open-door photos~~ **Resolved:** IMG_9078 (Rolls-Royce), IMG_9079 (McLaren mechanism).
-- **Q4 Rachel's roof:** the EVO photos are the **Spyder** (soft top up). Keep the Spyder with the top up, or draw the **coupé** roofline? *Recommendation: coupé. A solid roof reads cleaner in the 2.5D style and matches "Huracán EVO" in the directive. The front, wheels and rear are identical either way.*
-- **Q5 Eva's interior:** **cream/white** (main photos) or **red** (open-door photo)? It shows in the footwear shot (S14). *Recommendation: red. White heel against red leather reads strongly, and the pearl-white exterior keeps her signature look.*
+- ~~Q4~~ **Resolved:** coupé roof. (Was: **Q4 Rachel's roof:** the EVO photos are the **Spyder** (soft top up). Keep the Spyder with the top up, or draw the **coupé** roofline? *Recommendation: coupé. A solid roof reads cleaner in the 2.5D style and matches "Huracán EVO" in the directive. The front, wheels and rear are identical either way.*
+- ~~Q5~~ **Resolved:** red interior. (Was: **Q5 Eva's interior:** **cream/white** (main photos) or **red** (open-door photo)? It shows in the footwear shot (S14). *Recommendation: red. White heel against red leather reads strongly, and the pearl-white exterior keeps her signature look.*
+
+## Batch 1 recreations (2026-11-29)
+12 views generated (plus 1 retake), all PASS internal QA and **pending director approval** (GATE 01). Contact sheet: `07_QA/MAG7_VEHICLES_BATCH1_contact.jpg`. Files, job IDs and QA notes: `MAG7_VEHICLE_ASSETS.json`.
