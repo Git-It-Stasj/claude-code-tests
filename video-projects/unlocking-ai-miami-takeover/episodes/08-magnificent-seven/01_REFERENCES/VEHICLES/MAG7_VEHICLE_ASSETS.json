@@ -173,7 +173,7 @@
       ]
     },
     "WALTER_PORSCHE": {
-      "status": "pending director approval",
+      "status": "APPROVED by director 2026-11-29",
       "spec": "911 GT3 RS, metallic silver with dark aero, swan-neck rear wing kept (part of the reference car), dark-grey centre-lock wheels, no crest, no GT3 RS decal",
       "SIDE_L": {
         "file": "approved/WALTER_PORSCHE_SIDE_L_R01.png",
@@ -228,7 +228,7 @@
       ]
     },
     "ALLISON_FERRARI": {
-      "status": "R02 widebody generated 2026-11-29, pending director approval",
+      "status": "APPROVED by director 2026-11-29 (widebody R02; door R03)",
       "spec": "812 Superfast WIDEBODY (director 2026-11-29): flared front and rear arches, carbon front splitter and side skirts, wide rear haunches, raised rear wing on uprights; shape from photos 7 (IMG_9142 side, master) and 11 (IMG_9144 front). Deep ruby red, polished silver 5 twin-spoke (10-spoke) wheels as IMG_9142, red calipers, plain centre caps, no prancing horses, shields, tuner marks",
       "retired_R01_stock_body": {
         "SIDE_L": {
