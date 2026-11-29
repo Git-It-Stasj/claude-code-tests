@@ -2,9 +2,10 @@
  "shots": [
   {
    "id": "01",
-   "file": "episodes/07-linda-legal/clips/v/S01_cut.mp4",
-   "in": 0,
-   "dur": 4.7
+   "file": "episodes/07-linda-legal/clips/v/S01.mp4",
+   "in": 0.6,
+   "dur": 4.8,
+   "speed": 1.65
   },
   {
    "id": "02",
@@ -100,7 +101,7 @@
    "id": "20",
    "file": "episodes/07-linda-legal/clips/v/S20.mp4",
    "in": 0.5,
-   "dur": 5.6
+   "dur": 5.5
   }
  ],
  "dialogue": [
@@ -263,7 +264,7 @@
    "shot": "20",
    "file": "audio/sfx/ep07/car_driveaway.mp3",
    "src_in": 2.6,
-   "dur": 5.6,
+   "dur": 5.5,
    "at": 0,
    "gain_db": -2,
    "fade_out": 2.2

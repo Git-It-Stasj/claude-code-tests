@@ -54,3 +54,7 @@ Shot 11 (S12B two-shot) was folded into shot 14, which uses the same frame.
 - S01: removed the stretch where the Ferrari crossed the cafe sidewalk (source 3.0-4.5 s). The chase cuts to the arrival with a 0.2 s dissolve (`clips/v/S01_cut.mp4`)
 - Plain-English close-up: new `scripts/linda_plain.py`. Each card brightens in turn with a ping (no outline box), then settles; Contract Analysis review unchanged
 - Departure shot trimmed to 5.6 s, so the runtime stays 52.04 s
+
+## v2.2 (2026-11-29)
+- S01 re-rendered as one continuous MiniMax take from `keyframes/user/S00_chase_start_noCafe.png` (cafe removed in a one-time, user-approved image edit) to the parked VEGA LIVE frame. In frames sampled every 0.25 s through the curve, the car stays on the asphalt with the sidewalk behind the curb. The dissolve version is retired (`clips/v/S01_v2_cafe.mp4`, `S01_cut.mp4`)
+- Spend for the frame edit and render: 34.75 credits (balance 2,359.68 → 2,324.93)
