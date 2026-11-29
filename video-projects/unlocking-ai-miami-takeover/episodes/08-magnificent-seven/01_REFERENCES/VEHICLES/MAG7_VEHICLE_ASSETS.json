@@ -16,7 +16,17 @@
   "EVA IMG_9078_door_open": "c832f397-2a6c-4388-b727-948e826535cf",
   "SONNY IMG_9073_wheel": "1fe74cfd-ffd6-4202-a07f-883c30575d23",
   "SONNY IMG_9075_side": "6bbb254a-7bcd-4fad-b4e1-bca040bd5324",
-  "SONNY IMG_9079_570S_door_open": "cc2a1d61-cb66-44e3-910c-c0728b23abba"
+  "SONNY IMG_9079_570S_door_open": "cc2a1d61-cb66-44e3-910c-c0728b23abba",
+  "STAN IMG_9102_side_TWOTONE_MASTER": "a4627ac2-d460-45ed-afdd-4423b96a0d3e",
+  "STAN IMG_9103_front3q_carbon": "c4c20a68-a818-468c-a879-def3821c3b50",
+  "STAN IMG_9104_front": "7068ae43-c718-4238-a108-76b4fe46c0ab",
+  "PENNY IMG_9107_front": "b26c53d3-6496-4d84-8302-6328384e52a2",
+  "PENNY IMG_9108_front3q": "4840c387-8ebc-4d55-8092-00c2bb228c58",
+  "PENNY IMG_9109_wheel": "185e6c95-23f1-4503-afc6-136fc4f41469",
+  "WALTER IMG_9111_front3q": "3233b1be-560a-4019-a99d-61ab4a8f4c39",
+  "WALTER IMG_9112_side": "8643f6c8-737f-4606-818a-f00047ca98d0",
+  "WALTER IMG_9114_front": "025e6f1c-f2f7-4985-84ef-6306faf7d289",
+  "WALTER IMG_9116_wheel": "8c68e856-1ad1-46b7-9d10-3faa58c24dda"
  },
  "vehicles": {
   "RACHEL_LAMBORGHINI": {
@@ -47,7 +57,8 @@
      "job": "d5481572-bbfc-4046-8a59-fdef7ab5cd2c",
      "reason": "cabin drawn tall like a sedan with a rear-door frame"
     }
-   ]
+   ],
+   "status": "APPROVED by director 2026-11-29"
   },
   "EVA_ROLLSROYCE": {
    "spec": "Wraith, pearl white, red leather interior (director), silver 7-spoke plain caps, no bonnet ornament, no grille badge, rear-hinged coach doors",
@@ -70,7 +81,8 @@
     "file": "approved/EVA_ROLLSROYCE_DOOR_OPEN_L_R01.png",
     "job": "691229a6-81f8-45e1-8a18-c5b1b0183f63",
     "qa": "PASS: coach door hinged at the rear, swings toward screen-right; red interior. Wide view, so the footwear-shot camera master is still to be framed (GATE 02)"
-   }
+   },
+   "status": "APPROVED by director 2026-11-29"
   },
   "SONNY_MCLAREN": {
    "spec": "720S, metallic scarlet (director), bronze 5-split-spoke wheels, dihedral doors",
@@ -93,7 +105,88 @@
     "file": "approved/SONNY_MCLAREN_DOOR_OPEN_L_R01.png",
     "job": "ecb20dff-3e55-4d97-9ec5-25ecf944d968",
     "qa": "PASS: dihedral door up and forward with a roof section; wide sill. Wide view, so the footwear master is still to be framed"
+   },
+   "status": "APPROVED by director 2026-11-29"
+  },
+  "STAN_BUGATTI": {
+   "status": "pending director approval",
+   "spec": "Chiron, two-tone: sky blue front/doors + midnight-blue rear, polished silver C-line (director: 'sky blue pops'; directive said midnight blue), blue calipers, horseshoe grille without badge",
+   "SIDE_L": {
+    "file": "approved/STAN_BUGATTI_SIDE_L_R01.png",
+    "job": "bb0b42c8-3077-4877-b074-da51d6e7f52c",
+    "qa": "PASS"
+   },
+   "FRONT3Q_L": {
+    "file": "approved/STAN_BUGATTI_FRONT3Q_L_R01.png",
+    "job": "b02ff0d8-743f-4cdd-b01e-e5430cbf9bf4",
+    "qa": "PASS"
+   },
+   "WHEEL_FL": {
+    "file": "approved/STAN_BUGATTI_WHEEL_FL_R01.png",
+    "job": "ff602c49-12b0-415d-ba07-8d77b6f1253f",
+    "qa": "PASS"
+   },
+   "DOOR_OPEN_L": {
+    "file": "approved/STAN_BUGATTI_DOOR_OPEN_L_R01.png",
+    "job": "95aebe12-d9d1-4a96-bf0c-cbee4d0a8d5d",
+    "qa": "PASS: conventional door forward, tan leather"
+   }
+  },
+  "PENNY_LOTUS": {
+   "status": "pending director approval",
+   "spec": "Emira, metallic emerald with yellow centre stripe (as photographed), black/machined 10-spoke, red calipers, no roundels or 'Clark Edition' decal",
+   "SIDE_L": {
+    "file": "approved/PENNY_LOTUS_SIDE_L_R02.png",
+    "job": "55e5549f-4cdb-44de-914c-679c6ba7cbd4",
+    "qa": "PASS (R02)"
+   },
+   "FRONT3Q_L": {
+    "file": "approved/PENNY_LOTUS_FRONT3Q_L_R01.png",
+    "job": "a9abbd63-3c42-47df-91aa-c1c0b71fdc47",
+    "qa": "PASS"
+   },
+   "WHEEL_FL": {
+    "file": "approved/PENNY_LOTUS_WHEEL_FL_R01.png",
+    "job": "cddbf1db-b4c6-440c-bcd9-712d2acc7dda",
+    "qa": "PASS"
+   },
+   "DOOR_OPEN_L": {
+    "file": "approved/PENNY_LOTUS_DOOR_OPEN_L_R01.png",
+    "job": "fbc96f2e-6783-4561-b610-377c6dbd0e96",
+    "qa": "PASS: red leather"
+   },
+   "retired": [
+    {
+     "file": "approved/retired/PENNY_LOTUS_SIDE_L_R01.png",
+     "job": "c04d8391-b5cb-4ec0-89b3-34e278871277",
+     "reason": "took Rachel's Huracan body from the style reference; reads as a green Huracan, not an Emira"
+    }
+   ]
+  },
+  "WALTER_PORSCHE": {
+   "status": "pending director approval",
+   "spec": "911 GT3 RS, metallic silver with dark aero, swan-neck rear wing kept (part of the reference car), dark-grey centre-lock wheels, no crest, no GT3 RS decal",
+   "SIDE_L": {
+    "file": "approved/WALTER_PORSCHE_SIDE_L_R01.png",
+    "job": "66491a64-688c-47c7-b975-8acf13fa1ddd",
+    "qa": "PASS"
+   },
+   "FRONT3Q_L": {
+    "file": "approved/WALTER_PORSCHE_FRONT3Q_L_R01.png",
+    "job": "118879a2-82f9-496b-b62e-007bf7023496",
+    "qa": "PASS"
+   },
+   "WHEEL_FL": {
+    "file": "approved/WALTER_PORSCHE_WHEEL_FL_R01.png",
+    "job": "653748ba-9ef0-40d3-aa6b-d3be79ceb151",
+    "qa": "PASS"
+   },
+   "DOOR_OPEN_L": {
+    "file": "approved/WALTER_PORSCHE_DOOR_OPEN_L_R01.png",
+    "job": "4724c172-8d26-4610-a28e-767c09f66f46",
+    "qa": "PASS: bucket seat, red cage bar"
    }
   }
- }
+ },
+ "_lesson": "Use each car's own approved SIDE_L as the style anchor for its other views. Using another car's illustration as the style reference leaked that car's body (Penny R01)."
 }
