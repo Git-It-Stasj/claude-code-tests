@@ -21,20 +21,20 @@
 | `WHEEL_FL` | Wheel montage (S06–12) | Close-up of the **front-left wheel**, fender and lower bodywork, camera at hub height, perpendicular, 9:16 |
 | `DOOR_OPEN_L` | Footwear shots (S13–19) | Low pavement-level view of the open driver door showing the sill and footwell, empty seat, 9:16 |
 
-## RACHEL_LAMBORGHINI (assuming Q1 = STO as photographed)
-- **SIDE_L:** "Left side profile of a gloss obsidian-black mid-engine supercar exactly like the attached photos: sharp wedge nose, Y-shaped headlight graphics, roof air scoop, shark-fin engine cover, large rear wing on twin struts, black forged centre-lock web-pattern multi-spoke wheels with red calipers and drilled discs. [VSET] [VSTYLE] [VNEG]"
-- **FRONT3Q_L:** same car, front three-quarter from the left, low angle, Y headlights lit. [VSET] [VSTYLE] [VNEG]
-- **WHEEL_FL:** "Perpendicular hub-height close-up of the front-left wheel: black forged web-pattern multi-spoke centre-lock wheel, plain red centre-lock nut, red caliper with no lettering, drilled carbon-ceramic disc, gloss black fender above with the amber side marker." [VSTYLE] [VNEG]
-- **DOOR_OPEN_L:** "Pavement-level view of the open driver door (conventional front-hinged) of the black supercar: wide carbon sill, black Alcantara footwell, door swung forward toward camera-left." [VSTYLE] [VNEG]
+## RACHEL_LAMBORGHINI (Huracán EVO; roof per Q4, coupé recommended)
+- **SIDE_L:** "Left side profile of a gloss obsidian-black mid-engine supercar exactly like the attached EVO photos: sharp wedge nose, Y-shaped headlight graphics, deep scalloped side intake, integrated rear ducktail with **no wing**, 5-spoke Y-fork wheels in gloss black with machined silver spoke faces, black calipers, drilled discs; [coupé roofline / soft top raised]." [VSET] [VSTYLE] [VNEG]
+- **FRONT3Q_L:** same car, front three-quarter from the left, low angle, Y headlights lit, hexagonal intakes. [VSET] [VSTYLE] [VNEG]
+- **WHEEL_FL:** "Perpendicular hub-height close-up of the front-left wheel: 5-spoke Y-fork wheel, gloss black with machined silver faces, plain centre cap, black caliper with no lettering, drilled carbon-ceramic disc, gloss black fender above with the amber side marker." [VSTYLE] [VNEG]
+- **DOOR_OPEN_L:** "Pavement-level view of the open driver door (conventional front-hinged) of the black supercar: carbon sill, black footwell, door swung forward toward screen-left." [VSTYLE] [VNEG]
 
 ## EVA_ROLLSROYCE
 - **SIDE_L:** "Left side profile of a pearl-white luxury two-door fastback coupé exactly like the attached photos: long bonnet, upright vertical-vane chrome grille, sweeping fastback roofline, chrome window surround, rear-hinged coach door with its chrome handle at the door's front edge, silver polished 7-spoke wheels with plain centre caps. Clean bonnet with **no ornament**." [VSET] [VSTYLE] [VNEG]
 - **FRONT3Q_L:** same, front three-quarter from the left; grille without any badge; no bonnet ornament. [VSET] [VSTYLE] [VNEG]
 - **WHEEL_FL:** "Hub-height close-up of the front-left wheel: polished silver 7-spoke wheel, plain centre cap, tall tyre without lettering, pearl-white front wing with the amber side marker." [VSTYLE] [VNEG]
-- **DOOR_OPEN_L:** "Pavement-level view of the open **rear-hinged coach door**: the hinge is at the door's rear edge, so the door opens from its front edge and swings toward the rear of the car (screen-right). Cream leather seat and footwell, chrome sill plate without lettering." [VSTYLE] [VNEG]
+- **DOOR_OPEN_L:** "Pavement-level view of the open **rear-hinged coach door**, mechanism exactly as the attached open-door photo **mirrored to the left side**: the hinge is at the door's rear edge, so the door swings toward the rear of the car (screen-right). Inner panel white with an armrest insert, chrome inner handle; [red / cream] leather seat and footwell (Q5); chrome sill plate without lettering; no headrest monogram." [VSTYLE] [VNEG]
 
 ## SONNY_MCLAREN (assuming Q2 = metallic scarlet body + bronze wheels)
 - **SIDE_L:** "Left side profile of a metallic-scarlet mid-engine supercar exactly like the attached 720S photos (ignore the 600LT photo's shape): hollow eye-socket headlight recesses, teardrop canopy, carbon side blade, deep scalloped side intake, flying-buttress rear haunch, bronze forged 10-spoke (5 split-spoke) wheels with drilled discs." [VSET] [VSTYLE] [VNEG]
 - **FRONT3Q_L:** same, front three-quarter from the left, low angle. [VSET] [VSTYLE] [VNEG]
 - **WHEEL_FL:** "Hub-height close-up of the front-left wheel: bronze forged 5-split-spoke wheel, plain centre cap, drilled disc, metallic-scarlet front wing and the dark eye-socket headlight edge." [VSTYLE] [VNEG]
-- **DOOR_OPEN_L:** "Pavement-level view of the open **dihedral driver door** raised up and forward (hinged at the A-pillar/roof), wide high carbon sill the foot must step over, black racing-seat footwell." [VSTYLE] [VNEG]
+- **DOOR_OPEN_L:** "Pavement-level view of the open **dihedral driver door** raised up and forward at the same angle as the attached open-door photo (use its hinge motion only; ignore its orange colour and wheels), the door taking a section of the roof with it as on the 720S, wide high carbon sill the foot must step over, black racing-seat footwell." [VSTYLE] [VNEG]
