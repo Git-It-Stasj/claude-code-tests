@@ -39,3 +39,13 @@ Shot 11 (S12B two-shot) was folded into shot 14, which uses the same frame.
 - Music: new 46 s bed (`audio/music/ep07_linda_bed.mp3`), starts at 2.5 s and fades out over the walkaway and departure.
 - SFX: Epidemic Sound via Higgsfield (`audio/sfx/ep07/`). The licence covers this video only, so other episodes need their own downloads.
 - No ensemble, Magnificent Seven or poster footage. No Linda-as-attorney claims; the attorney line is intact.
+
+## v2 (2026-11-29), 129.35 credits against a 130 approval
+- S01: MiniMax chase-cam from the user's waterfront frame (badges painted out, plate fixed) to the parked VEGA LIVE frame, played at 1.65x
+- Talking shots S04, S05, S07, S16, S17: Wan 2.7 audio-driven base clip, then sync_so on top. Wan alone kept one open mouth shape (user: "off"); sync_so adds distinct visemes. Grok audio_references failed 3 times (refunded)
+- S09 two-shot: Noelle says "But let's start with Linda" (sync_so, speaker point on Noelle); Santiago's mouth stays closed. S08 retired
+- Shot 14 deleted
+- Linda (voice Soraya): L1 over Meet Linda, L2 over the Contract Analysis review (`scripts/linda_review.py`: highlights wipe in band by band, checks pop with pings, Items for Review pulses), L3 over Plain-English
+- Music: new 52s bed (`audio/music/ep07_linda_bed_v2.mp3`), starts at 0, full to the end
+- End card: series Unlocking AI Challenge card over the departure, no promo line
+- Runtime 52.04 s, -13.7 LUFS

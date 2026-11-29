@@ -4,7 +4,7 @@ Starts from S13A with the yellow highlights and green checks removed, then:
 highlight bands wipe in left-to-right one by one, each check pops in after its band,
 and the Items for Review box pulses. Slow push-in. Text is never re-rendered.
 
-Usage: python3 scripts/linda_review.py <out.mp4> [dur_s]
+Usage: python3 scripts/linda_review.py <out.mp4> [dur_s] [first_band_s] [gap_s]
 Prints the ping times (s) for the timeline's ui_chime cues.
 """
 import subprocess, sys
@@ -25,7 +25,7 @@ def ease(t):
     return t * t * (3 - 2 * t)
 
 
-def main(out, dur=3.6):
+def main(out, dur=3.6, start=0.25, gap=0.7):
     src = np.array(Image.open(SRC).convert("RGB")).astype(np.float32)
     r, g, b = src[..., 0], src[..., 1], src[..., 2]
 
@@ -49,7 +49,7 @@ def main(out, dur=3.6):
         base[cy0:cy1, CHK_X[0]:CHK_X[1]] = panel
 
     n = int(round(dur * FPS))
-    band_t = [0.25 + i * 0.7 for i in range(3)]   # wipe start per band
+    band_t = [start + i * gap for i in range(3)]   # wipe start per band
     wipe = 0.45
     check_t = [t + wipe + 0.05 for t in band_t]   # pop after its band finishes
     review_t = check_t[-1] + 0.45
@@ -94,4 +94,4 @@ def main(out, dur=3.6):
 
 
 if __name__ == "__main__":
-    main(sys.argv[1], float(sys.argv[2]) if len(sys.argv) > 2 else 3.6)
+    main(sys.argv[1], *[float(x) for x in sys.argv[2:5]])

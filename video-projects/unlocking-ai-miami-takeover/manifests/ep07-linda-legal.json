@@ -48,7 +48,8 @@
   },
   "voices": {
     "NOELLE": "Sloane (b57b22a0-f287-405b-bc82-6f08f5e6bb1f)",
-    "SANTIAGO": "Bram (549ff70a-3ee7-4f04-a4d9-89a24fab7709)"
+    "SANTIAGO": "Bram (549ff70a-3ee7-4f04-a4d9-89a24fab7709)",
+    "LINDA": "Soraya (5c1d2f7f-cdb4-5b1d-bca9-156439e3275e), elevenlabs_v4 preset"
   },
   "shots": [
     {
@@ -277,15 +278,17 @@
   "superseded": [
     "keyframes/superseded/S13_monitor_closeup_3x4_items_for_review.png (3:4; replaced by 9:16 S13A_contract_analysis_closeup.png)"
   ],
-  "status": "v2 in progress 2026-11-29: preview built, Linda voice pick pending (Vera/Naomi/Soraya); final exports not yet replaced",
+  "status": "delivered v2 2026-11-29: exports/vertical/EP07_linda (52.04s); lip sync = Wan 2.7 base + sync_so; Linda voice Soraya",
   "retired_takes": [
     "clips/v/S07_take1_glasses_off.mp4 (sunglasses came off)",
     "clips/v/S01_v1_parked.mp4 (v1 locked-off arrival; replaced by chase-cam S01)",
     "clips/v/S09_v1_talking.mp4 (mouths moved with no line)",
     "clips/v/S04_wan_wrongframe.mp4 (generated from the wrong keyframe)",
     "clips/v/S04/S05/S07/S08/S16/S17 Grok takes (replaced by Wan 2.7 audio-driven lip sync)",
-    "shot 14 deleted at user request (both look at camera)"
+    "shot 14 deleted at user request (both look at camera)",
+    "clips/v/S08_wan.mp4 (line moved to the S09 two-shot at user request)",
+    "Wan-only talking takes S04/S05/S07/S16/S17_wan.mp4 (kept as sync_so input; user: lip sync off)"
   ],
   "spend_credits": 286.42,
-  "v2_spend_credits": 74.51
+  "v2_spend_credits": 129.35
 }

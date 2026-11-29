@@ -102,7 +102,7 @@ def main(out):
         e = tl["endcard"]; ev = json.load(open(P(e["event"])))["end_card"]
         m = {"end_card": {"lines": ["UNLOCKING AI CHALLENGE", "BUILD AN AI-AMPLIFIED BUSINESS", ev.get("event_line"),
                                     ev.get("date_line"), ev.get("time_line"), ev.get("format_line")],
-                          "registration": ev["registration"], **({"promo": ev["promo"]} if ev.get("promo") else {})}}
+                          "registration": ev["registration"], **({"promo": ev["promo"]} if ev.get("promo") and e.get("promo", True) else {})}}
         f = os.path.join(work, "endcard.png"); bo.endcard(m, f)
         a = starts[e["shot"]] + e["at"]; ov.append((f, a, total))
     elif tl.get("register"):
