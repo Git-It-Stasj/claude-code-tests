@@ -1,0 +1,41 @@
+# EP07 — Linda: The Contract Situation — QA report
+
+Final: `exports/vertical/EP07_linda/` (1080×1920, 30 fps, 45.54 s, -13.9 LUFS integrated)
+- `Unlocking_AI_EP07_Linda_Master_9x16.mp4`: title, Linda name label + "Dramatization", captions, register line under the departing car
+- `Unlocking_AI_EP07_Linda_Clean_9x16.mp4`: no burned-in text
+- `Unlocking_AI_EP07_Linda_Dialogue.wav`, `Unlocking_AI_EP07_Linda_Music_SFX.wav`: stems
+- Edit: `episodes/07-linda-legal/timeline.json` → `scripts/assemble_ep07.py`
+
+Spend: 286.42 credits against a 295 approval (balance 2,775.45 → 2,489.03).
+
+## Shot-by-shot (5-frame strips in `qa/ep07/`)
+| # | Source | Model | Result |
+|---|---|---|---|
+| 01 | S01 (badges painted out) | MiniMax H3 10s | Pass. Car stays parked, brake lights flare, reflections move. Doesn't roll in; the approach is carried by engine sound |
+| 02 | S04 overwhelmed | Grok 3s | Fixed in post: Grok ticked the checklist boxes, so the frame-0 checklist is tracked back over it (`scripts/patch_track.py`) |
+| 03 | S05 OTS walk-in | Grok 3s | Pass |
+| 04 | S06 hand up | Grok 3s | Pass. "Welcome to the party." (Grok mouth, no lip sync) |
+| 05 | S07 leans on desk | Grok 3s | Pass. "That's a lot of fine print." (Grok mouth) |
+| 06 | S08 pointing | Grok 3s + sync_so | Pass. "Let me guess… you know a guy?" MORE FINE PRINT stays upside-down as approved |
+| 07 | S09 sunglasses | Grok 3s + sync_so | Take 1 rejected (glasses came off; kept as `S07_take1_glasses_off.mp4`). Take 2 pass: glasses stay on the nose |
+| 08 | last frame of 07 | Grok 2s | Pass. Turns to Santiago and pushes the glasses back up, matching the two-shot after it |
+| 09 | S11 client agreement | Grok 2s | Pass |
+| 10 | S12 meet Linda | Grok 2s | Pass, monitor stable |
+| 12 | S13A close-up | post | Push-in + sequential highlights; text untouched |
+| 13 | S13B close-up | post | Push-in + sequential highlights; text untouched |
+| 14 | S12B chin-on-hand | Grok 2s | Pass |
+| 15 | S15 legal reminder | Grok 5s + sync_so | Pass. Speaker point set on Noelle; monitor text stable; line not shortened |
+| 16 | S16 payoff | Grok 3s | Pass. "Less fine print, more party." (Grok mouth). Pocket square gold in source frame |
+| 17 | S17 invitation | Grok 3s | Pass. One card; Santiago takes it. Evergreen L6b VO |
+| 18 | S18 holds card | Grok 2s | Pass |
+| 19 | S19 walkaway | Grok 3s | Pass. Card stays with Santiago, Ferrari parked outside |
+| 20 | S20 departure | MiniMax H3 10s | Pass. No badges, BBY TIGR intact, recedes to sunset. Camera drifts forward a little instead of staying locked |
+
+Shot 11 (S12B two-shot) was folded into shot 14, which uses the same frame.
+
+## Notes
+- Runtime is 45.5 s against a ~38 s target. The extra length comes from dialogue: 8 lines plus the invite VO.
+- Lip sync covers 06, 07 and 15. Lines 04, 05, 08 and 16 use Grok's own mouth movement so the run stayed under the cap. Adding sync_so to all four would cost about 33 credits.
+- Music: new 46 s bed (`audio/music/ep07_linda_bed.mp3`), starts at 2.5 s and fades out over the walkaway and departure.
+- SFX: Epidemic Sound via Higgsfield (`audio/sfx/ep07/`). The licence covers this video only, so other episodes need their own downloads.
+- No ensemble, Magnificent Seven or poster footage. No Linda-as-attorney claims; the attorney line is intact.

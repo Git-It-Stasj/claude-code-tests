@@ -215,7 +215,7 @@
       "dialogue": {
         "speaker": "SANTIAGO",
         "voice": "Bram",
-        "text": "PENDING: user choosing from drafted options"
+        "text": "Less fine print, more party."
       },
       "lipsync": true,
       "flags": [
@@ -272,5 +272,9 @@
   "superseded": [
     "keyframes/superseded/S13_monitor_closeup_3x4_items_for_review.png (3:4; replaced by 9:16 S13A_contract_analysis_closeup.png)"
   ],
-  "status": "awaiting: shot 16 line choice, credit approval"
+  "status": "delivered v1 2026-11-29: exports/vertical/EP07_linda (see qa/ep07/EP07_QA_report.md)",
+  "retired_takes": [
+    "clips/v/S07_take1_glasses_off.mp4 (sunglasses came off)"
+  ],
+  "spend_credits": 286.42
 }

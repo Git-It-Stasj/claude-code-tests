@@ -1,0 +1,212 @@
+{
+ "requests": [
+  {
+   "index": 3,
+   "params": {
+    "model": "grok_video_v15",
+    "duration": 3,
+    "resolution": "720p",
+    "use_unlim": false,
+    "medias": [
+     {
+      "value": "e04d6f58-82e6-4486-946f-b299cc930b29",
+      "role": "start_image"
+     }
+    ],
+    "prompt": "Animate this exact illustrated frame, same composition and graphic-novel cel-shaded style, crisp ink outlines. Locked-off static camera, no zoom, no pan. Over the man's shoulder: the woman with long dark curls, black sunglasses and purple suit walks confidently through the open glass door toward the desk, smiling, curls bouncing gently. In the foreground the man in the burgundy suit slowly turns a page of the contract, his ringed hand moving the paper. All text on papers, mug and screens stays exactly as drawn and readable. No new objects, no extra people, hands keep five fingers."
+   }
+  },
+  {
+   "index": 4,
+   "params": {
+    "model": "grok_video_v15",
+    "duration": 3,
+    "resolution": "720p",
+    "use_unlim": false,
+    "medias": [
+     {
+      "value": "a19dd224-912d-4800-8462-befceba6afc0",
+      "role": "start_image"
+     }
+    ],
+    "prompt": "Animate this exact illustrated frame, same composition and graphic-novel cel-shaded style, crisp ink outlines. Locked-off static camera, no zoom, no pan. The blonde man in the burgundy suit throws his raised hand up in a wry, exasperated gesture, rolls his eyes upward with a crooked grin and talks, mouth moving, holding the MORE FINE PRINT pages steady in his other hand. The woman's curly hair and purple shoulder in the foreground shift slightly as she breathes. All text on papers, mug and screens stays exactly as drawn and readable. No new objects, no extra people, hands keep five fingers."
+   }
+  },
+  {
+   "index": 5,
+   "params": {
+    "model": "grok_video_v15",
+    "duration": 3,
+    "resolution": "720p",
+    "use_unlim": false,
+    "medias": [
+     {
+      "value": "a2094cb8-93ff-4a77-b223-b405ea5e1547",
+      "role": "start_image"
+     }
+    ],
+    "prompt": "Animate this exact illustrated frame, same composition and graphic-novel cel-shaded style, crisp ink outlines. Locked-off static camera, no zoom, no pan. The woman in sunglasses and purple suit leans on the desk with both hands, gives an amused smile, tilts her head slightly and talks, mouth moving. Her curls move softly. The man's blonde hair and burgundy shoulder in the foreground shift slightly as he listens. All text on papers, mug and screens stays exactly as drawn and readable. No new objects, no extra people, hands keep five fingers."
+   }
+  },
+  {
+   "index": 6,
+   "params": {
+    "model": "grok_video_v15",
+    "duration": 3,
+    "resolution": "720p",
+    "use_unlim": false,
+    "medias": [
+     {
+      "value": "5a33171d-016c-4c75-a9ec-fadbba0a1a67",
+      "role": "start_image"
+     }
+    ],
+    "prompt": "Animate this exact illustrated frame, same composition and graphic-novel cel-shaded style, crisp ink outlines. Locked-off static camera, no zoom, no pan. The blonde man in the burgundy suit tilts his head, lifts one eyebrow and gives a playful knowing smile, pointing toward the woman in the foreground and talking, mouth moving. His other hand rests flat on the papers and stays there. The woman's curly hair in the foreground shifts slightly. All text on papers, mug and screens stays exactly as drawn and readable. No new objects, no extra people, hands keep five fingers."
+   }
+  },
+  {
+   "index": 7,
+   "params": {
+    "model": "grok_video_v15",
+    "duration": 3,
+    "resolution": "720p",
+    "use_unlim": false,
+    "medias": [
+     {
+      "value": "de0b1d6a-3374-40e1-9e44-a7638f682bba",
+      "role": "start_image"
+     }
+    ],
+    "prompt": "Animate this exact illustrated frame, same composition and graphic-novel cel-shaded style, crisp ink outlines. Locked-off static camera, no zoom, no pan. The woman slowly slides her black sunglasses down her nose with her fingers, revealing her eyes, looks straight into the camera with a confident knowing smile and talks, mouth moving. Curls move very slightly. The man's shoulder in the foreground stays still except for a small breath. All text on papers, mug and screens stays exactly as drawn and readable. No new objects, no extra people, hands keep five fingers."
+   }
+  },
+  {
+   "index": 9,
+   "params": {
+    "model": "grok_video_v15",
+    "duration": 2,
+    "resolution": "720p",
+    "use_unlim": false,
+    "medias": [
+     {
+      "value": "4dd4f410-edda-4aef-a23c-1b9b05440c20",
+      "role": "start_image"
+     }
+    ],
+    "prompt": "Animate this exact illustrated frame, same composition and graphic-novel cel-shaded style, crisp ink outlines. Locked-off static camera, no zoom, no pan. The woman on the right gestures with her open hand toward the monitor and talks; the man on the left strokes his chin thoughtfully and nods once. The monitor image stays perfectly still. All text on papers, mug and screens stays exactly as drawn and readable. No new objects, no extra people, hands keep five fingers."
+   }
+  },
+  {
+   "index": 10,
+   "params": {
+    "model": "grok_video_v15",
+    "duration": 2,
+    "resolution": "720p",
+    "use_unlim": false,
+    "medias": [
+     {
+      "value": "3b768dab-4bbe-466e-a6ec-cde79c3032f1",
+      "role": "start_image"
+     }
+    ],
+    "prompt": "Animate this exact illustrated frame, same composition and graphic-novel cel-shaded style, crisp ink outlines. Locked-off static camera, no zoom, no pan. Both people lean slightly toward the monitor with their chins on their hands, watching closely; the man blinks, the woman gives a small smile. The progress bar on screen glows. The monitor image and all its text stay perfectly still. All text on papers, mug and screens stays exactly as drawn and readable. No new objects, no extra people, hands keep five fingers."
+   }
+  },
+  {
+   "index": 14,
+   "params": {
+    "model": "grok_video_v15",
+    "duration": 2,
+    "resolution": "720p",
+    "use_unlim": false,
+    "medias": [
+     {
+      "value": "4f67c4c2-230a-493b-91ba-cad2b7a445f5",
+      "role": "start_image"
+     }
+    ],
+    "prompt": "Animate this exact illustrated frame, same composition and graphic-novel cel-shaded style, crisp ink outlines. Locked-off static camera, no zoom, no pan. The man on the left raises his eyebrows as he reads the monitor, his curiosity turning into an impressed smile and a slight nod; the woman on the right glances at him with a knowing smile. The monitor and all its text stay perfectly still. All text on papers, mug and screens stays exactly as drawn and readable. No new objects, no extra people, hands keep five fingers."
+   }
+  },
+  {
+   "index": 15,
+   "params": {
+    "model": "grok_video_v15",
+    "duration": 5,
+    "resolution": "720p",
+    "use_unlim": false,
+    "medias": [
+     {
+      "value": "6b8b08d9-42e3-4d3f-aa84-f71fd81816be",
+      "role": "start_image"
+     }
+    ],
+    "prompt": "Animate this exact illustrated frame, same composition and graphic-novel cel-shaded style, crisp ink outlines. Locked-off static camera, no zoom, no pan. The woman on the right explains with a calm open-hand gesture and talks, mouth moving, confident and warm. The man on the left listens attentively, chin on his hand, nodding slowly. The monitor and all its text stay perfectly still. All text on papers, mug and screens stays exactly as drawn and readable. No new objects, no extra people, hands keep five fingers."
+   }
+  },
+  {
+   "index": 16,
+   "params": {
+    "model": "grok_video_v15",
+    "duration": 3,
+    "resolution": "720p",
+    "use_unlim": false,
+    "medias": [
+     {
+      "value": "4964155a-53c3-476c-9302-335874ba27fb",
+      "role": "start_image"
+     }
+    ],
+    "prompt": "Animate this exact illustrated frame, same composition and graphic-novel cel-shaded style, crisp ink outlines. Locked-off static camera, no zoom, no pan. The blonde man in the burgundy suit relaxes his shoulders, gives a big genuine smile, nods and talks with an open-hand gesture toward the woman in the foreground, mouth moving. The woman's curly hair in the foreground shifts slightly. All text on papers, mug and screens stays exactly as drawn and readable. No new objects, no extra people, hands keep five fingers."
+   }
+  },
+  {
+   "index": 17,
+   "params": {
+    "model": "grok_video_v15",
+    "duration": 3,
+    "resolution": "720p",
+    "use_unlim": false,
+    "medias": [
+     {
+      "value": "b6339cc8-ed76-4d03-9a34-27083b862919",
+      "role": "start_image"
+     }
+    ],
+    "prompt": "Animate this exact illustrated frame, same composition and graphic-novel cel-shaded style, crisp ink outlines. Locked-off static camera, no zoom, no pan. The woman in sunglasses and purple suit smiles and extends her arm across the desk, holding out the single black card with the gold key toward the man in the foreground; the card stays rigid and flat, same size. The man's shoulder in the foreground leans forward slightly as he reaches. All text on papers, mug and screens stays exactly as drawn and readable. No new objects, no extra people, hands keep five fingers."
+   }
+  },
+  {
+   "index": 18,
+   "params": {
+    "model": "grok_video_v15",
+    "duration": 2,
+    "resolution": "720p",
+    "use_unlim": false,
+    "medias": [
+     {
+      "value": "e58052b1-05d4-43bf-946a-c49b735a2829",
+      "role": "start_image"
+     }
+    ],
+    "prompt": "Animate this exact illustrated frame, same composition and graphic-novel cel-shaded style, crisp ink outlines. Locked-off static camera, no zoom, no pan. The blonde man holds the single black card with the gold key up in both hands, admires it and his grin widens; small happy head tilt. The woman's curly hair in the foreground shifts slightly. Only one card. All text on papers, mug and screens stays exactly as drawn and readable. No new objects, no extra people, hands keep five fingers."
+   }
+  },
+  {
+   "index": 19,
+   "params": {
+    "model": "grok_video_v15",
+    "duration": 3,
+    "resolution": "720p",
+    "use_unlim": false,
+    "medias": [
+     {
+      "value": "43ddcde4-cd52-4655-a7e2-506d39dac441",
+      "role": "start_image"
+     }
+    ],
+    "prompt": "Animate this exact illustrated frame, same composition and graphic-novel cel-shaded style, crisp ink outlines. Locked-off static camera, no zoom, no pan. Over the seated man's shoulder: the woman in the purple suit walks out through the open glass door with a steady confident stride, glancing back over her shoulder with a smile, curls swaying. The man in the foreground turns the black gold-key card slowly in his hands and watches her go. The yellow car parked outside stays exactly as drawn, nothing added to the car. All text on papers, mug and screens stays exactly as drawn and readable. No new objects, no extra people, hands keep five fingers."
+   }
+  }
+ ]
+}
