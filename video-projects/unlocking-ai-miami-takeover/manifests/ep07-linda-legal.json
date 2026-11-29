@@ -1,7 +1,7 @@
 {
   "episode": 7,
   "title": "LINDA: THE CONTRACT SITUATION",
-  "version": "draft-1 (shot manifest, nothing generated yet)",
+  "version": "draft-2 (user direction 2026-11-29: logos painted out; new lines for shots 04-06)",
   "featured_ai_employee": "Linda, AI Legal Assistant (desktop monitor interface only)",
   "characters": [
     "NOELLE_01",
@@ -49,91 +49,100 @@
     {
       "id": "01",
       "beat": "Arrival",
-      "keyframe": "S01_exterior_arrival.png",
+      "keyframe": "S01_exterior_arrival_nologo.png (badges painted out; original kept)",
       "model": "minimax_h3",
       "dur_s": 10,
-      "use_s": 4,
       "motion": "Locked-off camera. Ferrari rolls the last few feet to a stop at the curb, brake lights flare, palms sway, wet-road reflections shimmer.",
-      "flags": [
-        "Ferrari badges visible on the rear (prancing horse in the grille, script badges on the deck lid): project rule is no third-party logos; fix in the image or delogo in post"
-      ]
+      "use_s": 4
     },
     {
-      "id": "04",
-      "beat": "Contract problem",
+      "id": "02",
+      "beat": "Santiago buried in contracts",
       "keyframe": "S04_santiago_overwhelmed.png",
       "model": "grok_video_v15",
       "dur_s": 3,
       "motion": "Santiago rubs his temple, sighs, eyes closed; small paper flutter; TV glows."
     },
     {
-      "id": "05",
-      "beat": "Noelle enters (OTS)",
+      "id": "03",
+      "beat": "Noelle walks in (OTS)",
       "keyframe": "S05_ots_noelle_enters.png",
       "model": "grok_video_v15",
       "dur_s": 3,
       "motion": "Santiago turns a page; Noelle walks in through the glass door, confident stride."
     },
     {
-      "id": "06",
-      "beat": "Santiago acknowledges her",
+      "id": "04",
+      "beat": "Welcome to the party",
       "keyframe": "S06_santiago_fine_print.png",
       "model": "grok_video_v15",
       "dur_s": 3,
-      "motion": "Santiago lifts MORE FINE PRINT, exasperated hand gesture, rolls eyes upward.",
-      "dialogue": "PROPOSED, needs approval"
+      "motion": "Santiago throws his hand up in the air, holding MORE FINE PRINT, wry exasperated grin; Noelle's shoulder in foreground shifts slightly.",
+      "dialogue": {
+        "speaker": "SANTIAGO",
+        "voice": "Bram",
+        "text": "Welcome to the party."
+      },
+      "lipsync": true
     },
     {
-      "id": "07",
-      "beat": "Noelle leans on desk",
+      "id": "05",
+      "beat": "Noelle leans on the desk",
       "keyframe": "S07_noelle_leans_desk.png",
       "model": "grok_video_v15",
-      "dur_s": 2,
-      "motion": "Noelle leans on the desk, amused smile; Santiago's shoulder shifts in foreground."
+      "dur_s": 3,
+      "motion": "Noelle leans on the desk with both hands, amused smile, small head tilt; Santiago's shoulder shifts in the foreground.",
+      "dialogue": {
+        "speaker": "NOELLE",
+        "voice": "Sloane",
+        "text": "That's a lot of fine print."
+      },
+      "lipsync": true
     },
     {
-      "id": "08",
+      "id": "06",
       "beat": "Callback",
       "keyframe": "S08_santiago_know_a_guy.png",
       "model": "grok_video_v15",
       "dur_s": 3,
-      "lipsync": true,
+      "motion": "Head tilt, eyebrow lift, knowing smile, pointing gesture; resting hand stays on paperwork.",
       "dialogue": {
         "speaker": "SANTIAGO",
-        "text": "Don't tell me... You know a guy?",
-        "file": "audio/voices/candidates/santiago/shortlist/S08_Bram.mp3",
-        "spoken_s": 2.59
+        "voice": "Bram",
+        "text": "Let me guess... you know a guy?"
       },
-      "motion": "Head tilt, eyebrow lift, knowing smile, pointing gesture; resting hand stays on paperwork."
+      "lipsync": true
     },
     {
-      "id": "09",
+      "id": "07",
       "beat": "Fourth-wall break",
       "keyframe": "S09_noelle_glasses_lower.png",
       "model": "grok_video_v15",
       "dur_s": 3,
-      "lipsync": true,
+      "motion": "Lowers sunglasses, direct eye contact with camera, knowing smile, slight push-in.",
       "dialogue": {
         "speaker": "NOELLE",
+        "voice": "Sloane",
         "text": "Actually, I know a whole team."
       },
-      "motion": "Lowers sunglasses, direct eye contact with camera, knowing smile, slight push-in."
+      "lipsync": true
     },
     {
-      "id": "10",
+      "id": "08",
       "beat": "Back to business",
-      "keyframe": "S09_noelle_glasses_lower.png (end frame of S09 clip)",
+      "keyframe": "S09_noelle_glasses_lower.png (last frame of shot 07 clip)",
       "model": "grok_video_v15",
       "dur_s": 2,
-      "lipsync": true,
+      "motion": "Turns head and eyes from camera to Santiago (screen right).",
       "dialogue": {
         "speaker": "NOELLE",
+        "voice": "Sloane",
         "text": "But let's start with Linda."
       },
-      "motion": "Turns head and eyes from camera to Santiago (screen right)."
+      "lipsync": true
     },
     {
-      "id": "11",
+      "id": "09",
       "beat": "Client agreement",
       "keyframe": "S11_client_agreement.png",
       "model": "grok_video_v15",
@@ -141,7 +150,7 @@
       "motion": "Noelle gestures toward the monitor; Santiago strokes his chin. Monitor text held still (composite from keyframe if it drifts)."
     },
     {
-      "id": "12",
+      "id": "10",
       "beat": "Meet Linda",
       "keyframe": "S12_meet_linda.png",
       "model": "grok_video_v15",
@@ -149,7 +158,7 @@
       "motion": "Both watch the monitor; progress bar fills. Interface composited from the keyframe."
     },
     {
-      "id": "12B",
+      "id": "11",
       "beat": "Analysis complete",
       "keyframe": "S12B_contract_analysis.png",
       "model": "grok_video_v15",
@@ -157,7 +166,7 @@
       "motion": "Both lean in slightly; check icons glow."
     },
     {
-      "id": "13A",
+      "id": "12",
       "beat": "Contract analysis close-up",
       "keyframe": "S13A_contract_analysis_closeup.png",
       "model": "post (ffmpeg push-in + glow on checks and Items for Review)",
@@ -166,7 +175,7 @@
       "motion": "Slow push-in; check icons glow in sequence. No generative animation, so text stays readable."
     },
     {
-      "id": "13B",
+      "id": "13",
       "beat": "Plain-English summary close-up",
       "keyframe": "S13B_plain_english_summary.png",
       "model": "post (ffmpeg push-in + sequential highlight glows)",
@@ -177,7 +186,7 @@
     {
       "id": "14",
       "beat": "Santiago's reaction",
-      "keyframe": "S16_santiago_payoff.png OR reuse S12B (needs decision)",
+      "keyframe": "NEEDS DECISION: S16_santiago_payoff.png or S12B_contract_analysis.png",
       "model": "grok_video_v15",
       "dur_s": 2
     },
@@ -187,12 +196,13 @@
       "keyframe": "S15_legal_review_reminder.png",
       "model": "grok_video_v15",
       "dur_s": 4,
-      "lipsync": true,
+      "motion": "Open-hand explanatory gesture; Santiago listens, nods.",
       "dialogue": {
         "speaker": "NOELLE",
+        "voice": "Sloane",
         "text": "Important legal matters should be reviewed by a qualified attorney."
       },
-      "motion": "Open-hand explanatory gesture; Santiago listens, nods."
+      "lipsync": true
     },
     {
       "id": "16",
@@ -200,7 +210,13 @@
       "keyframe": "S16_santiago_payoff.png",
       "model": "grok_video_v15",
       "dur_s": 3,
-      "dialogue": "PROPOSED, needs approval",
+      "motion": "Relaxed shoulders, genuine smile, subtle nod, open-hand gesture toward Noelle.",
+      "dialogue": {
+        "speaker": "SANTIAGO",
+        "voice": "Bram",
+        "text": "NEEDS LINE"
+      },
+      "lipsync": true,
       "flags": [
         "Pocket square is gold here; burgundy in every other frame"
       ]
@@ -211,14 +227,14 @@
       "keyframe": "S17_invitation.png",
       "model": "grok_video_v15",
       "dur_s": 3,
+      "motion": "Noelle extends the black gold-key card; card stays rigid.",
       "dialogue": {
         "speaker": "NOELLE",
         "id": "L6b",
         "text": "Unlocking AI Challenge. Grab your seat at the link.",
         "file": "audio/voices/events/evergreen/L6b.mp3",
         "note": "existing evergreen invite VO; voiceover, no lip sync"
-      },
-      "motion": "Noelle extends the black gold-key card; card stays rigid."
+      }
     },
     {
       "id": "18",
@@ -255,5 +271,5 @@
   "superseded": [
     "keyframes/superseded/S13_monitor_closeup_3x4_items_for_review.png (3:4; replaced by 9:16 S13A_contract_analysis_closeup.png)"
   ],
-  "status": "all frames in; awaiting S01 logo decision, S14 keyframe choice, S06/S16 lines, credit approval"
+  "status": "awaiting: shot 14 keyframe, shot 16 line, credit approval"
 }
