@@ -21,3 +21,8 @@ The director supplied full-body cards for the 7 employees and a face portrait fo
 
 ## Environment
 `ENVIRONMENTS/PIER/source/PIER_promenade_sunset_9x16.png` (director, 2026-11-29): ocean and sunset at **screen-left**, the promenade entrance with gate pillars at **screen-right**, skyline at the back right, palms, lit barrier wall. ✔ This matches the directive's geography and is the base for the aerial, road, stop-position and ensemble plates.
+
+## Director decisions and series-style sheets (2026-11-29)
+- **Footwear:** Rachel teal pointed flats (overrides the directive's black heel). Eva black stilettos (overrides the directive's white heel). Sonny black loafers, Walter black derbies, Linda black patent pumps and Allison black pumps (suggestions accepted).
+- **Noelle:** the existing master sheet is used. The compact-curls change is withdrawn, so blocker B6 is closed.
+- **Sheets generated:** `<NAME>/approved/<NAME>_SHEET_R01.png` for the 7 employees and Allison. All PASS internal QA and are pending director approval. Registry: `MAG7_CHARACTER_ASSETS.json`. Contact sheet: `07_QA/MAG7_CHARACTER_SHEETS_contact.jpg`.

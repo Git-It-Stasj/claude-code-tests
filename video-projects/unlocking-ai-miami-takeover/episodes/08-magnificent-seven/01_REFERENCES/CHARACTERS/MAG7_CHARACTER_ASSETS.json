@@ -1,0 +1,73 @@
+{
+  "_note": "MAG7 series-style character sheets (gpt_image_2_6 medium, 1 credit each). Panels: full front, full 3/4 facing screen-left, footwear close-up. Style ref = references/noelle/NOELLE_01_master_sheet.png (upload 0eefa4ca), used for style only; no Noelle leak. Director decisions 2026-11-29: Rachel teal flats, Eva black stilettos, suggestions accepted for Sonny/Walter/Linda/Allison footwear, Noelle uses the existing master sheet (no v2 hair).",
+  "characters": {
+    "RACHEL": {
+      "file": "RACHEL/approved/RACHEL_SHEET_R01.png",
+      "job": "7f802c3e-7226-40a4-8ced-5b079d143f52",
+      "footwear": "teal pointed flats",
+      "qa": "PASS",
+      "note": "",
+      "status": "pending director approval"
+    },
+    "EVA": {
+      "file": "EVA/approved/EVA_SHEET_R01.png",
+      "job": "7fdd7749-d611-4bc4-89b6-4c56e4904056",
+      "footwear": "black stilettos",
+      "qa": "PASS",
+      "note": "",
+      "status": "pending director approval"
+    },
+    "SONNY": {
+      "file": "SONNY/approved/SONNY_SHEET_R01.png",
+      "job": "b9a9101e-b699-4847-a5eb-38d070a15b41",
+      "footwear": "black penny loafers",
+      "qa": "PASS",
+      "note": "Looks down at phone in both views; hero poses need face forward (face revealed v1.1).",
+      "status": "pending director approval"
+    },
+    "STAN": {
+      "file": "STAN/approved/STAN_SHEET_R01.png",
+      "job": "a2d08aad-4bc1-46aa-831e-ea458933502f",
+      "footwear": "tan brogues, navy socks",
+      "qa": "PASS",
+      "note": "Charcoal suit reads purple-tinted under sunset light.",
+      "status": "pending director approval"
+    },
+    "PENNY": {
+      "file": "PENNY/approved/PENNY_SHEET_R01.png",
+      "job": "23a5fe81-7174-4d7c-be06-000e148421e6",
+      "footwear": "teal pointed flats",
+      "qa": "PASS",
+      "note": "",
+      "status": "pending director approval"
+    },
+    "WALTER": {
+      "file": "WALTER/approved/WALTER_SHEET_R01.png",
+      "job": "76fd84fc-11d7-4021-946e-743ebb7ad938",
+      "footwear": "black lace-up derbies",
+      "qa": "PASS",
+      "note": "",
+      "status": "pending director approval"
+    },
+    "LINDA": {
+      "file": "LINDA/approved/LINDA_SHEET_R01.png",
+      "job": "266bc3f6-b30b-484e-ae47-4f4ce9dbe180",
+      "footwear": "black patent pumps",
+      "qa": "PASS",
+      "note": "Tie reads dark red.",
+      "status": "pending director approval"
+    },
+    "ALLISON": {
+      "file": "ALLISON/approved/ALLISON_SHEET_R01.png",
+      "job": "bd47e330-8001-42bc-a307-f40311141959",
+      "footwear": "black pointed pumps",
+      "qa": "PASS",
+      "note": "Designed from the stage face portrait + director presumption (red shirt, black skirt).",
+      "status": "pending director approval"
+    },
+    "NOELLE": {
+      "file": "../../../../references/noelle/NOELLE_01_master_sheet.png",
+      "status": "APPROVED (existing master sheet, director 2026-11-29)"
+    }
+  }
+}
