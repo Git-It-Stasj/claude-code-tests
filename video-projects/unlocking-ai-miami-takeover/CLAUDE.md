@@ -12,6 +12,12 @@
 - Before uploading to Higgsfield, PUT each file with `python3 scripts/hf_put.py <file> <content-type> <upload_url>` (it prints the HTTP status) and then call `media_confirm`. Hand-built curl commands with the long presigned URLs are slow and error-prone.
 - Before waiting on a MiniMax H3 job, schedule a `send_later` check-in (about 5 min) instead of polling. A 10s 2K render took over 8 minutes, and 15+ empty `jobs_wait` calls were wasted.
 - Before running the assembler, check that every `shots[].file` in the manifest exists on disk, and build the generation queue from the manifest's shot list. S02 was left out of the 16:9 queue and only showed up when the final render failed.
+- Before animating any talking shot, plan two steps: a short image-to-video base clip, then `sync_so` with the recorded line padded to the slot length. Don't use `grok_video_v15` `audio_references`: it failed 3 times in a row with a generic error. Don't ship a Wan 2.7 audio-driven clip without sync_so on top: Wan held one open-mouth shape and the user said the sync was "off" on 5 of 6 shots.
+- Before submitting a shot, look up its keyframe filename in the manifest's `shots[].keyframe`, then its media ID in `hf_media_ids.json`. That file is keyed by keyframe filename, not shot number (EP07_S04.png is the shot-02 frame). Going by shot number once animated the wrong frame and wasted a paid job.
+- Before a MiniMax start+end-frame take, compare the road or floor layout of the two frames. If the path between them would cross a sidewalk, wall or furniture, fix the start frame (with the user's approval) before rendering. The cafe-patio frame made the car drive across the sidewalk. A dissolve cut around it was rejected as a visible jump. Only a frame with continuous road fixed it.
+- Before quoting an image edit, run `estimate_image_cost` with the exact model, resolution and quality. A 2K gpt_image_2_6 edit was quoted at 1-2 credits and cost about 15.
+- Before using a Wan 2.7 clip, keep the usable part to about 3s and trim the final frame. A 5s take swung the camera and walked the character out after about 3s, and Wan clips end on a black frame.
+- Before running sync_so on a frame with two visible faces, pass `active_speaker_detection` with frame 0 and the speaker's mouth coordinates. That worked on S09 (Noelle beside Santiago) and S16. With one face, keep default detection.
 
 ## Campaign decisions (user's calls)
 
@@ -25,6 +31,11 @@
 - Ep01 music is the original 32s track, fading out at about 32s. The 35s runtime ends on car sound only.
 - To extend a shot, use the last frame of the current clip as the start image, so the cut is seamless.
 - Regenerate only failed shots. Keep retired takes listed in the manifest.
+- Linda (Ep07) = Soraya (`5c1d2f7f-cdb4-5b1d-bca9-156439e3275e`, elevenlabs_v4 preset).
+- Monitor close-ups: show "highlight" by brightening the card itself in sequence. No outline rectangles; the user rejected the drawn box on the Plain-English summary.
+- Ep07 end card: the Unlocking AI Challenge lines plus the register link, with no "Use Code" promo line.
+- Opening and closing car shots must play as one continuous take. No dissolve or jump cut inside the move.
+- Record each keyframe's origin in the episode manifest (user-supplied, painted in post, or model-edited with approval). When the user asked where the chase frame came from, the answer had to be dug out of history.
 
 ## Evergreen event swaps
 
