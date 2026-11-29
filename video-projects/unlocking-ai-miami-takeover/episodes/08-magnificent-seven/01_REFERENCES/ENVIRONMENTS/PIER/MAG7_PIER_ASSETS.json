@@ -6,14 +6,14 @@
       "job": "abe26b7e-e6f1-41a2-89fe-91723d0fce8f",
       "shots": "S01",
       "qa": "PASS",
-      "status": "kept by director as the entry reference (cars drive in from the right)"
+      "status": "APPROVED by director 2026-11-29 (pier views v3)"
     },
     "ROAD": {
       "file": "approved/PIER_ROAD_R03.png",
       "job": "d86571f8-3e65-4ccd-9a46-47dc97bab13a",
       "shots": "S02",
       "qa": "PASS",
-      "status": "pending director approval",
+      "status": "APPROVED by director 2026-11-29 (pier views v3)",
       "note": "Same camera as R02; skyline brought in to the STOP R02 distance (STOP R02 6fc367fb used as distance anchor).",
       "retired_R02": {
         "file": "retired/PIER_ROAD_R02.png",
@@ -36,7 +36,7 @@
       "job": "6fc367fb-197b-40bd-b72a-4332c89b5929",
       "shots": "S03-05",
       "qa": "PASS",
-      "status": "pending director approval",
+      "status": "APPROVED by director 2026-11-29 (pier views v3)",
       "note": "Waist height, same axis; FERRARI_01 nose-in at barrier, profile, nose screen-left, driver side to camera. Refs: pier source, aerial, CAR_MASTER_SIDE 89b14725.",
       "retired_R01": {
         "file": "retired/PIER_STOP_R01.png",
@@ -53,7 +53,7 @@
       "job": "eadbeaeb-7156-47a4-9c11-0b2b21f46234",
       "shots": "S20-27",
       "qa": "PASS",
-      "status": "pending director approval",
+      "status": "APPROVED by director 2026-11-29 (pier views v3)",
       "note": "Same camera as R02; skyline brought in to the STOP R02 distance (STOP R02 6fc367fb used as distance anchor).",
       "retired_R02": {
         "file": "retired/PIER_ENSEMBLE_R02.png",
@@ -78,5 +78,6 @@
     "geometry": "Camera axis parallel to the ocean barrier, barrier receding along screen-left with ocean and sun beyond it. Cars enter from screen-right travelling toward the ocean, cross right-to-left, and stop nose-in at the barrier in profile, driver side (left) toward camera. Matches directive S06-12 (wheel enters screen-right, rolls screen-left).",
     "proposed_retakes": "ROAD R02 (S02) and STOP R02 (S03-05) on the new axis; ENSEMBLE R02 optional (remove right palms, more lot space, open drift lane behind the parked row)."
   },
-  "wheel_shot_rule_director_2026-11-29": "Employee stop shots (S06-12, and Allison's equivalent) show ONLY the driver-side front wheel, front fender and limited lower bodywork, never the full car. Noelle's full-Ferrari stop (STOP R02, S03-05) is approved as is."
+  "wheel_shot_rule_director_2026-11-29": "Employee stop shots (S06-12, and Allison's equivalent) show ONLY the driver-side front wheel, front fender and limited lower bodywork, never the full car. Noelle's full-Ferrari stop (STOP R02, S03-05) is approved as is.",
+  "gate01": "Pier views approved 2026-11-29; Gate 01 complete."
 }

@@ -1,0 +1,59 @@
+{
+  "_note": "MAG7 Gate 02 fixed camera masters on pier layout v3 (camera axis parallel to the ocean barrier, barrier screen-left, cars nose-in toward the ocean = screen-left). gpt_image_2_6 medium. The EXAMPLE frame of each pair is the master composition; the EMPTY plate was derived from it.",
+  "WHEEL": {
+    "shots": "S06-12, S24-equivalent (Allison)",
+    "camera": "Locked off at hub height (~35 cm), ~2.5 m from the car, axis parallel to the barrier; driver-side front wheel stops dead centre, ~60% of frame width; nose screen-left; wheel enters from screen-right. Wheel only, front fender, lower bumper and lower door edge; never the driver.",
+    "EMPTY": {
+      "file": "CAM_WHEEL_EMPTY_R02.png",
+      "job": "2ff2c702-3301-4f0a-a9db-37fc7c90885a",
+      "qa": "PASS: horizon and background match the example",
+      "status": "pending director approval"
+    },
+    "EXAMPLE": {
+      "file": "CAM_WHEEL_EXAMPLE_RACHEL_R01.png",
+      "job": "153e347e-2758-49a2-95e0-ee536f440a3e",
+      "refs": [
+        "STOP R02 6fc367fb",
+        "RACHEL WHEEL_FL ec57d8b5",
+        "RACHEL SIDE_L ab432076"
+      ],
+      "qa": "PASS: Y-fork 5-spoke, black caliper, centred; black paint picks up purple sunset reflections",
+      "status": "pending director approval"
+    },
+    "retired": [
+      {
+        "file": "retired/CAM_WHEEL_EMPTY_R01.png",
+        "job": "3fa000b0-1911-4230-a0c4-3af37aeba05c",
+        "reason": "horizon higher than the example; did not match"
+      }
+    ]
+  },
+  "FOOTWEAR": {
+    "shots": "S13-19, S25 (Allison)",
+    "camera": "Locked off very low (~25 cm), ~1.2 m from the open driver door, nose screen-left; frame lower door panel, sill, footwell and pavement; shoe lands lower centre. Lower garment, ankle, shoe only; no faces or bodies.",
+    "EMPTY": {
+      "file": "CAM_FOOTWEAR_EMPTY_R02.png",
+      "job": "2760d5d4-722d-4c63-bd07-3f7871776e88",
+      "qa": "SOFT PASS: sill height and horizon match the example, door drawn a little larger",
+      "status": "pending director approval"
+    },
+    "EXAMPLE": {
+      "file": "CAM_FOOTWEAR_EXAMPLE_RACHEL_R01.png",
+      "job": "2c13f660-3c03-4f57-b411-f8409152a72a",
+      "refs": [
+        "WHEEL EXAMPLE 153e347e",
+        "RACHEL DOOR_OPEN_L 18849395",
+        "RACHEL SHEET 7f802c3e"
+      ],
+      "qa": "PASS: green cropped trousers and teal pointed flat match Rachel's sheet; sole flat on pavement",
+      "status": "pending director approval"
+    },
+    "retired": [
+      {
+        "file": "retired/CAM_FOOTWEAR_EMPTY_R01.png",
+        "job": "85a3e5c0-0324-435a-b0ee-9fd477b13ab1",
+        "reason": "wider framing than the example; did not match"
+      }
+    ]
+  }
+}
