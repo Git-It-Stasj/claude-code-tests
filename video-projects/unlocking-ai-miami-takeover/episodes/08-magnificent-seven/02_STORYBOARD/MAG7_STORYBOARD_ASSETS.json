@@ -38,27 +38,41 @@
     }
   },
   "S04_START": {
-    "file": "ACT_01/MAG7_SHOT_04_START_R03.png",
-    "job": "d59d8bea-2fdc-4174-ad28-45f4b103265b",
-    "qa": "PASS: I-heart-AI shirt visible and correct",
-    "status": "APPROVED by director 2026-11-30",
-    "retired_R02": {
-      "file": "ACT_01/retired/MAG7_SHOT_04_START_R02.png",
-      "job": "42ca39e3-1964-4a5d-a35d-fdcde51cfdb4",
-      "qa": "PASS: new stop position (gap to barrier)",
-      "status": "RETIRED: shirt design missing"
+    "file": "ACT_01/MAG7_SHOT_04_START_R04.png",
+    "job": "2e2235c8-8536-48f3-adab-33e404ca73e8",
+    "qa": "Noelle in black pointed heels (director 2026-11-30: she wears heels in every episode); otherwise identical to R03.",
+    "status": "pending director approval",
+    "retired_R03": {
+      "file": "ACT_01/retired/MAG7_SHOT_04_START_R03.png",
+      "job": "d59d8bea-2fdc-4174-ad28-45f4b103265b",
+      "qa": "PASS: I-heart-AI shirt visible and correct",
+      "status": "retired",
+      "retired_R02": {
+        "file": "ACT_01/retired/MAG7_SHOT_04_START_R02.png",
+        "job": "42ca39e3-1964-4a5d-a35d-fdcde51cfdb4",
+        "qa": "PASS: new stop position (gap to barrier)",
+        "status": "RETIRED: shirt design missing"
+      },
+      "retired_reason": "White sneakers; director: Noelle wears heels."
     }
   },
   "S04_END": {
-    "file": "ACT_01/MAG7_SHOT_04_END_R02.png",
-    "job": "c0589942-3de9-4bdb-9025-ebddbfd602dc",
-    "qa": "PASS: new stop position (gap to barrier)",
-    "status": "APPROVED by director 2026-11-30",
-    "retired_R01": {
-      "file": "ACT_01/retired/MAG7_SHOT_04_END_R01.png",
-      "job": "282de626-f449-4695-937e-6cb3d5088b03",
-      "qa": "PASS: standing beside closed door, looking toward the ocean",
-      "status": "RETIRED (director notes 2026-11-30)"
+    "file": "ACT_01/MAG7_SHOT_04_END_R03.png",
+    "job": "b3dcdca1-c48f-49ad-a02e-6e3cb2f818a4",
+    "qa": "Noelle in black heels; pose, car and framing as R02.",
+    "status": "pending director approval",
+    "retired_R02": {
+      "file": "ACT_01/retired/MAG7_SHOT_04_END_R02.png",
+      "job": "c0589942-3de9-4bdb-9025-ebddbfd602dc",
+      "qa": "PASS: new stop position (gap to barrier)",
+      "status": "retired",
+      "retired_R01": {
+        "file": "ACT_01/retired/MAG7_SHOT_04_END_R01.png",
+        "job": "282de626-f449-4695-937e-6cb3d5088b03",
+        "qa": "PASS: standing beside closed door, looking toward the ocean",
+        "status": "RETIRED (director notes 2026-11-30)"
+      },
+      "retired_reason": "White sneakers; director: Noelle wears heels."
     }
   },
   "S05_START": {
@@ -260,10 +274,17 @@
     ]
   },
   "S26_START": {
-    "file": "ACT_05/MAG7_SHOT_26_START_R01.png",
-    "job": "2e2678fe-63d7-4a74-b41e-1711f455a088",
-    "qa": "Noelle close-up, sunglasses on, mouth closed, facing screen-right; existing master hair (v2 curls withdrawn).",
-    "status": "pending director approval"
+    "file": "ACT_05/MAG7_SHOT_26_START_R02.png",
+    "job": "1881a2cb-5b48-44ca-aac1-38db37a95357",
+    "qa": "Redrawn in the lineup's bold comic style: Noelle close-up looking screen-right, sunglasses on, mouth closed, I-heart-AI visible.",
+    "status": "pending director approval",
+    "retired_R01": {
+      "file": "ACT_05/retired/MAG7_SHOT_26_START_R01.png",
+      "job": "2e2678fe-63d7-4a74-b41e-1711f455a088",
+      "qa": "Noelle close-up, sunglasses on, mouth closed, facing screen-right; existing master hair (v2 curls withdrawn).",
+      "status": "retired",
+      "retired_reason": "Director: match the lineup's bold style."
+    }
   },
   "S24_START": {
     "file": "ACT_05/MAG7_SHOT_24_START_R02.png",
@@ -277,10 +298,17 @@
     }
   },
   "S26_END": {
-    "file": "ACT_05/MAG7_SHOT_26_END_R01.png",
-    "job": "76a0b36d-ea2a-4208-83c9-9155c73802b9",
-    "qa": "Glasses tipped down at the hinge with fingers (a pinch, not a one-finger slide), eyes visible toward screen-right, eyebrow raised, closed-mouth smile.",
-    "status": "pending director approval"
+    "file": "ACT_05/MAG7_SHOT_26_END_R02.png",
+    "job": "6bcdeae9-a114-46d2-9607-c7a130545d73",
+    "qa": "One index finger slides the glasses down; eyes visible looking screen-right, eyebrow raised, closed-mouth smile.",
+    "status": "pending director approval",
+    "retired_R01": {
+      "file": "ACT_05/retired/MAG7_SHOT_26_END_R01.png",
+      "job": "76a0b36d-ea2a-4208-83c9-9155c73802b9",
+      "qa": "Glasses tipped down at the hinge with fingers (a pinch, not a one-finger slide), eyes visible toward screen-right, eyebrow raised, closed-mouth smile.",
+      "status": "retired",
+      "retired_reason": "Director: match the lineup's bold style."
+    }
   },
   "pier_edge_rule_director_2026-11-30": "The pier edge in front of the parked cars is a low ~6 in curb, not a tall wall.",
   "edit_order_director_2026-11-30": {
@@ -385,37 +413,59 @@
     "status": "pending director approval"
   },
   "S22_START": {
-    "file": "ACT_04/MAG7_SHOT_22_START_R04.png",
-    "job": "ef795541-5104-4123-ba41-df48de648936",
-    "qa": "Eight in one diagonal line, Noelle nearest at the head, gazing out over the ocean; low curb; ruby Ferrari entering sideways far right, clean pavement ahead of it. Note: Noelle wears heels here (earlier frames: white sneakers).",
-    "status": "pending director approval"
+    "file": "ACT_04/MAG7_SHOT_22_START_R05.png",
+    "job": "35af80e0-e9ec-4f95-a1b3-5c361536d3d2",
+    "qa": "Low three-quarter angle from the water's edge looking up; eight along the pier edge behind the low curb, lineup order (Noelle right, nearest); all in heels; gazing out over the ocean. Animation: on the engine/tyre sound they all turn to look behind them.",
+    "status": "pending director approval",
+    "retired_R04": {
+      "file": "ACT_04/retired/MAG7_SHOT_22_START_R04.png",
+      "job": "ef795541-5104-4123-ba41-df48de648936",
+      "qa": "Eight in one diagonal line, Noelle nearest at the head, gazing out over the ocean; low curb; ruby Ferrari entering sideways far right, clean pavement ahead of it. Note: Noelle wears heels here (earlier frames: white sneakers).",
+      "status": "retired",
+      "retired_reason": "Director: camera should look up from the water's edge with them along the pier edge."
+    }
   },
   "S22_END": {
-    "file": "ACT_04/MAG7_SHOT_22_END_R04.png",
-    "job": "447bf064-2294-4629-bebd-bfcda109abe6",
-    "qa": "Ferrari drifted around the line, stopped in front of Noelle, rear to camera, plate reads IFALO UP (replace in post with a designed plate). Rear emblem removed (R03 b9ac20d6 had a horse badge). People sit slightly higher/smaller than in START: align in post or use a dissolve-free method at animation.",
-    "retired_R03": {
-      "file": "ACT_04/retired/MAG7_SHOT_22_END_R03.png",
-      "job": "b9ac20d6-ad82-4079-8dc4-d27a51fc2c4e",
-      "qa": "FAIL (self-caught): rear emblem visible."
-    },
-    "status": "pending director approval"
-  },
-  "S23_PAN": {
-    "start": "ACT_04/MAG7_SHOT_23_PAN_START_R01.png",
-    "end": "ACT_04/MAG7_SHOT_23_PAN_END_R01.png",
-    "source": {
-      "file": "ACT_04/MAG7_SHOT_23_LINEUP_R01.png",
-      "job": "60a5c17e-ff61-4f76-8e5c-fb7b7efe7d8a"
-    },
-    "qa": "Same lineup; everyone's gaze dropped down-left to the car, surprised; Noelle intrigued half-smile, mouth closed.",
-    "status": "pending director approval"
+    "file": "ACT_04/MAG7_SHOT_22_END_R05.png",
+    "job": "c85d1a70-fa21-4cb2-8ff4-5fbcbe4343d9",
+    "qa": "Reverse angle ~45 deg behind the crew, sun visible; order reversed (Noelle far left); all turned back toward camera; Ferrari stopped behind them covering waist down, nose toward Noelle, rear swung toward camera, IFALO UP readable, no badges. Animation: enters from the right, nose on Noelle throughout, rear slides right-to-left in an arc.",
+    "status": "pending director approval",
+    "retired_R04": {
+      "file": "ACT_04/retired/MAG7_SHOT_22_END_R04.png",
+      "job": "447bf064-2294-4629-bebd-bfcda109abe6",
+      "qa": "Ferrari drifted around the line, stopped in front of Noelle, rear to camera, plate reads IFALO UP (replace in post with a designed plate). Rear emblem removed (R03 b9ac20d6 had a horse badge). People sit slightly higher/smaller than in START: align in post or use a dissolve-free method at animation.",
+      "retired_R03": {
+        "file": "ACT_04/retired/MAG7_SHOT_22_END_R03.png",
+        "job": "b9ac20d6-ad82-4079-8dc4-d27a51fc2c4e",
+        "qa": "FAIL (self-caught): rear emblem visible."
+      },
+      "status": "retired",
+      "retired_reason": "Director: new reverse-angle staging."
+    }
   },
   "S27_PAN": {
-    "start": "ACT_05/MAG7_SHOT_27_PAN_START_R01.png",
-    "end": "ACT_05/MAG7_SHOT_27_PAN_END_R01.png",
-    "source": "EIGHT_supplied (unchanged)",
+    "start": "ACT_05/MAG7_SHOT_27_PAN_START_R02.png",
+    "end": "ACT_05/MAG7_SHOT_27_PAN_END_R02.png",
+    "source": "01_REFERENCES/ENSEMBLE_USER/MAG7_USER_LINEUP_EIGHT_UP4K.png (bytedance 4k upscale of the director's EIGHT image, job 05128969-531e-4973-b227-fc5817b66a3f, 6481x2160)",
     "method": "same pan as S21; title SEVEN struck, EIGHT written in, in post",
     "status": "pending director approval"
+  },
+  "noelle_footwear_rule_director_2026-11-30": "Noelle wears heels (black pointed pumps) in every frame.",
+  "S23_START": {
+    "file": "ACT_04/MAG7_SHOT_23_START_R01.png",
+    "job": "075da971-8c21-4f20-afc3-15912f14dc44",
+    "qa": "S22 START camera; all eight turned to look back at the Ferrari stopped behind them (nose toward Noelle), surprised; Noelle intrigued half-smile. Smoke billows by the car are heavy; can be thinned in post.",
+    "status": "pending director approval",
+    "retired_pan": {
+      "start": "ACT_04/MAG7_SHOT_23_PAN_START_R01.png",
+      "end": "ACT_04/MAG7_SHOT_23_PAN_END_R01.png",
+      "source": {
+        "file": "ACT_04/MAG7_SHOT_23_LINEUP_R01.png",
+        "job": "60a5c17e-ff61-4f76-8e5c-fb7b7efe7d8a"
+      },
+      "qa": "Same lineup; everyone's gaze dropped down-left to the car, surprised; Noelle intrigued half-smile, mouth closed.",
+      "status": "retired",
+      "retired_reason": "Director: no pan; everyone looks back at Allison (behind them), not down."
+    }
   }
 }
