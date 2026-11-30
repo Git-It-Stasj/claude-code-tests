@@ -79,6 +79,7 @@
 - Exception to "never generate shot images": for parallax rigs the user approved generated background plates in their own words (EP06 S01: a Delgado clean plate plus 4 invented storefronts with no real brands, about 10 credits). Each new plate still needs that kind of explicit approval.
 - In vehicle and character prompts, restate the keyframe pose and accessories as constraints, e.g. "arms stay crossed, hands never go near the monitor", "dark opaque sunglasses, never clear, stays in profile". Grok uncrossed Vic's arms through the screen and swapped Noelle's sunglasses for clear glasses (both user-caught). For holds, MiniMax with the same frame as start and end kept the pose.
 - Linda (Ep07) = Soraya (`5c1d2f7f-cdb4-5b1d-bca9-156439e3275e`, elevenlabs_v4 preset).
+- Allison (Ep08) = Skye (`1fb253b8-928b-4d29-a349-f242a71eaddf`, elevenlabs_v4 preset, stab 0.4, sim 0.8).
 - Monitor close-ups: show "highlight" by brightening the card itself in sequence. No outline rectangles; the user rejected the drawn box on the Plain-English summary.
 - Ep07 end card: the Unlocking AI Challenge lines plus the register link, with no "Use Code" promo line.
 - Opening and closing car shots must play as one continuous take. No dissolve or jump cut inside the move.
