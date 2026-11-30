@@ -899,57 +899,100 @@
     "framing": "original R01 low ground-level angle behind driver-side rear quarter, camera dollied back so the whole rear and the plate (centred on the rear bumper) are in frame; Sonny head to toe looking at phone. Template for S13H-S19H."
   },
   "S13H": {
-    "file": "02_STORYBOARD/ACT_03/MAG7_SHOT_13H_LINDA_HERO_R01.png",
-    "job_id": "83c6c544-c3d8-4c9d-8fe6-a934d6780e55",
+    "file": "02_STORYBOARD/ACT_03/MAG7_SHOT_13H_LINDA_HERO_R02.png",
+    "job_id": "13203031-e5f8-4cbe-b805-6bae6d6c2b22",
     "character": "LINDA",
     "plate": "FNE PRNT",
     "status": "pending director approval",
     "template": "S17H R03 fa686fec-43a3-4374-831b-169ef26286c1",
-    "note": "plate text replaced in post with designed plate asset"
+    "note": "plate text replaced in post with designed plate asset",
+    "retired": [
+      {
+        "file": "02_STORYBOARD/ACT_03/retired/MAG7_SHOT_13H_LINDA_HERO_R01.png",
+        "job_id": "83c6c544-c3d8-4c9d-8fe6-a934d6780e55",
+        "reason": "door swung up like McLaren; Linda to face left"
+      }
+    ]
   },
   "S14H": {
-    "file": "02_STORYBOARD/ACT_03/MAG7_SHOT_14H_WALTER_HERO_R01.png",
-    "job_id": "bd921e0b-e07b-4e27-a2a4-66a325640443",
+    "file": "02_STORYBOARD/ACT_03/MAG7_SHOT_14H_WALTER_HERO_R02.png",
+    "job_id": "a38240ca-044f-4f3b-8608-e88f918f1105",
     "character": "WALTER",
     "plate": "WEB BOSS",
     "status": "pending director approval",
     "template": "S17H R03 fa686fec-43a3-4374-831b-169ef26286c1",
-    "note": "plate text replaced in post with designed plate asset"
+    "note": "plate text replaced in post with designed plate asset",
+    "retired": [
+      {
+        "file": "02_STORYBOARD/ACT_03/retired/MAG7_SHOT_14H_WALTER_HERO_R01.png",
+        "job_id": "bd921e0b-e07b-4e27-a2a4-66a325640443",
+        "reason": "door swung up like McLaren"
+      }
+    ]
   },
   "S15H": {
-    "file": "02_STORYBOARD/ACT_03/MAG7_SHOT_15H_PENNY_HERO_R01.png",
-    "job_id": "24733004-d153-42bf-b907-d5d137ca2047",
+    "file": "02_STORYBOARD/ACT_03/MAG7_SHOT_15H_PENNY_HERO_R02.png",
+    "job_id": "3eaad763-8730-48f7-9053-a926cd33da2c",
     "character": "PENNY",
     "plate": "FIND ME",
     "status": "pending director approval",
     "template": "S17H R03 fa686fec-43a3-4374-831b-169ef26286c1",
-    "note": "plate text replaced in post with designed plate asset"
+    "note": "plate text replaced in post with designed plate asset",
+    "retired": [
+      {
+        "file": "02_STORYBOARD/ACT_03/retired/MAG7_SHOT_15H_PENNY_HERO_R01.png",
+        "job_id": "24733004-d153-42bf-b907-d5d137ca2047",
+        "reason": "door swung up; Penny should not hold a phone"
+      }
+    ]
   },
   "S16H": {
-    "file": "02_STORYBOARD/ACT_03/MAG7_SHOT_16H_STAN_HERO_R01.png",
-    "job_id": "d6480a62-3abe-4fdb-bb34-662e8d901590",
+    "file": "02_STORYBOARD/ACT_03/MAG7_SHOT_16H_STAN_HERO_R02.png",
+    "job_id": "faf105dc-5857-4064-b41c-6b63eb7dfe5d",
     "character": "STAN",
     "plate": "GT LEADS",
     "status": "pending director approval",
     "template": "S17H R03 fa686fec-43a3-4374-831b-169ef26286c1",
-    "note": "plate text replaced in post with designed plate asset"
+    "note": "plate text replaced in post with designed plate asset",
+    "retired": [
+      {
+        "file": "02_STORYBOARD/ACT_03/retired/MAG7_SHOT_16H_STAN_HERO_R01.png",
+        "job_id": "d6480a62-3abe-4fdb-bb34-662e8d901590",
+        "reason": "door swung up like McLaren"
+      }
+    ]
   },
   "S18H": {
-    "file": "02_STORYBOARD/ACT_03/MAG7_SHOT_18H_EVA_HERO_R01.png",
-    "job_id": "c20213cb-3fa5-45b6-8bd2-0f215030d635",
+    "file": "02_STORYBOARD/ACT_03/MAG7_SHOT_18H_EVA_HERO_R02.png",
+    "job_id": "dc6c1a19-d958-434d-b9c5-0c587e389ef0",
     "character": "EVA",
     "plate": "TIME BAC",
     "status": "pending director approval",
     "template": "S17H R03 fa686fec-43a3-4374-831b-169ef26286c1",
-    "note": "plate text replaced in post with designed plate asset"
+    "note": "plate text replaced in post with designed plate asset",
+    "retired": [
+      {
+        "file": "02_STORYBOARD/ACT_03/retired/MAG7_SHOT_18H_EVA_HERO_R01.png",
+        "job_id": "c20213cb-3fa5-45b6-8bd2-0f215030d635",
+        "reason": "coach door must open toward camera with Eva behind it"
+      }
+    ]
   },
   "S19H": {
-    "file": "02_STORYBOARD/ACT_03/MAG7_SHOT_19H_RACHEL_HERO_R01.png",
-    "job_id": "ec155d17-4f48-41ac-a470-1425930a0bcf",
+    "file": "02_STORYBOARD/ACT_03/MAG7_SHOT_19H_RACHEL_HERO_R02.png",
+    "job_id": "37f7c3ef-bfcc-4c34-9dad-ffe38cddbbb1",
     "character": "RACHEL",
     "plate": "RNG RNG",
     "status": "pending director approval",
     "template": "S17H R03 fa686fec-43a3-4374-831b-169ef26286c1",
-    "note": "plate text replaced in post with designed plate asset"
-  }
+    "note": "plate text replaced in post with designed plate asset",
+    "retired": [
+      {
+        "file": "02_STORYBOARD/ACT_03/retired/MAG7_SHOT_19H_RACHEL_HERO_R01.png",
+        "job_id": "ec155d17-4f48-41ac-a470-1425930a0bcf",
+        "reason": "door swung up; Rachel should be on a call"
+      }
+    ]
+  },
+  "hero_door_rule_director_2026-11-30": "All hero-insert doors open at normal height, swung outward and behind the character; only Sonny's McLaren door lifts. Eva's Rolls-Royce coach door is hinged aft of the driver, opens toward camera, Eva stands behind it."
 }
