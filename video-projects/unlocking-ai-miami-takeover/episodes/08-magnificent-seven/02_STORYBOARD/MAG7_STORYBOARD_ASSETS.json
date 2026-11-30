@@ -492,9 +492,9 @@
     ]
   },
   "S23B": {
-    "file": "ACT_04/MAG7_SHOT_23B_R01.png",
-    "job": "0bf20da0-f749-4d95-8a66-d067cd713d75",
-    "qa": "Dead-centre rear shot matching S02's BBY TIGR angle; IFALO UP plate in the BBY TIGR design with the orange graphic; crew beyond, waist down hidden.",
+    "file": "ACT_04/MAG7_SHOT_23B_R02.png",
+    "job": "3246a7ce-7896-45da-adbf-8e8abbbfd902",
+    "qa": "R01 without the tyre marks running toward camera (wrong for an orbital drift); foreground pavement clean.",
     "status": "pending director approval",
     "retired": [
       {
@@ -521,20 +521,20 @@
         "qa": "Low camera; rear sweep, IFALO UP to camera, car blocks group from the waist down; wardrobe per character sheets.",
         "status": "retired",
         "former_id": "S22_MID"
+      },
+      {
+        "file": "ACT_04/retired/MAG7_SHOT_23B_R01.png",
+        "job": "0bf20da0-f749-4d95-8a66-d067cd713d75",
+        "qa": "Dead-centre rear shot matching S02's BBY TIGR angle; IFALO UP plate in the BBY TIGR design with the orange graphic; crew beyond, waist down hidden.",
+        "status": "retired"
       }
     ]
   },
   "S23C": {
-    "file": "ACT_04/MAG7_SHOT_23C_R02.png",
-    "job": "d2eaf661-34d2-468d-9ab1-39013d885eca",
-    "qa": "Ferrari stopped at an angle to camera, nose toward Noelle ~3 ft away; order and wardrobe per character sheets. Post: paint out the yellow wheel centre cap and the small nose dot (no-logo rule).",
+    "file": "ACT_04/MAG7_SHOT_23C_R03.png",
+    "job": "d35842e8-cc3e-440d-a51c-347ae63b2341",
+    "qa": "Camera backed away: wide low shot, Ferrari full length with natural proportions, angled, nose ~3 ft from Noelle; order and wardrobe per character sheets.",
     "status": "pending director approval",
-    "retired_R01_wrong_order": {
-      "file": "ACT_04/retired/MAG7_SHOT_23C_R01.png",
-      "job": "2da5a50a-8695-49b8-b275-b37ea60e97ec",
-      "status": "retired",
-      "qa": "Crew order and wardrobe shuffled."
-    },
     "retired": [
       [
         {
@@ -561,13 +561,25 @@
         "qa": "Low camera; Ferrari stopped side-on, nose right, blocks group from the waist down. OPEN: it sits in front of the row rather than at its left end, so the nose points along the row, not at Noelle.",
         "status": "retired",
         "former_id": "S22_END"
+      },
+      {
+        "file": "ACT_04/retired/MAG7_SHOT_23C_R01.png",
+        "job": "2da5a50a-8695-49b8-b275-b37ea60e97ec",
+        "status": "retired",
+        "qa": "Crew order and wardrobe shuffled."
+      },
+      {
+        "file": "ACT_04/retired/MAG7_SHOT_23C_R02.png",
+        "job": "d2eaf661-34d2-468d-9ab1-39013d885eca",
+        "qa": "Ferrari stopped at an angle to camera, nose toward Noelle ~3 ft away; order and wardrobe per character sheets. Post: paint out the yellow wheel centre cap and the small nose dot (no-logo rule).",
+        "status": "retired"
       }
     ]
   },
   "S26_START": {
-    "file": "ACT_05/MAG7_SHOT_26_START_R05.png",
-    "job": "ede39ef9-3c0c-4d4b-b43f-78f593dfefae",
-    "qa": "Backlit Noelle alone; crew off-frame to her right; pier wall below frame.",
+    "file": "ACT_05/MAG7_SHOT_26_START_R06.png",
+    "job": "df6a902f-326e-4e02-875f-9a488100e121",
+    "qa": "Backlit Noelle alone, glancing over her LEFT shoulder (Ferrari is on her left); no wall in frame.",
     "status": "pending director approval",
     "retired": [
       {
@@ -589,13 +601,19 @@
         "qa": "Backlit by the sunset: Noelle's back, hair and face in cool shadow with warm rim light.",
         "status": "retired",
         "former_id": "S26_START"
+      },
+      {
+        "file": "ACT_05/retired/MAG7_SHOT_26_START_R05.png",
+        "job": "ede39ef9-3c0c-4d4b-b43f-78f593dfefae",
+        "qa": "Backlit Noelle alone; crew off-frame to her right; pier wall below frame.",
+        "status": "retired"
       }
     ]
   },
   "S26_END": {
-    "file": "ACT_05/MAG7_SHOT_26_END_R05.png",
-    "job": "50990916-035d-4311-943e-d6d58e91a3e7",
-    "qa": "As START R05 with the glasses drop; no crew, no wall.",
+    "file": "ACT_05/MAG7_SHOT_26_END_R06.png",
+    "job": "58411060-759a-4f03-b16b-5f7a495e4f1a",
+    "qa": "Left-shoulder glance, left hand lowers the sunglasses, eyes over the frames; backlit; no crew, no wall.",
     "status": "pending director approval",
     "retired": [
       {
@@ -617,6 +635,12 @@
         "qa": "Backlit as START R04; eyes over the glasses readable. Crew at the frame edges still missing vs START (match in post).",
         "status": "retired",
         "former_id": "S26_END"
+      },
+      {
+        "file": "ACT_05/retired/MAG7_SHOT_26_END_R05.png",
+        "job": "50990916-035d-4311-943e-d6d58e91a3e7",
+        "qa": "As START R05 with the glasses drop; no crew, no wall.",
+        "status": "retired"
       }
     ]
   }
