@@ -35,13 +35,13 @@
       "file": "CAM_FOOTWEAR_EMPTY_R03.png",
       "job": "c9712847-48ad-40bd-81cf-e4dd4f917d8d",
       "qa": "PASS: matches the example framing",
-      "status": "pending director approval"
+      "status": "APPROVED by director 2026-11-30"
     },
     "EXAMPLE": {
       "file": "CAM_FOOTWEAR_EXAMPLE_RACHEL_R02.png",
       "job": "10e2064d-e362-46ae-86dc-c072bd0d2246",
       "qa": "PASS: front wheel and fender fill the left, no pier or ocean visible past the door; sliver of sky and skyline only top-right; teal flat on pavement",
-      "status": "pending director approval"
+      "status": "APPROVED by director 2026-11-30"
     },
     "retired": [
       {
@@ -68,5 +68,6 @@
       }
     ],
     "director_feedback": "The footwear frames show the pier past the door, which is physically impossible: the whole front of the car (front wheel onward) sits in front of the door hinge, so it must block that view."
-  }
+  },
+  "gate02": "Wheel and footwear masters approved 2026-11-30; Gate 02 complete."
 }

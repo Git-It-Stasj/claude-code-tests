@@ -4,13 +4,13 @@
     "file": "ACT_01/MAG7_SHOT_01_START_R01.png",
     "job": "15c206a9-65ea-477f-b077-d4fc2cf658da",
     "qa": "PASS: aerial with the yellow car entering at screen-right; the aerial still shows its own palms (director kept the aerial)",
-    "status": "pending director approval"
+    "status": "APPROVED by director 2026-11-30"
   },
   "S02_START": {
     "file": "ACT_01/MAG7_SHOT_02_START_R02.png",
     "job": "8dd0ae90-e80f-458c-8498-6b5f23768dcf",
     "qa": "PASS: directly behind, camera perpendicular to the pier edge into the sunset; BBY TIGR plate rendered and readable (plate artwork upload a57f2c1e)",
-    "status": "plate confirmed BBY TIGR by director 2026-11-30; pending approval",
+    "status": "APPROVED by director 2026-11-30",
     "retired_R01": {
       "file": "ACT_01/retired/MAG7_SHOT_02_START_R01.png",
       "job": "cb82a7e5-65e7-4413-8f29-e77cca69771e",
@@ -22,14 +22,14 @@
     "file": "ACT_01/MAG7_SHOT_03_START_R02.png",
     "job": "0a69a5cd-5e2d-4982-8a10-61a34a67d924",
     "qa": "PASS: same camera, car further right, rolling",
-    "status": "pending director approval",
+    "status": "APPROVED by director 2026-11-30",
     "note": "former R01 START promoted to END R02"
   },
   "S03_END": {
     "file": "ACT_01/MAG7_SHOT_03_END_R02.png",
     "job": "b672d793-61fe-4c73-b783-d2a0703e87a4",
     "qa": "PASS: director: former S03 START becomes S03 END (gap between nose and barrier); slight wheel blur, motion settles to zero in animation",
-    "status": "pending director approval",
+    "status": "APPROVED by director 2026-11-30",
     "retired_R01": {
       "file": "ACT_01/retired/MAG7_SHOT_03_END_R01.png",
       "job": "cd4228e2-da57-424e-9809-8d95466a8285",
@@ -41,7 +41,7 @@
     "file": "ACT_01/MAG7_SHOT_04_START_R03.png",
     "job": "d59d8bea-2fdc-4174-ad28-45f4b103265b",
     "qa": "PASS: I-heart-AI shirt visible and correct",
-    "status": "pending director approval",
+    "status": "APPROVED by director 2026-11-30",
     "retired_R02": {
       "file": "ACT_01/retired/MAG7_SHOT_04_START_R02.png",
       "job": "42ca39e3-1964-4a5d-a35d-fdcde51cfdb4",
@@ -53,7 +53,7 @@
     "file": "ACT_01/MAG7_SHOT_04_END_R02.png",
     "job": "c0589942-3de9-4bdb-9025-ebddbfd602dc",
     "qa": "PASS: new stop position (gap to barrier)",
-    "status": "pending director approval",
+    "status": "APPROVED by director 2026-11-30",
     "retired_R01": {
       "file": "ACT_01/retired/MAG7_SHOT_04_END_R01.png",
       "job": "282de626-f449-4695-937e-6cb3d5088b03",
@@ -65,7 +65,7 @@
     "file": "ACT_01/MAG7_SHOT_05_START_R02.png",
     "job": "f061cd07-4346-4984-928e-35eb8947b2b6",
     "qa": "PASS: back to camera, shirt front hidden; I-heart-AI revealed only in S05 END",
-    "status": "pending director approval",
+    "status": "APPROVED by director 2026-11-30",
     "retired_R01": {
       "file": "ACT_01/retired/MAG7_SHOT_05_START_R01.png",
       "job": "fb422067-5b5e-4805-be77-1373bf6bd004",
@@ -77,7 +77,7 @@
     "file": "ACT_01/MAG7_SHOT_05_END_R01.png",
     "job": "e4e05ce0-5d6e-472d-90fe-024663855f42",
     "qa": "PASS: turned to screen-right, knowing smile; she sits a little more centred than in START",
-    "status": "pending director approval"
+    "status": "APPROVED by director 2026-11-30"
   },
   "S06_END": {
     "file": "ACT_02/MAG7_SHOT_06_END_R01.png",
@@ -122,5 +122,48 @@
     "status": "pending director approval"
   },
   "S06-12_START": "shared: 01_REFERENCES/CAMERA_MASTERS/CAM_WHEEL_EMPTY_R02.png",
-  "stop_position_rule_director_2026-11-30": "Cars never stop with the nose against the pier wall; leave a gap of open pavement. Applies to all later shots (parked row, ensemble, hero poses)."
+  "stop_position_rule_director_2026-11-30": "Cars never stop with the nose against the pier wall; leave a gap of open pavement. Applies to all later shots (parked row, ensemble, hero poses).",
+  "S13_END": {
+    "file": "ACT_03/MAG7_SHOT_13_END_R01.png",
+    "job": "10e2064d-e362-46ae-86dc-c072bd0d2246",
+    "qa": "PASS: = approved footwear master example (Rachel), job 10e2064d-e362-46ae-86dc-c072bd0d2246",
+    "status": "pending director approval"
+  },
+  "S14_END": {
+    "file": "ACT_03/MAG7_SHOT_14_END_R01.png",
+    "job": "f2aa2385-6636-4ff8-81d8-d128b5987f9e",
+    "qa": "PASS: Eva pink trousers, black stiletto; rear-hinged coach door at right, red interior",
+    "status": "pending director approval"
+  },
+  "S15_END": {
+    "file": "ACT_03/MAG7_SHOT_15_END_R01.png",
+    "job": "938d28a6-b907-49f4-b657-c03a438a9b38",
+    "qa": "PASS: Sonny red trouser leg, black penny loafer; dihedral door raised up and forward",
+    "status": "pending director approval"
+  },
+  "S16_END": {
+    "file": "ACT_03/MAG7_SHOT_16_END_R01.png",
+    "job": "b7a86ccf-2d1d-476b-b935-f7edd0aa93eb",
+    "qa": "PASS: Stan charcoal trousers, navy sock, tan brogue; tan interior, blue caliper",
+    "status": "pending director approval"
+  },
+  "S17_END": {
+    "file": "ACT_03/MAG7_SHOT_17_END_R01.png",
+    "job": "0023ee24-6905-4165-907e-805775429c1e",
+    "qa": "PASS: Penny green trousers, teal flat; red caliper",
+    "status": "pending director approval"
+  },
+  "S18_END": {
+    "file": "ACT_03/MAG7_SHOT_18_END_R01.png",
+    "job": "e03baf81-1914-49e1-b4e9-a070f410b474",
+    "qa": "PASS: Walter grey trousers, black derby; bucket seat and red cage bar",
+    "status": "pending director approval"
+  },
+  "S19_END": {
+    "file": "ACT_03/MAG7_SHOT_19_END_R01.png",
+    "job": "a6ec079d-e36d-45f7-ab76-8c5d574b0e8c",
+    "qa": "SOFT FAIL: Linda red skirt and black patent pump correct, but the swan-wing door's hinges are drawn on its free (rear) edge; recommend 1-credit retake",
+    "status": "pending director approval"
+  },
+  "S13-19_START": "Not generated: per-car door-opening frames (no foot) to follow, or post-built from the END frames by removing the foot."
 }
