@@ -171,5 +171,46 @@
     "qa": "PASS (corrected 2026-11-30): hinges sit on the door's front edge where it meets the body, correct for a front-hinged swan-wing door seen from behind; earlier soft-fail note was a misread. Minor stylisation: hinges drawn as exposed brackets.",
     "status": "pending director approval"
   },
-  "S13-19_START": "Not generated: per-car door-opening frames (no foot) to follow, or post-built from the END frames by removing the foot."
+  "S13_START": {
+    "file": "ACT_03/MAG7_SHOT_13_START_R01.png",
+    "job": "c9712847-48ad-40bd-81cf-e4dd4f917d8d",
+    "qa": "PASS: same framing as END, door open, no foot (= approved empty footwear master)",
+    "status": "pending director approval"
+  },
+  "S14_START": {
+    "file": "ACT_03/MAG7_SHOT_14_START_R01.png",
+    "job": "0493bd3e-b17f-4c17-9ae7-46788720957f",
+    "qa": "PASS: same framing as END, door open, no foot",
+    "status": "pending director approval"
+  },
+  "S15_START": {
+    "file": "ACT_03/MAG7_SHOT_15_START_R01.png",
+    "job": "1a361cd9-d2f3-4745-bbe4-fd664baab604",
+    "qa": "PASS: same framing as END, door open, no foot",
+    "status": "pending director approval"
+  },
+  "S16_START": {
+    "file": "ACT_03/MAG7_SHOT_16_START_R01.png",
+    "job": "bcd7938f-8dbe-46ab-bdde-0a8abfda112f",
+    "qa": "PASS: same framing as END, door open, no foot",
+    "status": "pending director approval"
+  },
+  "S17_START": {
+    "file": "ACT_03/MAG7_SHOT_17_START_R01.png",
+    "job": "7380a3c5-da6c-43a2-8cfa-172fb89f19a0",
+    "qa": "PASS: same framing as END, door open, no foot",
+    "status": "pending director approval"
+  },
+  "S18_START": {
+    "file": "ACT_03/MAG7_SHOT_18_START_R01.png",
+    "job": "5ac3d702-1a5e-4bfb-92b1-ceedf61e7765",
+    "qa": "PASS: same framing as END, door open, no foot",
+    "status": "pending director approval"
+  },
+  "S19_START": {
+    "file": "ACT_03/MAG7_SHOT_19_START_R01.png",
+    "job": "f9b83048-9912-42ea-9197-569f784882c5",
+    "qa": "PASS: same framing as END, door open, no foot",
+    "status": "pending director approval"
+  }
 }
