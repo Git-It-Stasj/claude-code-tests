@@ -877,9 +877,19 @@
     "note": "No approved rear references exist for the cars; rears are drawn by the model and checked against the approved paint and wheels."
   },
   "S17H": {
-    "file": "ACT_03/MAG7_SHOT_17H_SONNY_HERO_R01.png",
+    "file": "02_STORYBOARD/ACT_03/MAG7_SHOT_17H_SONNY_HERO_R02.png",
     "job": "4d9dfc2a-06d8-4403-9f36-f184a96f99b2",
     "qa": "TEST (director-approved scope): low ground angle at the McLaren's rear quarter, I POST 4U readable, bronze wheels, dihedral door up; Sonny in red suit, face visible, looking at his phone.",
-    "status": "pending director approval (test)"
+    "status": "pending director approval",
+    "retired": [
+      {
+        "file": "ACT_03/MAG7_SHOT_17H_SONNY_HERO_R01.png",
+        "job_id": null,
+        "status": "pending director approval (test)",
+        "reason": "camera too close to quarter panel; director wants plate centred on rear"
+      }
+    ],
+    "job_id": "3c7ea7c2-eda5-4d30-b73a-f9a563985646",
+    "framing": "camera backed up, low, dead-centre rear view; plate centred on rear bumper (director refs: centred rear photos); Sonny beyond the car on driver side"
   }
 }
