@@ -419,6 +419,7 @@
   "edit_order_director_2026-11-30": {
     "order": [
       "S21",
+      "S22",
       "S21P",
       "S23",
       "S23A",
@@ -427,6 +428,7 @@
       "S26",
       "S24",
       "S25",
+      "S27",
       "S28",
       "S29"
     ],
@@ -445,20 +447,22 @@
       ],
       "note": "S20 cut: the ensemble opens on the lineup. S22 is the START lineup; the drift is S23A-C."
     },
-    "note": "Director 2026-11-30 (later): after the lineup pan, an ensemble movie-poster card THE MAGNIFICENT SEVEN (S21P); tyre screech heard during the poster leads into S23 turn. S22 lineup moves to the end as S28 (same shot with Allison added). S29 = the poster revised: Linda VO \"I found a discrepancy\", SEVEN highlighted like a contract review and redlined to EIGHT. S27 nine-pan replaced by S28+S29 (assumed; confirm).",
+    "note": "Director 2026-11-30 (latest): keep S22 and the S27 pan. The ending re-shoots the opening ensemble sequence as if the crew must redo it because Allison showed up late: S21 pan / S22 lineup / S21P poster are mirrored by S27 pan / S28 lineup with Allison / S29 poster with Allison, redlined SEVEN->EIGHT with Linda VO \"I found a discrepancy\". Tyre screech starts during S21P and leads into S23 turn.",
     "timing_proposal_s": {
       "S01-S19": "0-40 unchanged",
-      "S21": "40-44",
-      "S21P": "44-47 (screech from ~46)",
-      "S23": "47-48.5",
+      "S21": "40-43",
+      "S22": "43-45",
+      "S21P": "45-47.5 (screech from ~46.5)",
+      "S23": "47.5-48.5",
       "S23A": "48.5-49.5",
       "S23B": "49.5-50.5",
-      "S23C": "50.5-52",
-      "S26": "52-53.5",
-      "S24": "53.5-54.5",
-      "S25": "54.5-57.5",
-      "S28": "57.5-60",
-      "S29": "60-65"
+      "S23C": "50.5-51.5",
+      "S26": "51.5-52.5",
+      "S24": "52.5-53.5",
+      "S25": "53.5-56",
+      "S27": "56-59",
+      "S28": "59-61",
+      "S29": "61-65"
     }
   },
   "S22_END_brief_director_2026-11-30": "Allison's Ferrari drifts around the 8 people and finishes with its rear end facing camera, licence plate 'IFALO UP' (Florida plate, replaced in post with a designed plate asset like BBY TIGR).",
@@ -1061,7 +1065,14 @@
   "S21P_poster_plan": {
     "concept": "Original ensemble movie-poster key art in the spirit of a superhero team poster (no borrowed logos, title designs or characters): Noelle centre front, the seven around her, sunset Miami pier and skyline.",
     "title": "THE MAGNIFICENT SEVEN set in post (generated text comes out garbled)",
-    "status": "not generated; awaiting director approval of scope"
+    "status": "pending director approval",
+    "file": "ACT_04/MAG7_SHOT_21P_POSTER_R01.png",
+    "job": "44a1a8f1-2811-412e-b08e-d2811a61527f",
+    "refs": [
+      "3d67053d (SEVEN_plus_Linda lineup)",
+      "68dbca06 (bold style)"
+    ],
+    "qa": "8 people, Noelle front centre, no text; empty sky top and dark band bottom for titles. Rachel drawn in a black suit (sheet: navy blazer, green trousers)."
   },
   "S29_poster_revised_plan": {
     "base": "S21P poster art with Allison added",
@@ -1072,6 +1083,9 @@
   "S28_plan": {
     "base": "S22 START R09 (low angle from the water, barrier to the knees)",
     "change": "Allison added to the lineup",
-    "status": "not generated"
+    "status": "pending director approval",
+    "file": "ACT_05/MAG7_SHOT_28_START_R01.png",
+    "job": "e290cff0-e569-44d4-bb7a-643b8a7ea7b3",
+    "qa": "S22 R09 unchanged + Allison (red blouse, black pencil skirt) between Eva and Walter; 9 people."
   }
 }

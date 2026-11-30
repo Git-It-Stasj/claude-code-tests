@@ -32,26 +32,26 @@ Each 2 s slot = ~1 s foot hitting the pavement + ~1 s low-angle hero shot (groun
 | S18 | S18H | Eva | TIME BAC | notebook and pen |
 | S19 | S19H | Rachel | RNG RNG | on a call |
 
-## Act IV: The Magnificent Seven (00:40–00:52)
+## Act IV: The Magnificent Seven (00:40–00:51.5)
 - **S20** CUT.
-- **S21** (40–44) Lineup pan across the director's art (Noelle + seven), ending on Noelle.
-- **S21P** (44–47) NEW: ensemble movie-poster card, superhero-team-poster style; title THE MAGNIFICENT SEVEN (set in post). Tyres start screeching during the poster.
-- **S23** (47–48.5) The group turns toward the screech.
-- **S23A** (48.5–49.5) Orbital drift: Allison's ruby Ferrari nose enters from the right.
-- **S23B** (49.5–50.5) Dead-centre rear as it sweeps between camera and group; IFALO UP plate.
-- **S23C** (50.5–52) Wide: the Ferrari stops at an angle, nose ~3 ft from Noelle.
+- **S21** (40–43) Lineup pan across the director's art (Noelle + seven), ending on Noelle.
+- **S22** (43–45) Low angle from the water: the eight along the barrier, looking out to sea (hero shot).
+- **S21P** (45–47.5) NEW: ensemble movie-poster card; title THE MAGNIFICENT SEVEN (set in post). Tyres start screeching during the poster.
+- **S23** (47.5–48.5) The group turns toward the screech.
+- **S23A–C** (48.5–51.5) Orbital drift: nose enters, IFALO UP rear sweep, stop ~3 ft from Noelle.
 
-## Act V: The Eighth arrives (00:52–01:05)
-- **S26** (52–53.5) Noelle lowers her glasses.
-- **S24** (53.5–54.5) Allison's black pump hits the pavement.
-- **S25** (54.5–57.5) Allison: "Did I miss it?"
-- **S28** (57.5–60) NEW: the S22 low angle from the water, now with Allison in the lineup (S22 moves here from Act IV).
-- **S29** (60–65) NEW: the poster again, now with Allison. Linda (VO): "I found a discrepancy." SEVEN is highlighted like a contract under review, struck through in red, and EIGHT written in (all in post).
-- S27 nine-person pan: replaced by S28 + S29.
+## Act V: The Eighth arrives, and the shoot starts over (00:51.5–01:05)
+- **S26** (51.5–52.5) Noelle lowers her glasses.
+- **S24** (52.5–53.5) Allison's black pump hits the pavement.
+- **S25** (53.5–56) Allison: "Did I miss it?"
+- The crew has to redo the ensemble shots with her:
+- **S27** (56–59) The same lineup pan, now nine.
+- **S28** (59–61) NEW: the S22 hero shot again, now with Allison in the line.
+- **S29** (61–65) NEW: the poster again with Allison. Linda (VO): "I found a discrepancy." SEVEN is highlighted like a contract under review, struck through in red, and EIGHT written in (all in post).
 
 ## Open items
 - Gate 03: approval of all frames marked pending in `MAG7_STORYBOARD_ASSETS.json`.
-- S20's 3 s now go to the poster (S21P); timings above are a proposal.
+- Timings above are a proposal; the added shots make Act IV–V tight (S23A–C 1 s each).
 - To generate: S21P poster art, S28 (S22 + Allison), S29 poster art with Allison. Titles, highlight and redline built in post. Linda VO line to record (voice Soraya).
 - Post: designed plate assets for IFALO UP and the seven hero plates; titles; small yellow marks on S23C.
 - Rewrite the per-shot briefs in `03_ANIMATION_PROMPTS/MAG7_PROMPT_MANIFEST.md` to the new numbering and new shots (S13H–S19H, S23A–C) before animation.
