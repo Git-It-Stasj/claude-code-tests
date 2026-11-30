@@ -973,8 +973,8 @@
     ]
   },
   "S18H": {
-    "file": "02_STORYBOARD/ACT_03/MAG7_SHOT_18H_EVA_HERO_R04.png",
-    "job_id": "170d3bd8-372d-45f3-8f23-a8bacba90986",
+    "file": "02_STORYBOARD/ACT_03/MAG7_SHOT_18H_EVA_HERO_R05.png",
+    "job_id": "6f9d4f54-cdf9-4292-a493-b4f39537036b",
     "character": "EVA",
     "plate": "TIME BAC",
     "status": "pending director approval",
@@ -995,8 +995,14 @@
         "file": "02_STORYBOARD/ACT_03/retired/MAG7_SHOT_18H_EVA_HERO_R03.png",
         "job_id": "5eeb1401-525f-4012-94b9-850d89a5033d",
         "reason": "door window shape wrong; rear had a sedan trunk bump (director refs uploads ce57aa40 door, 20d833cc side)"
+      },
+      {
+        "file": "02_STORYBOARD/ACT_03/retired/MAG7_SHOT_18H_EVA_HERO_R04.png",
+        "job_id": "170d3bd8-372d-45f3-8f23-a8bacba90986",
+        "reason": "taillights wrong; director rear reference (upload 6759623d-0809-48e1-96ec-0517adb88067). Door accepted as good enough for 1 s."
       }
-    ]
+    ],
+    "origin": "model-generated, then small emblem on the boot chrome bar painted out in post (mirrored chrome fill, x526-550 y639-656)"
   },
   "S19H": {
     "file": "02_STORYBOARD/ACT_03/MAG7_SHOT_19H_RACHEL_HERO_R02.png",
