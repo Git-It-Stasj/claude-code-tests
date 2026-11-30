@@ -4,7 +4,7 @@
     "file": "ACT_01/MAG7_SHOT_01_START_R02.png",
     "job": "c97f0e4e-7199-4e04-8c8d-b7a8b53dd73d",
     "qa": "Barrier lowered to the film standard (24 in, as S25).",
-    "status": "pending director approval",
+    "status": "APPROVED by director 2026-11-30 (Gate 03, storyboard v4)",
     "retired": [
       {
         "file": "ACT_01/retired/MAG7_SHOT_01_START_R01.png",
@@ -30,7 +30,7 @@
     "file": "ACT_01/MAG7_SHOT_03_START_R03.png",
     "job": "71be85e7-8850-43ea-bff7-3e61b0a41301",
     "qa": "Barrier lowered to the film standard (24 in, as S25). Used as the barrier reference for S03-S05 and S20.",
-    "status": "pending director approval",
+    "status": "APPROVED by director 2026-11-30 (Gate 03, storyboard v4)",
     "retired": [
       {
         "file": "ACT_01/retired/MAG7_SHOT_03_START_R02.png",
@@ -45,7 +45,7 @@
     "file": "ACT_01/MAG7_SHOT_03_END_R03.png",
     "job": "c166c802-ad78-4584-b68c-120e5779079c",
     "qa": "Barrier lowered to the film standard (24 in, as S25).",
-    "status": "pending director approval",
+    "status": "APPROVED by director 2026-11-30 (Gate 03, storyboard v4)",
     "retired": [
       {
         "file": "ACT_01/retired/MAG7_SHOT_03_END_R01.png",
@@ -65,7 +65,7 @@
     "file": "ACT_01/MAG7_SHOT_04_START_R06.png",
     "job": "0451c9d2-b02d-4b33-b37c-7607fe36245b",
     "qa": "Barrier lowered to the film standard (24 in, as S25). First attempt R05 (job f0fdbdc4-aaab-4db9-81a1-0330805aa39c) left the barrier unchanged and is in retired/.",
-    "status": "pending director approval",
+    "status": "APPROVED by director 2026-11-30 (Gate 03, storyboard v4)",
     "retired": [
       {
         "file": "ACT_01/retired/MAG7_SHOT_04_START_R03.png",
@@ -92,7 +92,7 @@
     "file": "ACT_01/MAG7_SHOT_04_END_R04.png",
     "job": "a13b7cb9-1192-450a-9475-8fbc96a58186",
     "qa": "Barrier lowered to the film standard (24 in, as S25).",
-    "status": "pending director approval",
+    "status": "APPROVED by director 2026-11-30 (Gate 03, storyboard v4)",
     "retired": [
       {
         "file": "ACT_01/retired/MAG7_SHOT_04_END_R02.png",
@@ -119,7 +119,7 @@
     "file": "ACT_01/MAG7_SHOT_05_START_R03.png",
     "job": "51b016a7-7ba6-4572-bab8-3899efce6f4d",
     "qa": "Barrier lowered to the film standard (24 in, as S25).",
-    "status": "pending director approval",
+    "status": "APPROVED by director 2026-11-30 (Gate 03, storyboard v4)",
     "retired": [
       {
         "file": "ACT_01/retired/MAG7_SHOT_05_START_R01.png",
@@ -139,7 +139,7 @@
     "file": "ACT_01/MAG7_SHOT_05_END_R02.png",
     "job": "b9d25144-52cb-40dc-bec5-8b91cd96f071",
     "qa": "Barrier lowered to the film standard (24 in, as S25).",
-    "status": "pending director approval",
+    "status": "APPROVED by director 2026-11-30 (Gate 03, storyboard v4)",
     "retired": [
       {
         "file": "ACT_01/retired/MAG7_SHOT_05_END_R01.png",
@@ -177,7 +177,7 @@
     "file": "ACT_02/MAG7_SHOT_09_END_R01.png",
     "job": "cfd7cd90-bcc8-46a8-a10c-1c569b09b6a2",
     "qa": "PASS: Stan, sky-blue, blue caliper; wheel slightly left of centre",
-    "status": "pending director approval",
+    "status": "APPROVED by director 2026-11-30 (Gate 03, storyboard v4)",
     "former_id": "S09_END",
     "character": "Stan"
   },
@@ -185,7 +185,7 @@
     "file": "ACT_02/MAG7_SHOT_10_END_R01.png",
     "job": "a6ae3eb2-25d8-46e8-b35e-746ae8f1ce4b",
     "qa": "PASS: Sonny, bronze split-spoke",
-    "status": "pending director approval",
+    "status": "APPROVED by director 2026-11-30 (Gate 03, storyboard v4)",
     "former_id": "S08_END",
     "character": "Sonny"
   },
@@ -193,7 +193,7 @@
     "file": "ACT_02/MAG7_SHOT_11_END_R01.png",
     "job": "1b9850bb-ec55-453b-8a3f-087b3c2fa5d5",
     "qa": "SOFT PASS: Eva; wheel slightly left of centre and a little small",
-    "status": "pending director approval",
+    "status": "APPROVED by director 2026-11-30 (Gate 03, storyboard v4)",
     "former_id": "S07_END",
     "character": "Eva"
   },
@@ -201,7 +201,7 @@
     "file": "ACT_02/MAG7_SHOT_12_END_R01.png",
     "job": "153e347e-2758-49a2-95e0-ee536f440a3e",
     "qa": "PASS: = Gate 02 wheel example (Rachel)",
-    "status": "pending director approval",
+    "status": "APPROVED by director 2026-11-30 (Gate 03, storyboard v4)",
     "former_id": "S06_END",
     "character": "Rachel"
   },
@@ -213,7 +213,7 @@
     "file": "ACT_03/MAG7_SHOT_13_END_R02.png",
     "job": "7c897554-6416-4c24-81e3-5f427a8b7ce5",
     "qa": "Linda: red pencil skirt hem below the knee, bare calf, black patent pump; framing unchanged.",
-    "status": "pending director approval",
+    "status": "APPROVED by director 2026-11-30 (Gate 03, storyboard v4)",
     "former_id": "S19_END",
     "retired": [
       {
@@ -326,7 +326,7 @@
     "file": "ACT_04/MAG7_PARKED_ROW_PLATE_R02.png",
     "job": "9882a83f-bacc-4191-b62a-b2dc709917e4",
     "qa": "Director tweak 2026-11-30: tall pier wall lowered to a ~6 in curb in front of the car noses; ocean visible to the pier edge. Cars, order, positions and gap unchanged.",
-    "status": "pending director approval",
+    "status": "APPROVED by director 2026-11-30 (Gate 03, storyboard v4)",
     "retired_R01": {
       "file": "ACT_04/retired/MAG7_PARKED_ROW_PLATE_R01.png",
       "job": "44c68f0d-f90f-4fe5-bf69-6ef814ae3333",
@@ -351,7 +351,7 @@
     "file": "ACT_05/MAG7_SHOT_24_END_R03.png",
     "job": "895eb96b-8d43-45e9-8a0d-16829902096d",
     "qa": "Redrawn in the bold comic lineup style; composition unchanged.",
-    "status": "pending director approval",
+    "status": "APPROVED by director 2026-11-30 (Gate 03, storyboard v4)",
     "retired": [
       {
         "file": "ACT_05/retired/MAG7_SHOT_24_END_R01.png",
@@ -370,7 +370,7 @@
     "file": "ACT_05/MAG7_SHOT_25_START_R05.png",
     "job": "db533a94-7984-4583-ba5d-3c625f19535c",
     "qa": "Redrawn in the bold comic lineup style; composition unchanged. Water view, skyline sliver left, standard barrier.",
-    "status": "pending director approval",
+    "status": "APPROVED by director 2026-11-30 (Gate 03, storyboard v4)",
     "retired": [
       {
         "file": "ACT_05/retired/MAG7_SHOT_25_START_R01.png",
@@ -400,7 +400,7 @@
     "file": "ACT_05/MAG7_SHOT_24_START_R03.png",
     "job": "7171e90d-643e-44a3-81c6-f869f7c248ae",
     "qa": "Redrawn in the bold comic lineup style; composition unchanged.",
-    "status": "pending director approval",
+    "status": "APPROVED by director 2026-11-30 (Gate 03, storyboard v4)",
     "retired": [
       {
         "file": "ACT_05/retired/MAG7_SHOT_24_START_R01.png",
@@ -551,13 +551,13 @@
     "end": "ACT_04/MAG7_SHOT_21_PAN_END_R01.png",
     "source": "SEVEN_plus_Linda",
     "method": "post-built lateral pan, left to right, ending on Noelle; title THE MAGNIFICENT SEVEN in post",
-    "status": "pending director approval"
+    "status": "APPROVED by director 2026-11-30 (Gate 03, storyboard v4)"
   },
   "S22_START": {
     "file": "ACT_04/MAG7_SHOT_22_START_R09.png",
     "job": "c04c8ab5-254b-4296-8d6f-78cc0ed37d6a",
     "qa": "R08 with Noelle's I-heart-AI tee restored.",
-    "status": "pending director approval",
+    "status": "APPROVED by director 2026-11-30 (Gate 03, storyboard v4)",
     "retired": [
       {
         "file": "ACT_04/retired/MAG7_SHOT_22_START_R05.png",
@@ -591,7 +591,7 @@
     "end": "ACT_05/MAG7_SHOT_27_PAN_END_R02.png",
     "source": "01_REFERENCES/ENSEMBLE_USER/MAG7_USER_LINEUP_EIGHT_UP4K.png (bytedance 4k upscale of the director's EIGHT image, job 05128969-531e-4973-b227-fc5817b66a3f, 6481x2160)",
     "method": "same pan as S21; title SEVEN struck, EIGHT written in, in post",
-    "status": "pending director approval"
+    "status": "APPROVED by director 2026-11-30 (Gate 03, storyboard v4)"
   },
   "noelle_footwear_rule_director_2026-11-30": "Noelle wears heels (black pointed pumps) in every frame.",
   "pier_barrier_rule_director_2026-11-30b": {
@@ -613,7 +613,7 @@
     "file": "ACT_04/MAG7_SHOT_23_START_R05.png",
     "job": "4549d606-a6b8-4ddf-87e5-4eefa4d9199f",
     "qa": "Barrier inset lights now match S22 START R08 (rectangular slot lights).",
-    "status": "pending director approval",
+    "status": "APPROVED by director 2026-11-30 (Gate 03, storyboard v4)",
     "retired": [
       {
         "file": "ACT_04/retired/MAG7_SHOT_23_START_R01.png",
@@ -647,7 +647,7 @@
     "file": "ACT_04/MAG7_SHOT_23A_R01.png",
     "job": "d5db6010-921b-4d41-ae48-789792142c72",
     "qa": "Low camera tracking the group from behind; only the Ferrari's nose and front wheel poke in from the right edge with smoke; crew turning toward it.",
-    "status": "pending director approval",
+    "status": "APPROVED by director 2026-11-30 (Gate 03, storyboard v4)",
     "retired": [
       {
         "file": "ACT_04/retired/MAG7_SHOT_22_ENTRY_R01.png",
@@ -668,7 +668,7 @@
     "file": "ACT_04/MAG7_SHOT_23B_R02.png",
     "job": "3246a7ce-7896-45da-adbf-8e8abbbfd902",
     "qa": "R01 without the tyre marks running toward camera (wrong for an orbital drift); foreground pavement clean.",
-    "status": "pending director approval",
+    "status": "APPROVED by director 2026-11-30 (Gate 03, storyboard v4)",
     "retired": [
       {
         "file": "ACT_04/retired/MAG7_SHOT_22_END_R05.png",
@@ -707,7 +707,7 @@
     "file": "ACT_04/MAG7_SHOT_23C_R05.png",
     "job": "0391455b-5491-4473-983d-bae213e5baa5",
     "qa": "Tyre marks = R03's arc mirrored: start at the right edge mid-pavement, run left across the middle below the crew, arc up into the Ferrari's rear wheels.",
-    "status": "pending director approval",
+    "status": "APPROVED by director 2026-11-30 (Gate 03, storyboard v4)",
     "retired": [
       [
         {
@@ -765,7 +765,7 @@
     "file": "ACT_05/MAG7_SHOT_26_START_R02.png",
     "job": "1881a2cb-5b48-44ca-aac1-38db37a95357",
     "qa": "Director chose R02 (front-facing, I-heart-AI tee) over the backlit rear versions; restored.",
-    "status": "pending director approval",
+    "status": "APPROVED by director 2026-11-30 (Gate 03, storyboard v4)",
     "retired": [
       {
         "file": "ACT_05/retired/MAG7_SHOT_26_START_R03.png",
@@ -798,7 +798,7 @@
     "file": "ACT_05/MAG7_SHOT_26_END_R07.png",
     "job": "069c0b16-ad97-4ca2-84b7-e43b8177a246",
     "qa": "R02 with the glasses lowered by her RIGHT hand.",
-    "status": "pending director approval",
+    "status": "APPROVED by director 2026-11-30 (Gate 03, storyboard v4)",
     "retired": [
       {
         "file": "ACT_05/retired/MAG7_SHOT_26_END_R02.png",
@@ -914,7 +914,7 @@
     "file": "02_STORYBOARD/ACT_03/MAG7_SHOT_17H_SONNY_HERO_R03.png",
     "job": "4d9dfc2a-06d8-4403-9f36-f184a96f99b2",
     "qa": "TEST (director-approved scope): low ground angle at the McLaren's rear quarter, I POST 4U readable, bronze wheels, dihedral door up; Sonny in red suit, face visible, looking at his phone.",
-    "status": "pending director approval",
+    "status": "APPROVED by director 2026-11-30 (Gate 03, storyboard v4)",
     "retired": [
       {
         "file": "ACT_03/MAG7_SHOT_17H_SONNY_HERO_R01.png",
@@ -937,7 +937,7 @@
     "job_id": "13203031-e5f8-4cbe-b805-6bae6d6c2b22",
     "character": "LINDA",
     "plate": "FNE PRNT",
-    "status": "pending director approval",
+    "status": "APPROVED by director 2026-11-30 (Gate 03, storyboard v4)",
     "template": "S17H R03 fa686fec-43a3-4374-831b-169ef26286c1",
     "note": "plate text replaced in post with designed plate asset",
     "retired": [
@@ -953,7 +953,7 @@
     "job_id": "a38240ca-044f-4f3b-8608-e88f918f1105",
     "character": "WALTER",
     "plate": "WEB BOSS",
-    "status": "pending director approval",
+    "status": "APPROVED by director 2026-11-30 (Gate 03, storyboard v4)",
     "template": "S17H R03 fa686fec-43a3-4374-831b-169ef26286c1",
     "note": "plate text replaced in post with designed plate asset",
     "retired": [
@@ -969,7 +969,7 @@
     "job_id": "3eaad763-8730-48f7-9053-a926cd33da2c",
     "character": "PENNY",
     "plate": "FIND ME",
-    "status": "pending director approval",
+    "status": "APPROVED by director 2026-11-30 (Gate 03, storyboard v4)",
     "template": "S17H R03 fa686fec-43a3-4374-831b-169ef26286c1",
     "note": "plate text replaced in post with designed plate asset",
     "retired": [
@@ -985,7 +985,7 @@
     "job_id": "f78d0eb2-bcde-448b-bd4d-a9b5d5c8fc35",
     "character": "STAN",
     "plate": "GT LEADS",
-    "status": "pending director approval",
+    "status": "APPROVED by director 2026-11-30 (Gate 03, storyboard v4)",
     "template": "S17H R03 fa686fec-43a3-4374-831b-169ef26286c1",
     "note": "plate text replaced in post with designed plate asset",
     "retired": [
@@ -1011,7 +1011,7 @@
     "job_id": "19401410-920f-42f2-9668-7a13a6d13bf8",
     "character": "EVA",
     "plate": "TIME BAC",
-    "status": "pending director approval",
+    "status": "APPROVED by director 2026-11-30 (Gate 03, storyboard v4)",
     "template": "S17H R03 fa686fec-43a3-4374-831b-169ef26286c1",
     "note": "plate text replaced in post with designed plate asset",
     "retired": [
@@ -1049,7 +1049,7 @@
     "job_id": "37f7c3ef-bfcc-4c34-9dad-ffe38cddbbb1",
     "character": "RACHEL",
     "plate": "RNG RNG",
-    "status": "pending director approval",
+    "status": "APPROVED by director 2026-11-30 (Gate 03, storyboard v4)",
     "template": "S17H R03 fa686fec-43a3-4374-831b-169ef26286c1",
     "note": "plate text replaced in post with designed plate asset",
     "retired": [
@@ -1104,7 +1104,7 @@
   "S28_plan": {
     "base": "S22 START R09 (low angle from the water, barrier to the knees)",
     "change": "Allison added to the lineup",
-    "status": "pending director approval",
+    "status": "APPROVED by director 2026-11-30 (Gate 03, storyboard v4)",
     "file": "ACT_05/MAG7_SHOT_28_START_R01.png",
     "job": "e290cff0-e569-44d4-bb7a-643b8a7ea7b3",
     "qa": "S22 R09 unchanged + Allison (red blouse, black pencil skirt) between Eva and Walter; 9 people."
@@ -1133,5 +1133,44 @@
       ],
       "concept": "Original ensemble movie-poster key art in the spirit of a superhero team poster (no borrowed logos, title designs or characters): Noelle centre front, the seven around her, sunset Miami pier and skyline."
     }
+  },
+  "GATE_03": {
+    "status": "APPROVED by director 2026-11-30",
+    "basis": "director replied \"Approved\" to the full storyboard sheet v4 (07_QA/MAG7_FULL_STORYBOARD_v4_2026-11-30.jpg, 55 frames) and asked for the briefs to be rewritten",
+    "frames_flipped": [
+      "S01_START",
+      "S03_START",
+      "S03_END",
+      "S04_START",
+      "S04_END",
+      "S05_START",
+      "S05_END",
+      "S09_END",
+      "S10_END",
+      "S11_END",
+      "S12_END",
+      "S13_END",
+      "PARKED_ROW_PLATE",
+      "S24_END",
+      "S25_START",
+      "S24_START",
+      "S21_PAN",
+      "S22_START",
+      "S27_PAN",
+      "S23_START",
+      "S23A",
+      "S23B",
+      "S23C",
+      "S26_START",
+      "S26_END",
+      "S17H",
+      "S13H",
+      "S14H",
+      "S15H",
+      "S16H",
+      "S18H",
+      "S19H",
+      "S28_plan"
+    ]
   }
 }

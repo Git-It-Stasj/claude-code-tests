@@ -50,10 +50,10 @@ Each 2 s slot = ~1 s foot hitting the pavement + ~1 s low-angle hero shot (groun
 - **S29** (61–65) NEW: the same black title card again. Linda (VO): "I found a discrepancy." SEVEN is highlighted like a contract under review, struck through in red, and EIGHT written in (all in post).
 
 ## Open items
-- Gate 03: approval of all frames marked pending in `MAG7_STORYBOARD_ASSETS.json`.
+- Gate 03: APPROVED 2026-11-30 (storyboard v4).
 - Timings above are a proposal; the added shots make Act IV–V tight (S23A–C 1 s each).
 - S21P and S29 are post-built title cards (`06_EDIT/title_cards/`); nothing to generate. S28 generated (pending). Linda VO line to record (voice Soraya, paid, needs approval). S29 highlight/redline animation to build in post, timed to the VO.
 - The black title card replaces the earlier S21P poster idea; the poster art (R01, R02) is retired to `ACT_04/retired/`.
 - Post: designed plate assets for IFALO UP and the seven hero plates; titles; small yellow marks on S23C.
-- Rewrite the per-shot briefs in `03_ANIMATION_PROMPTS/MAG7_PROMPT_MANIFEST.md` to the new numbering and new shots (S13H–S19H, S23A–C) before animation.
+- Animation briefs rewritten to the new numbering: `03_ANIMATION_PROMPTS/MAG7_PROMPT_MANIFEST.md` v2.0 (28 clips to generate). Allison's voice for S25 still to pick.
 - Optional: style unification between the soft S01–S19 frames and the bold ending.
