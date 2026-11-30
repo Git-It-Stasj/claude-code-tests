@@ -30,29 +30,41 @@
   },
   "FOOTWEAR": {
     "shots": "S13-19, S25 (Allison)",
-    "camera": "Locked off very low (~25 cm), ~1.2 m from the open driver door, nose screen-left; frame lower door panel, sill, footwell and pavement; shoe lands lower centre. Lower garment, ankle, shoe only; no faces or bodies.",
+    "camera": "Locked off very low (~25 cm), ~1.2 m from the open driver door, nose screen-left; frame lower door panel, sill, footwell and pavement; shoe lands lower centre. Lower garment, ankle, shoe only; no faces or bodies. Geometry (director 2026-11-30): the car's front, ahead of the door hinge, blocks the view forward.",
     "EMPTY": {
-      "file": "CAM_FOOTWEAR_EMPTY_R02.png",
-      "job": "2760d5d4-722d-4c63-bd07-3f7871776e88",
-      "qa": "SOFT PASS: sill height and horizon match the example, door drawn a little larger",
-      "status": "REJECTED by director 2026-11-30"
+      "file": "CAM_FOOTWEAR_EMPTY_R03.png",
+      "job": "c9712847-48ad-40bd-81cf-e4dd4f917d8d",
+      "qa": "PASS: matches the example framing",
+      "status": "pending director approval"
     },
     "EXAMPLE": {
-      "file": "CAM_FOOTWEAR_EXAMPLE_RACHEL_R01.png",
-      "job": "2c13f660-3c03-4f57-b411-f8409152a72a",
-      "refs": [
-        "WHEEL EXAMPLE 153e347e",
-        "RACHEL DOOR_OPEN_L 18849395",
-        "RACHEL SHEET 7f802c3e"
-      ],
-      "qa": "PASS: green cropped trousers and teal pointed flat match Rachel's sheet; sole flat on pavement",
-      "status": "REJECTED by director 2026-11-30"
+      "file": "CAM_FOOTWEAR_EXAMPLE_RACHEL_R02.png",
+      "job": "10e2064d-e362-46ae-86dc-c072bd0d2246",
+      "qa": "PASS: front wheel and fender fill the left, no pier or ocean visible past the door; sliver of sky and skyline only top-right; teal flat on pavement",
+      "status": "pending director approval"
     },
     "retired": [
       {
         "file": "retired/CAM_FOOTWEAR_EMPTY_R01.png",
         "job": "85a3e5c0-0324-435a-b0ee-9fd477b13ab1",
         "reason": "wider framing than the example; did not match"
+      },
+      {
+        "file": "retired/CAM_FOOTWEAR_EMPTY_R02.png",
+        "job": "2760d5d4-722d-4c63-bd07-3f7871776e88",
+        "qa": "SOFT PASS: sill height and horizon match the example, door drawn a little larger",
+        "status": "REJECTED by director 2026-11-30"
+      },
+      {
+        "file": "retired/CAM_FOOTWEAR_EXAMPLE_RACHEL_R01.png",
+        "job": "2c13f660-3c03-4f57-b411-f8409152a72a",
+        "refs": [
+          "WHEEL EXAMPLE 153e347e",
+          "RACHEL DOOR_OPEN_L 18849395",
+          "RACHEL SHEET 7f802c3e"
+        ],
+        "qa": "PASS: green cropped trousers and teal pointed flat match Rachel's sheet; sole flat on pavement",
+        "status": "REJECTED by director 2026-11-30"
       }
     ],
     "director_feedback": "The footwear frames show the pier past the door, which is physically impossible: the whole front of the car (front wheel onward) sits in front of the door hinge, so it must block that view."
