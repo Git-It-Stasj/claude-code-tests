@@ -30,6 +30,8 @@ REVS = [
     ('RACHEL_LAMBO',  12, 'rachel_scream.mp3', '567af99b-7538-4703-b88e-9bb56a8617ef', 27.2, 'Mazda RX-8 RENESIS rev (high-revving)'),
 ]
 LINDA_IN_S05 = 0.3            # seconds into S05: the rev that makes Noelle turn
+SEQ = 'MAG7_S06-S12_POSTBUILT_SEQ_R02.mp4'                 # post-built roll-ins to preview over
+PREVIEW = 'MAG7_S05-S12_POSTBUILT_REVS_PREVIEW_R02.mp4'
 
 def load(path, start, dur):
     raw = subprocess.run(['ffmpeg', '-v', 'error', '-ss', str(start), '-t', str(dur), '-i', path, '-ac', '2',
@@ -73,11 +75,11 @@ if __name__ == '__main__':
     pb = os.path.join(EP, '04_GENERATED_CLIPS/post_built')
     s5 = [os.path.join(EP, '02_STORYBOARD/ACT_01/MAG7_SHOT_05_START_R03.png'),
           os.path.join(EP, '02_STORYBOARD/ACT_01/MAG7_SHOT_05_END_R02.png')]
-    out = os.path.join(pb, 'MAG7_S05-S12_POSTBUILT_REVS_PREVIEW_R01.mp4')
+    out = os.path.join(pb, PREVIEW)
     flt = ('[0:v]scale=752:1344,setsar=1,fps=24[a];[1:v]scale=752:1344,setsar=1,fps=24[b];'
            '[2:v]fps=24,setsar=1[c];[a][b][c]concat=n=3:v=1:a=0[v]')
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-loop', '1', '-t', '1', '-i', s5[0], '-loop', '1', '-t', '1', '-i', s5[1],
-                    '-i', os.path.join(pb, 'MAG7_S06-S12_POSTBUILT_SEQ_R01.mp4'), '-i', chain,
+                    '-i', os.path.join(pb, SEQ), '-i', chain,
                     '-filter_complex', flt, '-map', '[v]', '-map', '3:a', '-c:v', 'libx264', '-crf', '18',
                     '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k', '-shortest', out], check=True)
     print(out)
