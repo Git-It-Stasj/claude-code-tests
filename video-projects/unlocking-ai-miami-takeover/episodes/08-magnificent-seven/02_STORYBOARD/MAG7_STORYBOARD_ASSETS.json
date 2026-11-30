@@ -1221,7 +1221,9 @@
       }
     },
     "note": "voices not used elsewhere in the series",
-    "status": "awaiting director pick"
+    "status": "APPROVED: G Skye (director 2026-11-30)",
+    "selected": "G",
+    "vo_take": "05_AUDIO/VO/MAG7_S25_ALLISON_DID_I_MISS_IT_R01.mp3 (the approved audition take, job d845bbb0-ebf0-45fa-9615-f4dbf020fc00)"
   },
   "PLATE_ASSETS": {
     "approved_by": "director 2026-11-30 (\"Designed licence-plate graphics for IFALO UP and the seven hero plates\")",

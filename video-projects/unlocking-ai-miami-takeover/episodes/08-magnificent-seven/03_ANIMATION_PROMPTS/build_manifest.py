@@ -173,7 +173,7 @@ shot('S24', '0:52.5–0:53.5', 'Allison\'s black pump hits the pavement', [f'STA
      'black pencil skirt, never trousers; firm contact; framing echoes S13–S19')
 shot('S25', '0:53.5–0:56', 'Allison: "Did I miss it?"', [f'START `{f("S25_START")}`'],
      '`01_REFERENCES/CHARACTERS/ALLISON/approved/`; ALLISON_FERRARI sheet',
-     'Seedance 2.5 start_image, 5 s → 2.5 s; then lip sync on a face crop (EP06 method). Allison\'s voice is not chosen yet: the line needs a voice pick and a paid TTS job (director approval)',
+     'Seedance 2.5 start_image, 5 s → 2.5 s; then lip sync on a face crop (EP06 method). Allison = Skye (approved); VO take `05_AUDIO/VO/MAG7_S25_ALLISON_DID_I_MISS_IT_R01.mp3`',
      'Camera on the Ferrari\'s right side; Allison stands on the far side with the car between her and camera, smoke clearing. She waves with a playful, apologetic grin toward the team at screen-left and says "Did I miss it?". Slight push-in.',
      'identity per sheet (red blouse, black pencil skirt); same wave as the frame; mouth closed before the line')
 shot('S27', '0:56–0:59', 'The crew "re-shoots": the same lineup pan, now nine',
@@ -188,8 +188,7 @@ w('### S29 · 1:01–1:05 · Title card redlined SEVEN → EIGHT')
 w(f'- **Built and approved:** `{A["S29_poster_revised_plan"]["animation"]["file"]}` (4 s, Linda VO "I found a discrepancy" `05_AUDIO/VO/MAG7_S29_LINDA_DISCREPANCY_R01.mp3`). No generation.\n')
 
 w('---\n## Still to do before GATE 04\n')
-w('- Plate assets built (`assets/plates/*_florida_plate.png`, pending approval); applied in post after each clip is generated.')
-w('- Allison\'s voice for S25 (pick + paid TTS; director approval).')
+w('- Plate assets R02 built (`assets/plates/*_florida_plate.png`, lettering matched to the BBY TIGR photo; awaiting the director\'s look check); applied in post after each clip is generated.')
 w('- Director approval of the shots to generate, in the director\'s words (at most 2 jobs at a time).')
 open(os.path.join(HERE, 'MAG7_PROMPT_MANIFEST.md'), 'w').write('\n'.join(out) + '\n')
 print(len(rows), 'rows,', len(gen), 'generations')

@@ -320,7 +320,7 @@ Each 2 s slot = ~0.9 s footfall (S13–S19, foot lands on the beat) + ~1.1 s low
 ### S25 · 0:53.5–0:56 · Allison: "Did I miss it?"
 - **Frames:** START `02_STORYBOARD/ACT_05/MAG7_SHOT_25_START_R05.png`
 - **References:** `01_REFERENCES/CHARACTERS/ALLISON/approved/`; ALLISON_FERRARI sheet
-- **Method:** Seedance 2.5 start_image, 5 s → 2.5 s; then lip sync on a face crop (EP06 method). Allison's voice is not chosen yet: the line needs a voice pick and a paid TTS job (director approval)
+- **Method:** Seedance 2.5 start_image, 5 s → 2.5 s; then lip sync on a face crop (EP06 method). Allison = Skye (approved); VO take `05_AUDIO/VO/MAG7_S25_ALLISON_DID_I_MISS_IT_R01.mp3`
 - **Motion prompt (`MAG7_SHOT_25_ANIM_R01`):** Camera on the Ferrari's right side; Allison stands on the far side with the car between her and camera, smoke clearing. She waves with a playful, apologetic grin toward the team at screen-left and says "Did I miss it?". Slight push-in. [HOLD] [STYLE] [NEG]
 - **QA:** identity per sheet (red blouse, black pencil skirt); same wave as the frame; mouth closed before the line
 
@@ -343,6 +343,5 @@ Each 2 s slot = ~0.9 s footfall (S13–S19, foot lands on the beat) + ~1.1 s low
 ---
 ## Still to do before GATE 04
 
-- Plate assets built (`assets/plates/*_florida_plate.png`, pending approval); applied in post after each clip is generated.
-- Allison's voice for S25 (pick + paid TTS; director approval).
+- Plate assets R02 built (`assets/plates/*_florida_plate.png`, lettering matched to the BBY TIGR photo; awaiting the director's look check); applied in post after each clip is generated.
 - Director approval of the shots to generate, in the director's words (at most 2 jobs at a time).
