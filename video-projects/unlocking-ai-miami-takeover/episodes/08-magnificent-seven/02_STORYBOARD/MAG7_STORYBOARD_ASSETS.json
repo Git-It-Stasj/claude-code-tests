@@ -897,5 +897,59 @@
     ],
     "job_id": "fa686fec-43a3-4374-831b-169ef26286c1",
     "framing": "original R01 low ground-level angle behind driver-side rear quarter, camera dollied back so the whole rear and the plate (centred on the rear bumper) are in frame; Sonny head to toe looking at phone. Template for S13H-S19H."
+  },
+  "S13H": {
+    "file": "02_STORYBOARD/ACT_03/MAG7_SHOT_13H_LINDA_HERO_R01.png",
+    "job_id": "83c6c544-c3d8-4c9d-8fe6-a934d6780e55",
+    "character": "LINDA",
+    "plate": "FNE PRNT",
+    "status": "pending director approval",
+    "template": "S17H R03 fa686fec-43a3-4374-831b-169ef26286c1",
+    "note": "plate text replaced in post with designed plate asset"
+  },
+  "S14H": {
+    "file": "02_STORYBOARD/ACT_03/MAG7_SHOT_14H_WALTER_HERO_R01.png",
+    "job_id": "bd921e0b-e07b-4e27-a2a4-66a325640443",
+    "character": "WALTER",
+    "plate": "WEB BOSS",
+    "status": "pending director approval",
+    "template": "S17H R03 fa686fec-43a3-4374-831b-169ef26286c1",
+    "note": "plate text replaced in post with designed plate asset"
+  },
+  "S15H": {
+    "file": "02_STORYBOARD/ACT_03/MAG7_SHOT_15H_PENNY_HERO_R01.png",
+    "job_id": "24733004-d153-42bf-b907-d5d137ca2047",
+    "character": "PENNY",
+    "plate": "FIND ME",
+    "status": "pending director approval",
+    "template": "S17H R03 fa686fec-43a3-4374-831b-169ef26286c1",
+    "note": "plate text replaced in post with designed plate asset"
+  },
+  "S16H": {
+    "file": "02_STORYBOARD/ACT_03/MAG7_SHOT_16H_STAN_HERO_R01.png",
+    "job_id": "d6480a62-3abe-4fdb-bb34-662e8d901590",
+    "character": "STAN",
+    "plate": "GT LEADS",
+    "status": "pending director approval",
+    "template": "S17H R03 fa686fec-43a3-4374-831b-169ef26286c1",
+    "note": "plate text replaced in post with designed plate asset"
+  },
+  "S18H": {
+    "file": "02_STORYBOARD/ACT_03/MAG7_SHOT_18H_EVA_HERO_R01.png",
+    "job_id": "c20213cb-3fa5-45b6-8bd2-0f215030d635",
+    "character": "EVA",
+    "plate": "TIME BAC",
+    "status": "pending director approval",
+    "template": "S17H R03 fa686fec-43a3-4374-831b-169ef26286c1",
+    "note": "plate text replaced in post with designed plate asset"
+  },
+  "S19H": {
+    "file": "02_STORYBOARD/ACT_03/MAG7_SHOT_19H_RACHEL_HERO_R01.png",
+    "job_id": "ec155d17-4f48-41ac-a470-1425930a0bcf",
+    "character": "RACHEL",
+    "plate": "RNG RNG",
+    "status": "pending director approval",
+    "template": "S17H R03 fa686fec-43a3-4374-831b-169ef26286c1",
+    "note": "plate text replaced in post with designed plate asset"
   }
 }
