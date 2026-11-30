@@ -242,15 +242,22 @@
     }
   },
   "S25_START": {
-    "file": "ACT_05/MAG7_SHOT_25_START_R02.png",
-    "job": "af716610-4eac-4ff2-bb4e-8e207e99d169",
-    "qa": "Camera on the Ferrari's right side; car between camera and Allison, who stands up out of the far-side driver door with the same wave and grin. Lower half of frame is empty pavement (crop/push-in room).",
+    "file": "ACT_05/MAG7_SHOT_25_START_R03.png",
+    "job": "14f9a8ea-d35a-4095-9e63-e3735ae52a12",
+    "qa": "Reverse side per director: nose to screen-right, camera faces inland (sun off-screen, warm light from camera side), Art Deco skyline and palms behind; car between camera and Allison, who stands out of the far-side driver door with the same wave and grin. Lower ~40% is empty pavement (room for a crop/push-in).",
     "status": "pending director approval",
-    "retired_R01": {
-      "file": "ACT_05/retired/MAG7_SHOT_25_START_R01.png",
-      "job": "19c72641-a1d9-4555-93be-8351eca86da7",
-      "qa": "Director: camera must be on the right side with the car between Allison and camera."
-    }
+    "retired": [
+      {
+        "file": "ACT_05/retired/MAG7_SHOT_25_START_R01.png",
+        "job": "19c72641-a1d9-4555-93be-8351eca86da7",
+        "qa": "Director: camera must be on the right side with the car between Allison and camera."
+      },
+      {
+        "file": "ACT_05/retired/MAG7_SHOT_25_START_R02.png",
+        "job": "af716610-4eac-4ff2-bb4e-8e207e99d169",
+        "qa": "Director: wrong side; sun should be off-screen and the nose should point right."
+      }
+    ]
   },
   "S26_START": {
     "file": "ACT_05/MAG7_SHOT_26_START_R01.png",
