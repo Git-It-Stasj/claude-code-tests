@@ -10,6 +10,19 @@
 - [PIER] The approved Miami waterfront pier at sunset: ocean and low sun toward SCREEN-LEFT, vehicle entrance toward SCREEN-RIGHT, concrete barrier, smooth pavement, skyline across the water, palms; sun position and shadows exactly as the pier master.
 - Vehicle clause: Match the attached vehicle reference exactly: body geometry, paint, wheel design and proportions; left-hand drive; recreated WITHOUT any badges, emblems, wordmarks or model scripts (director, 2026-11-29); nothing added to the car.
 
+> **REORDER (director, 2026-11-30) — supersedes the shot-to-character mapping below for S06–S19.**
+> Arrivals are reversed: Linda arrives first onto an empty pier, and each new car rolls in and covers the car parked before it while the camera tracks back.
+> | Shot | Wheel (S06–S12) | Step-out (S13–S19) | Former shot |
+> |---|---|---|---|
+> | 1st | S06 Linda | S13 Linda | S12 / S19 |
+> | 2nd | S07 Walter | S14 Walter | S11 / S18 |
+> | 3rd | S08 Penny | S15 Penny | S10 / S17 |
+> | 4th | S09 Stan | S16 Stan | S09 / S16 |
+> | 5th | S10 Sonny | S17 Sonny | S08 / S15 |
+> | 6th | S11 Eva | S18 Eva | S07 / S14 |
+> | 7th | S12 Rachel | S19 Rachel | S06 / S13 |
+> Wheel shots: S06 starts on the empty pier; S07–S12 each start on the previous shot's END frame (the parked car), and the arriving car covers it. Frame files were renamed to the new shot numbers; `02_STORYBOARD/MAG7_STORYBOARD_ASSETS.json` keeps each `former_id`. The per-shot briefs below still carry the old numbering until they are rewritten.
+
 ## Shot table
 
 | Shot | Time | Beat | Frames to supply | Method |
