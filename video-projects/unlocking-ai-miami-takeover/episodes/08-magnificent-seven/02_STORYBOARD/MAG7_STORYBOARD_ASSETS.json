@@ -1071,7 +1071,20 @@
       "06_EDIT/title_cards/MAG7_S29_TITLE_REDLINE_EIGHT_R01.png"
     ],
     "animation": "to build in post, timed to the VO (not built yet)",
-    "status": "stills pending director approval; VO not recorded (paid, needs approval)"
+    "status": "S21P card and S29 stills approved by director 2026-11-30; VO recorded (take pending); highlight/redline animation not built yet",
+    "vo_take": {
+      "file": "05_AUDIO/VO/MAG7_S29_LINDA_DISCREPANCY_R01.mp3",
+      "job": "ced3f49c-546d-4f45-92b2-db9a8040e4a4",
+      "model": "elevenlabs_v4",
+      "voice": "Soraya 5c1d2f7f-cdb4-5b1d-bca9-156439e3275e (preset), stability 0.45, similarity 0.8",
+      "duration_s": 2.116,
+      "speech_s": [
+        0.0,
+        1.78
+      ],
+      "approved_by": "director 2026-11-30 (\"Approved, record Linda's VO line\")",
+      "status": "pending director approval of the take"
+    }
   },
   "S28_plan": {
     "base": "S22 START R09 (low angle from the water, barrier to the knees)",
@@ -1087,7 +1100,7 @@
     "still": "06_EDIT/title_cards/MAG7_S21P_TITLE_SEVEN_R01.png",
     "preview": "06_EDIT/title_cards/MAG7_S21P_TITLE_KENBURNS_2s_PREVIEW.mp4 (2.0 s, 30 fps, zoom 1.00 to 1.08, eased)",
     "sound": "tyre screech enters near the end of the card and carries into S23",
-    "status": "pending director approval",
+    "status": "approved by director 2026-11-30",
     "frame": "ACT_04/MAG7_SHOT_21P_TITLE_R01.png",
     "replaces": {
       "what": "ensemble poster art (R01, R02), retired, not in the edit",
