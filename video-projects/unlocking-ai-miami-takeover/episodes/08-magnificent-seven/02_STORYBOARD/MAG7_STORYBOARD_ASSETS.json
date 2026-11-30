@@ -1172,5 +1172,30 @@
       "S19H",
       "S28_plan"
     ]
+  },
+  "S25_voice_auditions": {
+    "line": "Did I miss it?",
+    "model": "elevenlabs_v4, stability 0.4, similarity 0.8",
+    "reel": "05_AUDIO/VO/auditions/MAG7_S25_ALLISON_AUDITIONS_REEL_A-D.mp3 (A, B, C, D with 0.8 s gaps)",
+    "takes": {
+      "A": {
+        "voice": "Roxie f6448975-768e-4327-b932-1b7c973d58e9",
+        "job": "0e2d5fa3-1975-4aae-9dd7-438090847add"
+      },
+      "B": {
+        "voice": "Sienna 41023a48-71ab-478a-bea7-c7b5a78f6b36",
+        "job": "020337c8-27f7-4078-943c-3b366095957e"
+      },
+      "C": {
+        "voice": "Vesper c3204739-4084-41a3-9dc5-c805b307ec18",
+        "job": "0e5c9e10-9593-43ea-b9a0-fb95d2be8039"
+      },
+      "D": {
+        "voice": "Juno a3ce02fe-4d3e-55bc-b4d4-a4801b9acdb4",
+        "job": "511937b5-3a5b-44f0-a617-ea6d0477caab"
+      }
+    },
+    "note": "voices not used elsewhere in the series",
+    "status": "awaiting director pick"
   }
 }
