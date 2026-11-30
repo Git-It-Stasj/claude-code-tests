@@ -413,28 +413,44 @@
     "status": "pending director approval"
   },
   "S22_START": {
-    "file": "ACT_04/MAG7_SHOT_22_START_R06.png",
-    "job": "8ef3e8dc-9d5f-46a7-8435-f7ece417a473",
-    "qa": "R05 plus a 24 in barrier with inset lights between crew and water; legs hidden to the knees.",
-    "status": "pending director approval",
-    "retired_R05": {
-      "file": "ACT_04/retired/MAG7_SHOT_22_START_R05.png",
-      "job": "35af80e0-e9ec-4f95-a1b3-5c361536d3d2",
-      "qa": "Low three-quarter angle from the water's edge looking up; eight along the pier edge behind the low curb, lineup order (Noelle right, nearest); all in heels; gazing out over the ocean. Animation: on the engine/tyre sound they all turn to look behind them.",
-      "status": "retired",
-      "retired_reason": "Director: barrier missing."
-    }
-  },
-  "S22_END": {
-    "file": "ACT_04/MAG7_SHOT_22_END_R07.png",
-    "job": "bbdcd95f-2076-4cd0-987b-448e14ca266a",
-    "qa": "Ferrari stopped to the LEFT of Noelle, ~10 ft from her, nose to the water, rear 3/4 to camera, IFALO UP; arc of tyre marks from right foreground; nobody covered; trousers restored.",
+    "file": "ACT_04/MAG7_SHOT_22_START_R07.png",
+    "job": "8e01f26c-9268-49ac-9b31-138654e8868c",
+    "qa": "R06 with wardrobe matched to the master character sheets: Linda red pencil skirt, Penny green trousers, Rachel navy blazer + green trousers, Walter light grey trousers.",
     "status": "pending director approval",
     "retired": [
       {
-        "file": "ACT_04/retired/MAG7_SHOT_22_END_R06.png",
-        "job": "d98c597b-8315-4052-a140-8c07c5d92d00",
-        "qa": "FAIL (self-caught): women in skirts."
+        "file": "ACT_04/retired/MAG7_SHOT_22_START_R05.png",
+        "job": "35af80e0-e9ec-4f95-a1b3-5c361536d3d2",
+        "qa": "Low three-quarter angle from the water's edge looking up; eight along the pier edge behind the low curb, lineup order (Noelle right, nearest); all in heels; gazing out over the ocean. Animation: on the engine/tyre sound they all turn to look behind them.",
+        "status": "retired",
+        "retired_reason": "Director: barrier missing."
+      },
+      {
+        "file": "ACT_04/retired/MAG7_SHOT_22_START_R06.png",
+        "job": "8ef3e8dc-9d5f-46a7-8435-f7ece417a473",
+        "qa": "R05 plus a 24 in barrier with inset lights between crew and water; legs hidden to the knees.",
+        "status": "retired"
+      }
+    ]
+  },
+  "S22_END": {
+    "file": "ACT_04/MAG7_SHOT_22_END_R08.png",
+    "job": "f39aede3-358f-4cb1-b097-422fdea6146a",
+    "qa": "Orbital drift final stop: Ferrari stopped left of the group ~10 ft from Noelle, side profile, nose pointing right at Noelle; tyre-mark arc sweeps from right through the foreground. Wardrobe per character sheets.",
+    "status": "pending director approval",
+    "retired": [
+      [
+        {
+          "file": "ACT_04/retired/MAG7_SHOT_22_END_R06.png",
+          "job": "d98c597b-8315-4052-a140-8c07c5d92d00",
+          "qa": "FAIL (self-caught): women in skirts."
+        }
+      ],
+      {
+        "file": "ACT_04/retired/MAG7_SHOT_22_END_R07.png",
+        "job": "bbdcd95f-2076-4cd0-987b-448e14ca266a",
+        "qa": "Ferrari stopped to the LEFT of Noelle, ~10 ft from her, nose to the water, rear 3/4 to camera, IFALO UP; arc of tyre marks from right foreground; nobody covered; trousers restored.",
+        "status": "retired"
       }
     ]
   },
@@ -447,23 +463,31 @@
   },
   "noelle_footwear_rule_director_2026-11-30": "Noelle wears heels (black pointed pumps) in every frame.",
   "S23_START": {
-    "file": "ACT_04/MAG7_SHOT_23_START_R02.png",
-    "job": "50308d72-4343-4d3d-8a59-de2db8316352",
-    "qa": "Barrier added (hides to knees); car removed; only a smoke plume rises behind the crew. Barrier lacks S22's inset lights (fix in post).",
+    "file": "ACT_04/MAG7_SHOT_23_START_R03.png",
+    "job": "79a6e46e-1a1d-4ab1-85b3-876c21876dcc",
+    "qa": "R02 with wardrobe matched to character sheets (as S22 START R07); barrier inset lights now present.",
     "status": "pending director approval",
-    "retired_R01": {
-      "file": "ACT_04/retired/MAG7_SHOT_23_START_R01.png",
-      "job": "075da971-8c21-4f20-afc3-15912f14dc44",
-      "qa": "S22 START camera; all eight turned to look back at the Ferrari stopped behind them (nose toward Noelle), surprised; Noelle intrigued half-smile. Smoke billows by the car are heavy; can be thinned in post.",
-      "status": "retired",
-      "retired_reason": "Director: barrier missing; car should not be visible behind the barrier."
-    }
+    "retired": [
+      {
+        "file": "ACT_04/retired/MAG7_SHOT_23_START_R01.png",
+        "job": "075da971-8c21-4f20-afc3-15912f14dc44",
+        "qa": "S22 START camera; all eight turned to look back at the Ferrari stopped behind them (nose toward Noelle), surprised; Noelle intrigued half-smile. Smoke billows by the car are heavy; can be thinned in post.",
+        "status": "retired",
+        "retired_reason": "Director: barrier missing; car should not be visible behind the barrier."
+      },
+      {
+        "file": "ACT_04/retired/MAG7_SHOT_23_START_R02.png",
+        "job": "50308d72-4343-4d3d-8a59-de2db8316352",
+        "qa": "Barrier added (hides to knees); car removed; only a smoke plume rises behind the crew. Barrier lacks S22's inset lights (fix in post).",
+        "status": "retired"
+      }
+    ]
   },
   "pier_barrier_rule_director_2026-11-30b": "Where the crew stands at the pier edge, a ~24 in concrete barrier separates them from the water and hides them up to the knees from the low angle.",
   "S22_MID": {
     "file": "ACT_04/MAG7_SHOT_22_MID_R02.png",
     "job": "1f8ceb1e-df31-49bc-93ac-36504c2e5250",
-    "qa": "Reverse angle mid-drift: ~10 ft gap between the crew and the car's front; nose toward Noelle, rear to camera, IFALO UP; trousers restored.",
+    "qa": "Reverse angle mid-drift: ~10 ft gap between the crew and the car's front; nose toward Noelle, rear to camera, IFALO UP; trousers restored. OPEN: wardrobe predates the character-sheet fix (Linda, Penny, Rachel, Walter in black trousers); needs a retake.",
     "status": "pending director approval",
     "retired": [
       {
@@ -479,5 +503,21 @@
         "qa": "FAIL (self-caught): women in skirts."
       }
     ]
-  }
+  },
+  "S22_ENTRY": {
+    "file": "ACT_04/MAG7_SHOT_22_ENTRY_R01.png",
+    "job": "ad5051f8-a650-4bec-a209-c7b19c5f3097",
+    "qa": "Orbital drift entry: Ferrari enters from the right on the camera side of the group, side profile, nose pointing left, rear starting to slide with smoke; tyre marks only behind it. Wardrobe per character sheets.",
+    "status": "pending director approval"
+  },
+  "S22_orbital_drift_director_2026-11-30": {
+    "source": "director overhead diagram, 2026-11-30",
+    "path": "clockwise around the outside of the group on the camera side: (1) ENTRY from right, nose left; (2) REAR SWEEP between camera and group, nose to the group, rear and IFALO UP plate to camera (S22_MID); (3) FINAL STOP at left, nose pointing right at Noelle",
+    "frames": [
+      "S22_ENTRY",
+      "S22_MID",
+      "S22_END"
+    ]
+  },
+  "ensemble_wardrobe_rule_director_2026-11-30": "All ensemble frames follow the master character sheets (01_REFERENCES/CHARACTERS): Rachel navy blazer + green trousers, Penny green blouse + green trousers, Linda light blue blouse, dark red tie, red pencil skirt, Walter dark velvet blazer + light grey trousers."
 }
