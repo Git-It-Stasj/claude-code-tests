@@ -511,9 +511,9 @@
     "status": "pending director approval"
   },
   "S22_START": {
-    "file": "ACT_04/MAG7_SHOT_22_START_R08.png",
-    "job": "68dbca06-7ad8-4aa2-90f4-1d07c84b123e",
-    "qa": "Camera lowered to the water surface; the 24 in barrier now reads to the crew's knees through perspective. Wardrobe per character sheets. Noelle's I-heart-AI tee graphic is missing (black top) - retake or post.",
+    "file": "ACT_04/MAG7_SHOT_22_START_R09.png",
+    "job": "c04c8ab5-254b-4296-8d6f-78cc0ed37d6a",
+    "qa": "R08 with Noelle's I-heart-AI tee restored.",
     "status": "pending director approval",
     "retired": [
       {
@@ -533,6 +533,12 @@
         "file": "ACT_04/retired/MAG7_SHOT_22_START_R07.png",
         "job": "8e01f26c-9268-49ac-9b31-138654e8868c",
         "qa": "R06 with wardrobe matched to the master character sheets: Linda red pencil skirt, Penny green trousers, Rachel navy blazer + green trousers, Walter light grey trousers.",
+        "status": "retired"
+      },
+      {
+        "file": "ACT_04/retired/MAG7_SHOT_22_START_R08.png",
+        "job": "68dbca06-7ad8-4aa2-90f4-1d07c84b123e",
+        "qa": "Camera lowered to the water surface; the 24 in barrier now reads to the crew's knees through perspective. Wardrobe per character sheets. Noelle's I-heart-AI tee graphic is missing (black top) - retake or post.",
         "status": "retired"
       }
     ]
@@ -655,9 +661,9 @@
     ]
   },
   "S23C": {
-    "file": "ACT_04/MAG7_SHOT_23C_R04.png",
-    "job": "8597d8d2-82b3-4b64-872c-6f524e54b9a1",
-    "qa": "Tyre marks follow the drift smoke, sweeping from the foreground up and to the left into the rear wheels; old arc under the crew removed.",
+    "file": "ACT_04/MAG7_SHOT_23C_R05.png",
+    "job": "0391455b-5491-4473-983d-bae213e5baa5",
+    "qa": "Tyre marks = R03's arc mirrored: start at the right edge mid-pavement, run left across the middle below the crew, arc up into the Ferrari's rear wheels.",
     "status": "pending director approval",
     "retired": [
       [
@@ -702,6 +708,12 @@
         "file": "ACT_04/retired/MAG7_SHOT_23C_R03.png",
         "job": "d35842e8-cc3e-440d-a51c-347ae63b2341",
         "qa": "Camera backed away: wide low shot, Ferrari full length with natural proportions, angled, nose ~3 ft from Noelle; order and wardrobe per character sheets.",
+        "status": "retired"
+      },
+      {
+        "file": "ACT_04/retired/MAG7_SHOT_23C_R04.png",
+        "job": "8597d8d2-82b3-4b64-872c-6f524e54b9a1",
+        "qa": "Tyre marks follow the drift smoke, sweeping from the foreground up and to the left into the rear wheels; old arc under the crew removed.",
         "status": "retired"
       }
     ]
@@ -836,6 +848,7 @@
       "S19": "Rachel"
     },
     "former_ids": "each moved entry keeps former_id",
-    "parked_row_plate": "unchanged: Linda's car is already parked furthest along the row and Rachel's nearest Noelle, which matches the new arrival order."
+    "parked_row_plate": "unchanged: Linda's car is already parked furthest along the row and Rachel's nearest Noelle, which matches the new arrival order.",
+    "note": "Director confirmed the reference was the wheel-shot order: reversed so Linda arrives first."
   }
 }
