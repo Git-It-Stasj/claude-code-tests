@@ -1225,7 +1225,7 @@
   },
   "PLATE_ASSETS": {
     "approved_by": "director 2026-11-30 (\"Designed licence-plate graphics for IFALO UP and the seven hero plates\")",
-    "build": "scripts/mag7_hero_plates.py (from assets/plates/BBY_TIGR_florida_plate.png, the user reference design: lettering cleared, new text in Anton)",
+    "build": "scripts/mag7_hero_plates.py R02: from assets/plates/BBY_TIGR_florida_plate.png (photo master, unchanged). Lettering made to look like the photo: the photo's own B Y T I G R letterforms; other letters Bebas Neue (templates/fonts, OFL) normalised to the photo's cap height, letter width, stem and soft corners; photo ink, halo, spacing and pink band paper",
     "files": {
       "IFALO UP": "assets/plates/IFALO_UP_florida_plate.png",
       "FNE PRNT": "assets/plates/FNE_PRNT_florida_plate.png",
@@ -1239,6 +1239,7 @@
     "contact": "assets/plates/MAG7_PLATES_contact.png",
     "blank": "assets/plates/BLANK_florida_plate.png",
     "use": "replace the drawn plates in post on a polynomial-smoothed track, tinted from the plate bright pixels (CLAUDE.md plate rule)",
-    "status": "pending director approval"
+    "status": "R02 built; awaiting director look check",
+    "revision": "R02 2026-11-30: director asked for all plates to look like the original BBY TIGR. R01 (Anton lettering) retired to assets/plates/retired/*_R01_anton.png"
   }
 }
