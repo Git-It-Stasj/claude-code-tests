@@ -1,10 +1,18 @@
 {
   "_note": "MAG7 Gate 03 storyboard frames, gpt_image_2_6 medium. Director approved generating S01-05 and S06-12 on 2026-11-30.",
   "S01_START": {
-    "file": "ACT_01/MAG7_SHOT_01_START_R01.png",
-    "job": "15c206a9-65ea-477f-b077-d4fc2cf658da",
-    "qa": "PASS: aerial with the yellow car entering at screen-right; the aerial still shows its own palms (director kept the aerial)",
-    "status": "APPROVED by director 2026-11-30"
+    "file": "ACT_01/MAG7_SHOT_01_START_R02.png",
+    "job": "c97f0e4e-7199-4e04-8c8d-b7a8b53dd73d",
+    "qa": "Barrier lowered to the film standard (24 in, as S25).",
+    "status": "pending director approval",
+    "retired": [
+      {
+        "file": "ACT_01/retired/MAG7_SHOT_01_START_R01.png",
+        "job": "15c206a9-65ea-477f-b077-d4fc2cf658da",
+        "qa": "PASS: aerial with the yellow car entering at screen-right; the aerial still shows its own palms (director kept the aerial)",
+        "status": "retired"
+      }
+    ]
   },
   "S02_START": {
     "file": "ACT_01/MAG7_SHOT_02_START_R02.png",
@@ -19,79 +27,127 @@
     }
   },
   "S03_START": {
-    "file": "ACT_01/MAG7_SHOT_03_START_R02.png",
-    "job": "0a69a5cd-5e2d-4982-8a10-61a34a67d924",
-    "qa": "PASS: same camera, car further right, rolling",
-    "status": "APPROVED by director 2026-11-30",
-    "note": "former R01 START promoted to END R02"
+    "file": "ACT_01/MAG7_SHOT_03_START_R03.png",
+    "job": "71be85e7-8850-43ea-bff7-3e61b0a41301",
+    "qa": "Barrier lowered to the film standard (24 in, as S25). Used as the barrier reference for S03-S05 and S20.",
+    "status": "pending director approval",
+    "retired": [
+      {
+        "file": "ACT_01/retired/MAG7_SHOT_03_START_R02.png",
+        "job": "0a69a5cd-5e2d-4982-8a10-61a34a67d924",
+        "qa": "PASS: same camera, car further right, rolling",
+        "status": "retired",
+        "note": "former R01 START promoted to END R02"
+      }
+    ]
   },
   "S03_END": {
-    "file": "ACT_01/MAG7_SHOT_03_END_R02.png",
-    "job": "b672d793-61fe-4c73-b783-d2a0703e87a4",
-    "qa": "PASS: director: former S03 START becomes S03 END (gap between nose and barrier); slight wheel blur, motion settles to zero in animation",
-    "status": "APPROVED by director 2026-11-30",
-    "retired_R01": {
-      "file": "ACT_01/retired/MAG7_SHOT_03_END_R01.png",
-      "job": "cd4228e2-da57-424e-9809-8d95466a8285",
-      "qa": "PASS: STOP R02 composition with Noelle seated",
-      "status": "RETIRED (director notes 2026-11-30)"
-    }
-  },
-  "S04_START": {
-    "file": "ACT_01/MAG7_SHOT_04_START_R04.png",
-    "job": "2e2235c8-8536-48f3-adab-33e404ca73e8",
-    "qa": "Noelle in black pointed heels (director 2026-11-30: she wears heels in every episode); otherwise identical to R03.",
+    "file": "ACT_01/MAG7_SHOT_03_END_R03.png",
+    "job": "c166c802-ad78-4584-b68c-120e5779079c",
+    "qa": "Barrier lowered to the film standard (24 in, as S25).",
     "status": "pending director approval",
-    "retired_R03": {
-      "file": "ACT_01/retired/MAG7_SHOT_04_START_R03.png",
-      "job": "d59d8bea-2fdc-4174-ad28-45f4b103265b",
-      "qa": "PASS: I-heart-AI shirt visible and correct",
-      "status": "retired",
-      "retired_R02": {
-        "file": "ACT_01/retired/MAG7_SHOT_04_START_R02.png",
-        "job": "42ca39e3-1964-4a5d-a35d-fdcde51cfdb4",
-        "qa": "PASS: new stop position (gap to barrier)",
-        "status": "RETIRED: shirt design missing"
-      },
-      "retired_reason": "White sneakers; director: Noelle wears heels."
-    }
-  },
-  "S04_END": {
-    "file": "ACT_01/MAG7_SHOT_04_END_R03.png",
-    "job": "b3dcdca1-c48f-49ad-a02e-6e3cb2f818a4",
-    "qa": "Noelle in black heels; pose, car and framing as R02.",
-    "status": "pending director approval",
-    "retired_R02": {
-      "file": "ACT_01/retired/MAG7_SHOT_04_END_R02.png",
-      "job": "c0589942-3de9-4bdb-9025-ebddbfd602dc",
-      "qa": "PASS: new stop position (gap to barrier)",
-      "status": "retired",
-      "retired_R01": {
-        "file": "ACT_01/retired/MAG7_SHOT_04_END_R01.png",
-        "job": "282de626-f449-4695-937e-6cb3d5088b03",
-        "qa": "PASS: standing beside closed door, looking toward the ocean",
+    "retired": [
+      {
+        "file": "ACT_01/retired/MAG7_SHOT_03_END_R01.png",
+        "job": "cd4228e2-da57-424e-9809-8d95466a8285",
+        "qa": "PASS: STOP R02 composition with Noelle seated",
         "status": "RETIRED (director notes 2026-11-30)"
       },
-      "retired_reason": "White sneakers; director: Noelle wears heels."
-    }
+      {
+        "file": "ACT_01/retired/MAG7_SHOT_03_END_R02.png",
+        "job": "b672d793-61fe-4c73-b783-d2a0703e87a4",
+        "qa": "PASS: director: former S03 START becomes S03 END (gap between nose and barrier); slight wheel blur, motion settles to zero in animation",
+        "status": "retired"
+      }
+    ]
+  },
+  "S04_START": {
+    "file": "ACT_01/MAG7_SHOT_04_START_R06.png",
+    "job": "0451c9d2-b02d-4b33-b37c-7607fe36245b",
+    "qa": "Barrier lowered to the film standard (24 in, as S25). First attempt R05 (job f0fdbdc4-aaab-4db9-81a1-0330805aa39c) left the barrier unchanged and is in retired/.",
+    "status": "pending director approval",
+    "retired": [
+      {
+        "file": "ACT_01/retired/MAG7_SHOT_04_START_R03.png",
+        "job": "d59d8bea-2fdc-4174-ad28-45f4b103265b",
+        "qa": "PASS: I-heart-AI shirt visible and correct",
+        "status": "retired",
+        "retired_R02": {
+          "file": "ACT_01/retired/MAG7_SHOT_04_START_R02.png",
+          "job": "42ca39e3-1964-4a5d-a35d-fdcde51cfdb4",
+          "qa": "PASS: new stop position (gap to barrier)",
+          "status": "RETIRED: shirt design missing"
+        },
+        "retired_reason": "White sneakers; director: Noelle wears heels."
+      },
+      {
+        "file": "ACT_01/retired/MAG7_SHOT_04_START_R04.png",
+        "job": "2e2235c8-8536-48f3-adab-33e404ca73e8",
+        "qa": "Noelle in black pointed heels (director 2026-11-30: she wears heels in every episode); otherwise identical to R03.",
+        "status": "retired"
+      }
+    ]
+  },
+  "S04_END": {
+    "file": "ACT_01/MAG7_SHOT_04_END_R04.png",
+    "job": "a13b7cb9-1192-450a-9475-8fbc96a58186",
+    "qa": "Barrier lowered to the film standard (24 in, as S25).",
+    "status": "pending director approval",
+    "retired": [
+      {
+        "file": "ACT_01/retired/MAG7_SHOT_04_END_R02.png",
+        "job": "c0589942-3de9-4bdb-9025-ebddbfd602dc",
+        "qa": "PASS: new stop position (gap to barrier)",
+        "status": "retired",
+        "retired_R01": {
+          "file": "ACT_01/retired/MAG7_SHOT_04_END_R01.png",
+          "job": "282de626-f449-4695-937e-6cb3d5088b03",
+          "qa": "PASS: standing beside closed door, looking toward the ocean",
+          "status": "RETIRED (director notes 2026-11-30)"
+        },
+        "retired_reason": "White sneakers; director: Noelle wears heels."
+      },
+      {
+        "file": "ACT_01/retired/MAG7_SHOT_04_END_R03.png",
+        "job": "b3dcdca1-c48f-49ad-a02e-6e3cb2f818a4",
+        "qa": "Noelle in black heels; pose, car and framing as R02.",
+        "status": "retired"
+      }
+    ]
   },
   "S05_START": {
-    "file": "ACT_01/MAG7_SHOT_05_START_R02.png",
-    "job": "f061cd07-4346-4984-928e-35eb8947b2b6",
-    "qa": "PASS: back to camera, shirt front hidden; I-heart-AI revealed only in S05 END",
-    "status": "APPROVED by director 2026-11-30",
-    "retired_R01": {
-      "file": "ACT_01/retired/MAG7_SHOT_05_START_R01.png",
-      "job": "fb422067-5b5e-4805-be77-1373bf6bd004",
-      "qa": "PASS: medium shot, looking to screen-left",
-      "status": "RETIRED (director notes 2026-11-30)"
-    }
+    "file": "ACT_01/MAG7_SHOT_05_START_R03.png",
+    "job": "51b016a7-7ba6-4572-bab8-3899efce6f4d",
+    "qa": "Barrier lowered to the film standard (24 in, as S25).",
+    "status": "pending director approval",
+    "retired": [
+      {
+        "file": "ACT_01/retired/MAG7_SHOT_05_START_R01.png",
+        "job": "fb422067-5b5e-4805-be77-1373bf6bd004",
+        "qa": "PASS: medium shot, looking to screen-left",
+        "status": "RETIRED (director notes 2026-11-30)"
+      },
+      {
+        "file": "ACT_01/retired/MAG7_SHOT_05_START_R02.png",
+        "job": "f061cd07-4346-4984-928e-35eb8947b2b6",
+        "qa": "PASS: back to camera, shirt front hidden; I-heart-AI revealed only in S05 END",
+        "status": "retired"
+      }
+    ]
   },
   "S05_END": {
-    "file": "ACT_01/MAG7_SHOT_05_END_R01.png",
-    "job": "e4e05ce0-5d6e-472d-90fe-024663855f42",
-    "qa": "PASS: turned to screen-right, knowing smile; she sits a little more centred than in START",
-    "status": "APPROVED by director 2026-11-30"
+    "file": "ACT_01/MAG7_SHOT_05_END_R02.png",
+    "job": "b9d25144-52cb-40dc-bec5-8b91cd96f071",
+    "qa": "Barrier lowered to the film standard (24 in, as S25).",
+    "status": "pending director approval",
+    "retired": [
+      {
+        "file": "ACT_01/retired/MAG7_SHOT_05_END_R01.png",
+        "job": "e4e05ce0-5d6e-472d-90fe-024663855f42",
+        "qa": "PASS: turned to screen-right, knowing smile; she sits a little more centred than in START",
+        "status": "retired"
+      }
+    ]
   },
   "S06_END": {
     "file": "ACT_02/MAG7_SHOT_06_END_R01.png",
@@ -239,10 +295,18 @@
     }
   },
   "S20_START": {
-    "file": "ACT_04/MAG7_SHOT_20_START_R01.png",
-    "job": "31a0e096-17f1-401a-b07d-b4e21fa3086e",
-    "qa": "Seven employees by the barrier, count 7, each recognizable.",
-    "status": "pending director approval"
+    "file": "ACT_04/MAG7_SHOT_20_START_R02.png",
+    "job": "168f122a-8d3b-43db-8afa-2ea0a4f8b0c6",
+    "qa": "Barrier lowered to the film standard (24 in, as S25).",
+    "status": "pending director approval",
+    "retired": [
+      {
+        "file": "ACT_04/retired/MAG7_SHOT_20_START_R01.png",
+        "job": "31a0e096-17f1-401a-b07d-b4e21fa3086e",
+        "qa": "Seven employees by the barrier, count 7, each recognizable.",
+        "status": "retired"
+      }
+    ]
   },
   "S24_END": {
     "file": "ACT_05/MAG7_SHOT_24_END_R02.png",
@@ -256,9 +320,9 @@
     }
   },
   "S25_START": {
-    "file": "ACT_05/MAG7_SHOT_25_START_R03.png",
-    "job": "14f9a8ea-d35a-4095-9e63-e3735ae52a12",
-    "qa": "Reverse side per director: nose to screen-right, camera faces inland (sun off-screen, warm light from camera side), Art Deco skyline and palms behind; car between camera and Allison, who stands out of the far-side driver door with the same wave and grin. Lower ~40% is empty pavement (room for a crop/push-in).",
+    "file": "ACT_05/MAG7_SHOT_25_START_R04.png",
+    "job": "f1bc91c6-1d34-4f08-a2ff-fce17f8f8eec",
+    "qa": "Background now open water with only a sliver of skyline at the left edge; barrier height unchanged (the film standard).",
     "status": "pending director approval",
     "retired": [
       {
@@ -270,6 +334,12 @@
         "file": "ACT_05/retired/MAG7_SHOT_25_START_R02.png",
         "job": "af716610-4eac-4ff2-bb4e-8e207e99d169",
         "qa": "Director: wrong side; sun should be off-screen and the nose should point right."
+      },
+      {
+        "file": "ACT_05/retired/MAG7_SHOT_25_START_R03.png",
+        "job": "14f9a8ea-d35a-4095-9e63-e3735ae52a12",
+        "qa": "Reverse side per director: nose to screen-right, camera faces inland (sun off-screen, warm light from camera side), Art Deco skyline and palms behind; car between camera and Allison, who stands out of the far-side driver door with the same wave and grin. Lower ~40% is empty pavement (room for a crop/push-in).",
+        "status": "retired"
       }
     ]
   },
@@ -424,7 +494,10 @@
     "status": "pending director approval"
   },
   "noelle_footwear_rule_director_2026-11-30": "Noelle wears heels (black pointed pumps) in every frame.",
-  "pier_barrier_rule_director_2026-11-30b": "Where the crew stands at the pier edge, a ~24 in concrete barrier separates them from the water and hides them up to the knees from the low angle.",
+  "pier_barrier_rule_director_2026-11-30b": {
+    "rule": "One barrier height (24 in, as drawn in S25) across the whole film, incl. S01-S05, S20, S25. Where it reads to the knees (S22/S23) that is the low camera angle, not a taller wall.",
+    "prev": "Where the crew stands at the pier edge, a ~24 in concrete barrier separates them from the water and hides them up to the knees from the low angle."
+  },
   "S22_orbital_drift_director_2026-11-30": {
     "source": "director overhead diagram, 2026-11-30",
     "path": "clockwise around the outside of the group on the camera side: (1) ENTRY from right, nose left; (2) REAR SWEEP between camera and group, nose to the group, rear and IFALO UP plate to camera (S22_MID); (3) FINAL STOP at left, nose pointing right at Noelle",
@@ -577,18 +650,11 @@
     ]
   },
   "S26_START": {
-    "file": "ACT_05/MAG7_SHOT_26_START_R06.png",
-    "job": "df6a902f-326e-4e02-875f-9a488100e121",
-    "qa": "Backlit Noelle alone, glancing over her LEFT shoulder (Ferrari is on her left); no wall in frame.",
+    "file": "ACT_05/MAG7_SHOT_26_START_R02.png",
+    "job": "1881a2cb-5b48-44ca-aac1-38db37a95357",
+    "qa": "Director chose R02 (front-facing, I-heart-AI tee) over the backlit rear versions; restored.",
     "status": "pending director approval",
     "retired": [
-      {
-        "file": "ACT_05/retired/MAG7_SHOT_26_START_R02.png",
-        "job": "1881a2cb-5b48-44ca-aac1-38db37a95357",
-        "qa": "Redrawn in the lineup's bold comic style: Noelle close-up looking screen-right, sunglasses on, mouth closed, I-heart-AI visible.",
-        "status": "retired",
-        "retired_reason": "Director: shoot from behind Noelle, over-the-shoulder glance."
-      },
       {
         "file": "ACT_05/retired/MAG7_SHOT_26_START_R03.png",
         "job": "90685f09-0cf7-43cf-a555-2140fb88fb61",
@@ -607,13 +673,19 @@
         "job": "ede39ef9-3c0c-4d4b-b43f-78f593dfefae",
         "qa": "Backlit Noelle alone; crew off-frame to her right; pier wall below frame.",
         "status": "retired"
+      },
+      {
+        "file": "ACT_05/retired/MAG7_SHOT_26_START_R06.png",
+        "job": "df6a902f-326e-4e02-875f-9a488100e121",
+        "qa": "Backlit Noelle alone, glancing over her LEFT shoulder (Ferrari is on her left); no wall in frame.",
+        "status": "retired"
       }
     ]
   },
   "S26_END": {
-    "file": "ACT_05/MAG7_SHOT_26_END_R06.png",
-    "job": "58411060-759a-4f03-b16b-5f7a495e4f1a",
-    "qa": "Left-shoulder glance, left hand lowers the sunglasses, eyes over the frames; backlit; no crew, no wall.",
+    "file": "ACT_05/MAG7_SHOT_26_END_R07.png",
+    "job": "069c0b16-ad97-4ca2-84b7-e43b8177a246",
+    "qa": "R02 with the glasses lowered by her RIGHT hand.",
     "status": "pending director approval",
     "retired": [
       {
@@ -640,6 +712,12 @@
         "file": "ACT_05/retired/MAG7_SHOT_26_END_R05.png",
         "job": "50990916-035d-4311-943e-d6d58e91a3e7",
         "qa": "As START R05 with the glasses drop; no crew, no wall.",
+        "status": "retired"
+      },
+      {
+        "file": "ACT_05/retired/MAG7_SHOT_26_END_R06.png",
+        "job": "58411060-759a-4f03-b16b-5f7a495e4f1a",
+        "qa": "Left-shoulder glance, left hand lowers the sunglasses, eyes over the frames; backlit; no crew, no wall.",
         "status": "retired"
       }
     ]
