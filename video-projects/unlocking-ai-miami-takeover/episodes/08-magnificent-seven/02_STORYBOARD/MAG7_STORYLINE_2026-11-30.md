@@ -1,7 +1,7 @@
 # MAG7 "The Magnificent Seven": storyline as of 2026-11-30
 
 65 s, 9:16. Storyboard frames only: no animation has been generated yet.
-Sheet: `07_QA/MAG7_FULL_STORYBOARD_v3_2026-11-30.jpg` (edit order).
+Sheet: `07_QA/MAG7_FULL_STORYBOARD_v4_2026-11-30.jpg` (edit order).
 
 ## Act I: The Architect arrives (00:00–00:12)
 - **S01** Aerial over the pier at sunset; Noelle's yellow Ferrari approaches.

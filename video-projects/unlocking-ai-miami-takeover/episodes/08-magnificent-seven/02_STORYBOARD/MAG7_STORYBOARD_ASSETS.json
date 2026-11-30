@@ -1084,9 +1084,9 @@
       },
       "camera": "slow push 1.00 to 1.05",
       "audio": "Linda VO muxed in (temp; final mix in the edit)",
-      "status": "pending director approval"
+      "status": "approved by director 2026-11-30"
     },
-    "status": "S29 animation built (pending approval)",
+    "status": "S29 approved (stills, VO take, animation)",
     "vo_take": {
       "file": "05_AUDIO/VO/MAG7_S29_LINDA_DISCREPANCY_R01.mp3",
       "job": "ced3f49c-546d-4f45-92b2-db9a8040e4a4",
