@@ -947,8 +947,8 @@
     ]
   },
   "S16H": {
-    "file": "02_STORYBOARD/ACT_03/MAG7_SHOT_16H_STAN_HERO_R02.png",
-    "job_id": "faf105dc-5857-4064-b41c-6b63eb7dfe5d",
+    "file": "02_STORYBOARD/ACT_03/MAG7_SHOT_16H_STAN_HERO_R03.png",
+    "job_id": "501a3e8b-cf15-4735-b717-963b65b80dd9",
     "character": "STAN",
     "plate": "GT LEADS",
     "status": "pending director approval",
@@ -959,12 +959,17 @@
         "file": "02_STORYBOARD/ACT_03/retired/MAG7_SHOT_16H_STAN_HERO_R01.png",
         "job_id": "d6480a62-3abe-4fdb-bb34-662e8d901590",
         "reason": "door swung up like McLaren"
+      },
+      {
+        "file": "02_STORYBOARD/ACT_03/retired/MAG7_SHOT_16H_STAN_HERO_R02.png",
+        "job_id": "faf105dc-5857-4064-b41c-6b63eb7dfe5d",
+        "reason": "rear did not match the Chiron; redrawn from director rear photo (upload c690b4b7-d31e-4a6e-8a5b-3ff458f6b120)"
       }
     ]
   },
   "S18H": {
-    "file": "02_STORYBOARD/ACT_03/MAG7_SHOT_18H_EVA_HERO_R02.png",
-    "job_id": "dc6c1a19-d958-434d-b9c5-0c587e389ef0",
+    "file": "02_STORYBOARD/ACT_03/MAG7_SHOT_18H_EVA_HERO_R03.png",
+    "job_id": "5eeb1401-525f-4012-94b9-850d89a5033d",
     "character": "EVA",
     "plate": "TIME BAC",
     "status": "pending director approval",
@@ -975,6 +980,11 @@
         "file": "02_STORYBOARD/ACT_03/retired/MAG7_SHOT_18H_EVA_HERO_R01.png",
         "job_id": "c20213cb-3fa5-45b6-8bd2-0f215030d635",
         "reason": "coach door must open toward camera with Eva behind it"
+      },
+      {
+        "file": "02_STORYBOARD/ACT_03/retired/MAG7_SHOT_18H_EVA_HERO_R02.png",
+        "job_id": "dc6c1a19-d958-434d-b9c5-0c587e389ef0",
+        "reason": "coach door showed the leather interior; camera must see the pearl-white exterior; Eva to hold notebook and pen"
       }
     ]
   },
@@ -994,5 +1004,5 @@
       }
     ]
   },
-  "hero_door_rule_director_2026-11-30": "All hero-insert doors open at normal height, swung outward and behind the character; only Sonny's McLaren door lifts. Eva's Rolls-Royce coach door is hinged aft of the driver, opens toward camera, Eva stands behind it."
+  "hero_door_rule_director_2026-11-30": "All hero-insert doors open at normal height, swung outward and behind the character; only Sonny's McLaren door lifts. Eva's Rolls-Royce coach door is hinged aft of the driver, opens toward camera, Eva stands behind it. The camera sees the pearl-white exterior face of Eva's door, not the leather interior."
 }
