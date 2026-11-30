@@ -19,7 +19,7 @@ for i, n in enumerate(names):
 fr += [('0:40 S21 pan A', B+'ACT_04/MAG7_SHOT_21_PAN_START_R01.png'), ('S21 pan B', B+'ACT_04/MAG7_SHOT_21_PAN_END_R01.png'),
        ('0:43 S22 lineup', B+'ACT_04/MAG7_SHOT_22_START_R09.png'), ('0:45 S21P title', B+'ACT_04/MAG7_SHOT_21P_TITLE_R01.png'),
        ('0:47 S23 turn', B+'ACT_04/MAG7_SHOT_23_START_R05.png'), ('S23A nose', B+'ACT_04/MAG7_SHOT_23A_R01.png'),
-       ('S23B rear', B+'ACT_04/MAG7_SHOT_23B_R02.png'), ('S23C stop', B+'ACT_04/MAG7_SHOT_23C_R05.png'),
+       ('S23B rear', B+'ACT_04/MAG7_SHOT_23B_R02.png'), ('S23C stop', B+'ACT_04/MAG7_SHOT_23C_R06.png'),
        ('0:51.5 S26 Noelle', B+'ACT_05/MAG7_SHOT_26_START_R02.png'), ('S26 glasses', B+'ACT_05/MAG7_SHOT_26_END_R07.png'),
        ('0:52.5 S24 pump A', B+'ACT_05/MAG7_SHOT_24_START_R03.png'), ('S24 pump B', B+'ACT_05/MAG7_SHOT_24_END_R03.png'),
        ('0:53.5 S25 Allison', B+'ACT_05/MAG7_SHOT_25_START_R05.png'), ('0:56 S27 pan A', B+'ACT_05/MAG7_SHOT_27_PAN_START_R02.png'),

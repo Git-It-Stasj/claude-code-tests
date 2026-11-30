@@ -40,7 +40,7 @@ w('Tokens appended to every motion prompt:\n')
 w('- [STYLE] Keep the exact rendering of the start frame: Miami graphic-novel illustration, ink contours, cel shading, magenta and orange sunset, purple shadows. No restyling.')
 w('- [NEG] No text, letters, logos, badges, emblems, wordmarks or watermarks. No extra people, limbs or cars; no duplicated objects; no face or outfit changes.')
 w('- [HOLD] Characters, cars, wardrobe and background stay exactly as in the frame(s); only the described motion happens.')
-w('- Plates (BBY TIGR, IFALO UP, the seven hero plates) are replaced in post with designed plate assets; a smeared plate in the clip is acceptable.\n')
+w('- Plates are replaced in post with the designed assets in `assets/plates/` (BBY_TIGR, IFALO_UP, FNE_PRNT, WEB_BOSS, FIND_ME, GT_LEADS, I_POST_4U, TIME_BAC, RNG_RNG); a smeared plate in the clip is acceptable.\n')
 w('## Running order\n')
 w('| # | Shot | Time | Beat | Frames | Method |')
 w('|---|---|---|---|---|---|')
@@ -159,7 +159,7 @@ for sid, t, beat, p in [
     shot(sid, t, beat, [f'START `{f(sid)}`'], '`01_REFERENCES/VEHICLES/ALLISON_FERRARI/approved/` (SIDE_L, FRONT3Q_L)',
          'Seedance 2.5 start_image, 4 s → 1.0 s', p,
          'drift physics (slip angle, counter-steer, smoke from the rear tyres); no contact; driver not revealed; no badges',
-         'Paint out the small yellow marks on the S23C frame before generating.' if sid == 'S23C' else None)
+         None)
 
 w('---\n## ACT V — The Eighth arrives, and the shoot starts over (0:51.5–1:05)\n')
 shot('S26', '0:51.5–0:52.5', 'Noelle lowers her glasses', [f'START `{f("S26_START")}`', f'END `{f("S26_END")}`'],
@@ -188,8 +188,7 @@ w('### S29 · 1:01–1:05 · Title card redlined SEVEN → EIGHT')
 w(f'- **Built and approved:** `{A["S29_poster_revised_plan"]["animation"]["file"]}` (4 s, Linda VO "I found a discrepancy" `05_AUDIO/VO/MAG7_S29_LINDA_DISCREPANCY_R01.mp3`). No generation.\n')
 
 w('---\n## Still to do before GATE 04\n')
-w('- Designed plate assets for IFALO UP and the seven hero plates (BBY TIGR exists).')
-w('- Paint out the small yellow marks on S23C.')
+w('- Plate assets built (`assets/plates/*_florida_plate.png`, pending approval); applied in post after each clip is generated.')
 w('- Allison\'s voice for S25 (pick + paid TTS; director approval).')
 w('- Director approval of the shots to generate, in the director\'s words (at most 2 jobs at a time).')
 open(os.path.join(HERE, 'MAG7_PROMPT_MANIFEST.md'), 'w').write('\n'.join(out) + '\n')

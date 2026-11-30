@@ -10,7 +10,7 @@ Tokens appended to every motion prompt:
 - [STYLE] Keep the exact rendering of the start frame: Miami graphic-novel illustration, ink contours, cel shading, magenta and orange sunset, purple shadows. No restyling.
 - [NEG] No text, letters, logos, badges, emblems, wordmarks or watermarks. No extra people, limbs or cars; no duplicated objects; no face or outfit changes.
 - [HOLD] Characters, cars, wardrobe and background stay exactly as in the frame(s); only the described motion happens.
-- Plates (BBY TIGR, IFALO UP, the seven hero plates) are replaced in post with designed plate assets; a smeared plate in the clip is acceptable.
+- Plates are replaced in post with the designed assets in `assets/plates/` (BBY_TIGR, IFALO_UP, FNE_PRNT, WEB_BOSS, FIND_ME, GT_LEADS, I_POST_4U, TIME_BAC, RNG_RNG); a smeared plate in the clip is acceptable.
 
 ## Running order
 
@@ -294,10 +294,9 @@ Each 2 s slot = ~0.9 s footfall (S13–S19, foot lands on the beat) + ~1.1 s low
 - **QA:** drift physics (slip angle, counter-steer, smoke from the rear tyres); no contact; driver not revealed; no badges
 
 ### S23C · 0:50.5–0:51.5 · Orbital drift 3: the Ferrari stops at an angle, nose ~3 ft from Noelle
-- **Frames:** START `02_STORYBOARD/ACT_04/MAG7_SHOT_23C_R05.png`
+- **Frames:** START `02_STORYBOARD/ACT_04/MAG7_SHOT_23C_R06.png`
 - **References:** `01_REFERENCES/VEHICLES/ALLISON_FERRARI/approved/` (SIDE_L, FRONT3Q_L)
 - **Method:** Seedance 2.5 start_image, 4 s → 1.0 s
-- **Notes:** Paint out the small yellow marks on the S23C frame before generating.
 - **Motion prompt (`MAG7_SHOT_23C_ANIM_R01`):** The Ferrari finishes its arc and stops, nose pointing at Noelle about 3 ft from her; the suspension settles, smoke drifts across the pavement, the tyre marks arc into the rear wheels. The group holds still. Wide static camera. [HOLD] [STYLE] [NEG]
 - **QA:** drift physics (slip angle, counter-steer, smoke from the rear tyres); no contact; driver not revealed; no badges
 
@@ -344,7 +343,6 @@ Each 2 s slot = ~0.9 s footfall (S13–S19, foot lands on the beat) + ~1.1 s low
 ---
 ## Still to do before GATE 04
 
-- Designed plate assets for IFALO UP and the seven hero plates (BBY TIGR exists).
-- Paint out the small yellow marks on S23C.
+- Plate assets built (`assets/plates/*_florida_plate.png`, pending approval); applied in post after each clip is generated.
 - Allison's voice for S25 (pick + paid TTS; director approval).
 - Director approval of the shots to generate, in the director's words (at most 2 jobs at a time).

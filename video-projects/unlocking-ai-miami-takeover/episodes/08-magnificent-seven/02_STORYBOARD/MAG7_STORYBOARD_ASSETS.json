@@ -704,10 +704,10 @@
     ]
   },
   "S23C": {
-    "file": "ACT_04/MAG7_SHOT_23C_R05.png",
-    "job": "0391455b-5491-4473-983d-bae213e5baa5",
-    "qa": "Tyre marks = R03's arc mirrored: start at the right edge mid-pavement, run left across the middle below the crew, arc up into the Ferrari's rear wheels.",
-    "status": "APPROVED by director 2026-11-30 (Gate 03, storyboard v4)",
+    "file": "ACT_04/MAG7_SHOT_23C_R06.png",
+    "job": "post (no generation): R05 painted locally by 06_EDIT/fix_s23c_marks.py",
+    "qa": "Yellow wheel centre caps (both wheels) painted hub grey; small fender badge filled with the surrounding paint. Nothing else changed.",
+    "status": "APPROVED fix by director 2026-11-30 (origin: R05 painted in post)",
     "retired": [
       [
         {
@@ -758,6 +758,12 @@
         "job": "8597d8d2-82b3-4b64-872c-6f524e54b9a1",
         "qa": "Tyre marks follow the drift smoke, sweeping from the foreground up and to the left into the rear wheels; old arc under the crew removed.",
         "status": "retired"
+      },
+      {
+        "file": "ACT_04/retired/MAG7_SHOT_23C_R05.png",
+        "job": "0391455b-5491-4473-983d-bae213e5baa5",
+        "qa": "Tyre marks = R03's arc mirrored: start at the right edge mid-pavement, run left across the middle below the crew, arc up into the Ferrari's rear wheels.",
+        "reason": "yellow wheel centre caps and fender badge"
       }
     ]
   },
@@ -1197,5 +1203,23 @@
     },
     "note": "voices not used elsewhere in the series",
     "status": "awaiting director pick"
+  },
+  "PLATE_ASSETS": {
+    "approved_by": "director 2026-11-30 (\"Designed licence-plate graphics for IFALO UP and the seven hero plates\")",
+    "build": "scripts/mag7_hero_plates.py (from assets/plates/BBY_TIGR_florida_plate.png, the user reference design: lettering cleared, new text in Anton)",
+    "files": {
+      "IFALO UP": "assets/plates/IFALO_UP_florida_plate.png",
+      "FNE PRNT": "assets/plates/FNE_PRNT_florida_plate.png",
+      "WEB BOSS": "assets/plates/WEB_BOSS_florida_plate.png",
+      "FIND ME": "assets/plates/FIND_ME_florida_plate.png",
+      "GT LEADS": "assets/plates/GT_LEADS_florida_plate.png",
+      "I POST 4U": "assets/plates/I_POST_4U_florida_plate.png",
+      "TIME BAC": "assets/plates/TIME_BAC_florida_plate.png",
+      "RNG RNG": "assets/plates/RNG_RNG_florida_plate.png"
+    },
+    "contact": "assets/plates/MAG7_PLATES_contact.png",
+    "blank": "assets/plates/BLANK_florida_plate.png",
+    "use": "replace the drawn plates in post on a polynomial-smoothed track, tinted from the plate bright pixels (CLAUDE.md plate rule)",
+    "status": "pending director approval"
   }
 }
