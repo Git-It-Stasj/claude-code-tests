@@ -36,8 +36,8 @@ Each 2 s slot = ~1 s foot hitting the pavement + ~1 s low-angle hero shot (groun
 - **S20** CUT.
 - **S21** (40–43) Lineup pan across the director's art (Noelle + seven), ending on Noelle.
 - **S22** (43–45) Low angle from the water: the eight along the barrier, looking out to sea (hero shot).
-- **S21P** (45–47.5) NEW: ensemble movie-poster card; title THE MAGNIFICENT SEVEN (set in post). Tyres start screeching during the poster.
-- **S23** (47.5–48.5) The group turns toward the screech.
+- **S21P** (45–47) NEW: plain black frame, THE MAGNIFICENT SEVEN, slow Ken Burns push-in on the words for 2 s (built in post). Allison's tyre screech comes in at the end and brings us back to S23.
+- **S23** (47–48.5) The group turns toward the screech.
 - **S23A–C** (48.5–51.5) Orbital drift: nose enters, IFALO UP rear sweep, stop ~3 ft from Noelle.
 
 ## Act V: The Eighth arrives, and the shoot starts over (00:51.5–01:05)
@@ -47,12 +47,13 @@ Each 2 s slot = ~1 s foot hitting the pavement + ~1 s low-angle hero shot (groun
 - The crew has to redo the ensemble shots with her:
 - **S27** (56–59) The same lineup pan, now nine.
 - **S28** (59–61) NEW: the S22 hero shot again, now with Allison in the line.
-- **S29** (61–65) NEW: the poster again with Allison. Linda (VO): "I found a discrepancy." SEVEN is highlighted like a contract under review, struck through in red, and EIGHT written in (all in post).
+- **S29** (61–65) NEW: the same black title card again. Linda (VO): "I found a discrepancy." SEVEN is highlighted like a contract under review, struck through in red, and EIGHT written in (all in post).
 
 ## Open items
 - Gate 03: approval of all frames marked pending in `MAG7_STORYBOARD_ASSETS.json`.
 - Timings above are a proposal; the added shots make Act IV–V tight (S23A–C 1 s each).
-- To generate: S21P poster art, S28 (S22 + Allison), S29 poster art with Allison. Titles, highlight and redline built in post. Linda VO line to record (voice Soraya).
+- S21P and S29 are post-built title cards (`06_EDIT/title_cards/`); nothing to generate. S28 generated (pending). Linda VO line to record (voice Soraya, paid, needs approval). S29 highlight/redline animation to build in post, timed to the VO.
+- The ensemble poster art (`ACT_04/MAG7_SHOT_21P_POSTER_R02.png`) is no longer in the edit; kept as an optional asset (thumbnail or end card).
 - Post: designed plate assets for IFALO UP and the seven hero plates; titles; small yellow marks on S23C.
 - Rewrite the per-shot briefs in `03_ANIMATION_PROMPTS/MAG7_PROMPT_MANIFEST.md` to the new numbering and new shots (S13H–S19H, S23A–C) before animation.
 - Optional: style unification between the soft S01–S19 frames and the bold ending.

@@ -23,7 +23,7 @@
 > | 7th | S12 Rachel | S19 Rachel | S06 / S13 |
 > Wheel shots: S06 starts on the empty pier; S07–S12 each start on the previous shot's END frame (the parked car), and the arriving car covers it. Frame files were renamed to the new shot numbers; `02_STORYBOARD/MAG7_STORYBOARD_ASSETS.json` keeps each `former_id`. The per-shot briefs below still carry the old numbering until they are rewritten.
 
-> **ENDING REVISION (director, 2026-11-30, latest).** S05: engines revving off-screen make Noelle turn. Edit order from 0:40: S21 pan → S22 lineup → **S21P** poster THE MAGNIFICENT SEVEN (tyre screech starts) → S23 turn → S23A–C drift → S26 → S24 → S25 → then the crew "re-shoots" the ensemble with Allison: S27 pan (nine) → **S28** (S22 + Allison) → **S29** poster with Allison; Linda VO "I found a discrepancy", SEVEN highlighted and redlined to EIGHT in post. S20 cut. Details: `02_STORYBOARD/MAG7_STORYLINE_2026-11-30.md`.
+> **ENDING REVISION (director, 2026-11-30, latest).** S05: engines revving off-screen make Noelle turn. Edit order from 0:40: S21 pan → S22 lineup → **S21P** black title card THE MAGNIFICENT SEVEN, 2 s Ken Burns push-in, built in post (tyre screech comes in at the end) → S23 turn → S23A–C drift → S26 → S24 → S25 → then the crew "re-shoots" the ensemble with Allison: S27 pan (nine) → **S28** (S22 + Allison) → **S29** the same black title card; Linda VO "I found a discrepancy", SEVEN highlighted and redlined to EIGHT in post. S20 cut. Details: `02_STORYBOARD/MAG7_STORYLINE_2026-11-30.md`.
 
 ## Shot table
 

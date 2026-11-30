@@ -452,8 +452,8 @@
       "S01-S19": "0-40 unchanged",
       "S21": "40-43",
       "S22": "43-45",
-      "S21P": "45-47.5 (screech from ~46.5)",
-      "S23": "47.5-48.5",
+      "S21P": "45-47 (black title card, Ken Burns; screech enters ~46.5)",
+      "S23": "47-48.5",
       "S23A": "48.5-49.5",
       "S23B": "49.5-50.5",
       "S23C": "50.5-51.5",
@@ -1062,23 +1062,16 @@
   },
   "hero_door_rule_director_2026-11-30": "All hero-insert doors open at normal height, swung outward and behind the character; only Sonny's McLaren door lifts. Eva's Rolls-Royce coach door is hinged aft of the driver, opens toward camera, Eva stands behind it. The camera sees the pearl-white exterior face of Eva's door, not the leather interior.",
   "S05_motion_note_director_2026-11-30": "Noelle turns in S05 because she hears engines revving (the first arrival approaching). SFX: engines revving off-screen right just before/at the turn.",
-  "S21P_poster_plan": {
-    "concept": "Original ensemble movie-poster key art in the spirit of a superhero team poster (no borrowed logos, title designs or characters): Noelle centre front, the seven around her, sunset Miami pier and skyline.",
-    "title": "THE MAGNIFICENT SEVEN set in post (generated text comes out garbled)",
-    "status": "pending director approval",
-    "file": "ACT_04/MAG7_SHOT_21P_POSTER_R01.png",
-    "job": "44a1a8f1-2811-412e-b08e-d2811a61527f",
-    "refs": [
-      "3d67053d (SEVEN_plus_Linda lineup)",
-      "68dbca06 (bold style)"
-    ],
-    "qa": "8 people, Noelle front centre, no text; empty sky top and dark band bottom for titles. Rachel drawn in a black suit (sheet: navy blazer, green trousers)."
-  },
   "S29_poster_revised_plan": {
-    "base": "S21P poster art with Allison added",
+    "base": "the S21P black title card (same look, so it reads as the same card re-issued)",
     "vo": "Linda (voice Soraya): \"I found a discrepancy.\"",
-    "graphic": "post: SEVEN gets a contract-review highlight, then a red strike-through and EIGHT written in red, like a tracked-changes redline",
-    "status": "not generated"
+    "graphic": "post: SEVEN highlighted yellow like a contract under review, then red strike-through, caret, EIGHT written in red",
+    "stills": [
+      "06_EDIT/title_cards/MAG7_S29_TITLE_HIGHLIGHT_R01.png",
+      "06_EDIT/title_cards/MAG7_S29_TITLE_REDLINE_EIGHT_R01.png"
+    ],
+    "animation": "to build in post, timed to the VO (not built yet)",
+    "status": "stills pending director approval; VO not recorded (paid, needs approval)"
   },
   "S28_plan": {
     "base": "S22 START R09 (low angle from the water, barrier to the knees)",
@@ -1087,5 +1080,32 @@
     "file": "ACT_05/MAG7_SHOT_28_START_R01.png",
     "job": "e290cff0-e569-44d4-bb7a-643b8a7ea7b3",
     "qa": "S22 R09 unchanged + Allison (red blouse, black pencil skirt) between Eva and Walter; 9 people."
+  },
+  "poster_art_optional": {
+    "concept": "Original ensemble movie-poster key art in the spirit of a superhero team poster (no borrowed logos, title designs or characters): Noelle centre front, the seven around her, sunset Miami pier and skyline.",
+    "title": "THE MAGNIFICENT SEVEN set in post (generated text comes out garbled)",
+    "status": "optional asset, NOT in the edit (S21P is now a black title card); possible uses: thumbnail or end card",
+    "file": "ACT_04/MAG7_SHOT_21P_POSTER_R02.png",
+    "job": "f775ca27-11b5-44ff-b03d-29982e6ab3eb",
+    "refs": [
+      "3d67053d (SEVEN_plus_Linda lineup)",
+      "68dbca06 (bold style)"
+    ],
+    "qa": "8 people, Noelle front centre, no text. Rachel fixed to her sheet: navy blazer, green trousers.",
+    "retired": [
+      {
+        "file": "ACT_04/retired/MAG7_SHOT_21P_POSTER_R01.png",
+        "job": "44a1a8f1-2811-412e-b08e-d2811a61527f",
+        "reason": "Rachel in a black suit instead of navy blazer and green trousers"
+      }
+    ]
+  },
+  "S21P_title_card": {
+    "director_note_2026-11-30": "Plain black frame with the words THE MAGNIFICENT SEVEN, slow Ken Burns / dolly-in on the words, 2 s, then Allison's screeching tyres come in and bring us back to S23 turn.",
+    "build": "post, no generation: 06_EDIT/title_cards/build_title_cards.py (Anton, centred, soft purple glow)",
+    "still": "06_EDIT/title_cards/MAG7_S21P_TITLE_SEVEN_R01.png",
+    "preview": "06_EDIT/title_cards/MAG7_S21P_TITLE_KENBURNS_2s_PREVIEW.mp4 (2.0 s, 30 fps, zoom 1.00 to 1.08, eased)",
+    "sound": "tyre screech enters near the end of the card and carries into S23",
+    "status": "pending director approval"
   }
 }
