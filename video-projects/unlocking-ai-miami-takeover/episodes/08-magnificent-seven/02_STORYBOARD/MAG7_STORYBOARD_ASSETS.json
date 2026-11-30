@@ -1081,31 +1081,29 @@
     "job": "e290cff0-e569-44d4-bb7a-643b8a7ea7b3",
     "qa": "S22 R09 unchanged + Allison (red blouse, black pencil skirt) between Eva and Walter; 9 people."
   },
-  "poster_art_optional": {
-    "concept": "Original ensemble movie-poster key art in the spirit of a superhero team poster (no borrowed logos, title designs or characters): Noelle centre front, the seven around her, sunset Miami pier and skyline.",
-    "title": "THE MAGNIFICENT SEVEN set in post (generated text comes out garbled)",
-    "status": "optional asset, NOT in the edit (S21P is now a black title card); possible uses: thumbnail or end card",
-    "file": "ACT_04/MAG7_SHOT_21P_POSTER_R02.png",
-    "job": "f775ca27-11b5-44ff-b03d-29982e6ab3eb",
-    "refs": [
-      "3d67053d (SEVEN_plus_Linda lineup)",
-      "68dbca06 (bold style)"
-    ],
-    "qa": "8 people, Noelle front centre, no text. Rachel fixed to her sheet: navy blazer, green trousers.",
-    "retired": [
-      {
-        "file": "ACT_04/retired/MAG7_SHOT_21P_POSTER_R01.png",
-        "job": "44a1a8f1-2811-412e-b08e-d2811a61527f",
-        "reason": "Rachel in a black suit instead of navy blazer and green trousers"
-      }
-    ]
-  },
   "S21P_title_card": {
     "director_note_2026-11-30": "Plain black frame with the words THE MAGNIFICENT SEVEN, slow Ken Burns / dolly-in on the words, 2 s, then Allison's screeching tyres come in and bring us back to S23 turn.",
     "build": "post, no generation: 06_EDIT/title_cards/build_title_cards.py (Anton, centred, soft purple glow)",
     "still": "06_EDIT/title_cards/MAG7_S21P_TITLE_SEVEN_R01.png",
     "preview": "06_EDIT/title_cards/MAG7_S21P_TITLE_KENBURNS_2s_PREVIEW.mp4 (2.0 s, 30 fps, zoom 1.00 to 1.08, eased)",
     "sound": "tyre screech enters near the end of the card and carries into S23",
-    "status": "pending director approval"
+    "status": "pending director approval",
+    "frame": "ACT_04/MAG7_SHOT_21P_TITLE_R01.png",
+    "replaces": {
+      "what": "ensemble poster art (R01, R02), retired, not in the edit",
+      "history": [
+        {
+          "file": "ACT_04/retired/MAG7_SHOT_21P_POSTER_R01.png",
+          "job": "44a1a8f1-2811-412e-b08e-d2811a61527f",
+          "reason": "Rachel in a black suit instead of navy blazer and green trousers"
+        },
+        {
+          "file": "ACT_04/retired/MAG7_SHOT_21P_POSTER_R02.png",
+          "job": "f775ca27-11b5-44ff-b03d-29982e6ab3eb",
+          "reason": "S21P replaced by the black title card (director, 2026-11-30)"
+        }
+      ],
+      "concept": "Original ensemble movie-poster key art in the spirit of a superhero team poster (no borrowed logos, title designs or characters): Noelle centre front, the seven around her, sunset Miami pier and skyline."
+    }
   }
 }
