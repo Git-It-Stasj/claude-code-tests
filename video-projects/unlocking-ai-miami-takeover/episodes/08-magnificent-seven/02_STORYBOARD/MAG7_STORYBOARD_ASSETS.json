@@ -1070,8 +1070,23 @@
       "06_EDIT/title_cards/MAG7_S29_TITLE_HIGHLIGHT_R01.png",
       "06_EDIT/title_cards/MAG7_S29_TITLE_REDLINE_EIGHT_R01.png"
     ],
-    "animation": "to build in post, timed to the VO (not built yet)",
-    "status": "S21P card and S29 stills approved by director 2026-11-30; VO recorded (take pending); highlight/redline animation not built yet",
+    "animation": {
+      "file": "06_EDIT/title_cards/MAG7_S29_TITLE_REDLINE_ANIM_R01.mp4",
+      "build": "06_EDIT/title_cards/build_s29_anim.py",
+      "duration_s": 4.0,
+      "timeline_s": {
+        "vo_in": 0.3,
+        "discrepancy_word": "~1.20-1.95",
+        "highlight_wipe": "1.20-1.75",
+        "strike": "2.30-2.55",
+        "eight_pop": "2.65-2.95",
+        "hold": "2.95-4.00"
+      },
+      "camera": "slow push 1.00 to 1.05",
+      "audio": "Linda VO muxed in (temp; final mix in the edit)",
+      "status": "pending director approval"
+    },
+    "status": "S29 animation built (pending approval)",
     "vo_take": {
       "file": "05_AUDIO/VO/MAG7_S29_LINDA_DISCREPANCY_R01.mp3",
       "job": "ced3f49c-546d-4f45-92b2-db9a8040e4a4",
@@ -1083,7 +1098,7 @@
         1.78
       ],
       "approved_by": "director 2026-11-30 (\"Approved, record Linda's VO line\")",
-      "status": "pending director approval of the take"
+      "status": "approved by director 2026-11-30"
     }
   },
   "S28_plan": {
