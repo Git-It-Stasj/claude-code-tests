@@ -947,8 +947,8 @@
     ]
   },
   "S16H": {
-    "file": "02_STORYBOARD/ACT_03/MAG7_SHOT_16H_STAN_HERO_R03.png",
-    "job_id": "501a3e8b-cf15-4735-b717-963b65b80dd9",
+    "file": "02_STORYBOARD/ACT_03/MAG7_SHOT_16H_STAN_HERO_R04.png",
+    "job_id": "f78d0eb2-bcde-448b-bd4d-a9b5d5c8fc35",
     "character": "STAN",
     "plate": "GT LEADS",
     "status": "pending director approval",
@@ -964,12 +964,17 @@
         "file": "02_STORYBOARD/ACT_03/retired/MAG7_SHOT_16H_STAN_HERO_R02.png",
         "job_id": "faf105dc-5857-4064-b41c-6b63eb7dfe5d",
         "reason": "rear did not match the Chiron; redrawn from director rear photo (upload c690b4b7-d31e-4a6e-8a5b-3ff458f6b120)"
+      },
+      {
+        "file": "02_STORYBOARD/ACT_03/retired/MAG7_SHOT_16H_STAN_HERO_R03.png",
+        "job_id": "501a3e8b-cf15-4735-b717-963b65b80dd9",
+        "reason": "open door but car side still showed the closed blue door"
       }
     ]
   },
   "S18H": {
-    "file": "02_STORYBOARD/ACT_03/MAG7_SHOT_18H_EVA_HERO_R03.png",
-    "job_id": "5eeb1401-525f-4012-94b9-850d89a5033d",
+    "file": "02_STORYBOARD/ACT_03/MAG7_SHOT_18H_EVA_HERO_R04.png",
+    "job_id": "170d3bd8-372d-45f3-8f23-a8bacba90986",
     "character": "EVA",
     "plate": "TIME BAC",
     "status": "pending director approval",
@@ -985,6 +990,11 @@
         "file": "02_STORYBOARD/ACT_03/retired/MAG7_SHOT_18H_EVA_HERO_R02.png",
         "job_id": "dc6c1a19-d958-434d-b9c5-0c587e389ef0",
         "reason": "coach door showed the leather interior; camera must see the pearl-white exterior; Eva to hold notebook and pen"
+      },
+      {
+        "file": "02_STORYBOARD/ACT_03/retired/MAG7_SHOT_18H_EVA_HERO_R03.png",
+        "job_id": "5eeb1401-525f-4012-94b9-850d89a5033d",
+        "reason": "door window shape wrong; rear had a sedan trunk bump (director refs uploads ce57aa40 door, 20d833cc side)"
       }
     ]
   },
