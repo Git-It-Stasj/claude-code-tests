@@ -1245,22 +1245,25 @@
     "revision": "R02 2026-11-30: director asked for all plates to look like the original BBY TIGR. R01 (Anton lettering) retired to assets/plates/retired/*_R01_anton.png"
   },
   "S06_S12_postbuilt": {
-    "status": "R01 built (0 credits); awaiting director review",
+    "status": "R02 built (0 credits); awaiting director review",
     "method": "scripts/mag7_wheel_rollin.py: car cut from approved END frame (diff vs CAM_WHEEL_EMPTY_R02), slid in nose-first from screen-right over the previous END frame; constant speed to 1.2 s, braking, stop on the END pose at 1.65 s, hold to 2.0 s; rim turns CCW by distance/rolling radius and lands at 0 deg; body nose-dip + damped settle; off-screen inked nose cap; 10-sample motion blur. Last frame = END frame exactly.",
     "clips": [
-      "04_GENERATED_CLIPS/post_built/MAG7_SHOT_06_POSTBUILT_R01.mp4",
-      "04_GENERATED_CLIPS/post_built/MAG7_SHOT_07_POSTBUILT_R01.mp4",
-      "04_GENERATED_CLIPS/post_built/MAG7_SHOT_08_POSTBUILT_R01.mp4",
-      "04_GENERATED_CLIPS/post_built/MAG7_SHOT_09_POSTBUILT_R01.mp4",
-      "04_GENERATED_CLIPS/post_built/MAG7_SHOT_10_POSTBUILT_R01.mp4",
-      "04_GENERATED_CLIPS/post_built/MAG7_SHOT_11_POSTBUILT_R01.mp4",
-      "04_GENERATED_CLIPS/post_built/MAG7_SHOT_12_POSTBUILT_R01.mp4"
+      "04_GENERATED_CLIPS/post_built/MAG7_SHOT_06_POSTBUILT_R02.mp4",
+      "04_GENERATED_CLIPS/post_built/MAG7_SHOT_07_POSTBUILT_R02.mp4",
+      "04_GENERATED_CLIPS/post_built/MAG7_SHOT_08_POSTBUILT_R02.mp4",
+      "04_GENERATED_CLIPS/post_built/MAG7_SHOT_09_POSTBUILT_R02.mp4",
+      "04_GENERATED_CLIPS/post_built/MAG7_SHOT_10_POSTBUILT_R02.mp4",
+      "04_GENERATED_CLIPS/post_built/MAG7_SHOT_11_POSTBUILT_R02.mp4",
+      "04_GENERATED_CLIPS/post_built/MAG7_SHOT_12_POSTBUILT_R02.mp4"
     ],
-    "sequence": "04_GENERATED_CLIPS/post_built/MAG7_S06-S12_POSTBUILT_SEQ_R01.mp4 (14.0 s, 752x1344, 24 fps)",
+    "sequence": "04_GENERATED_CLIPS/post_built/MAG7_S06-S12_POSTBUILT_SEQ_R02.mp4 (14.0 s, 752x1344, 24 fps)",
     "known_issues": [
-      "coloured brake calipers (S08 red, S09 blue, others subtle) rotate with the rim while moving; correct at rest",
-      "no camera ease-back (would jump at each cut, since each START is the previous END at full frame)"
+      "coloured brake calipers rotate with the rim while moving; correct at rest",
+      "camera dolly-out not built: director to choose punch-in per cut (A) or one continuous pull-back (B)",
+      "last frame shows the empty-plate background instead of the END frame background (same scene, avoids flicker at cuts)"
     ],
-    "paid_fallback": "S06-S12 Seedance 2.0/2.5 720p test (queue indices 15-28) ON HOLD pending director review of this version (2026-11-30)"
+    "paid_fallback": "S06-S12 Seedance 2.0/2.5 720p test (queue indices 15-28) ON HOLD pending director review of this version (2026-11-30)",
+    "revision": "R02 (director notes 2026-11-30): clean car cut-outs (pier wall no longer travels with the hoods), layered scene on one background, ocean waves, covered car dissolves above the new one; wheels anti-clockwise (verified by spoke tracking). R01 superseded.",
+    "preview_with_revs": "04_GENERATED_CLIPS/post_built/MAG7_S05-S12_POSTBUILT_REVS_PREVIEW_R02.mp4 (S05 as storyboard stills until the engine test returns)"
   }
 }
