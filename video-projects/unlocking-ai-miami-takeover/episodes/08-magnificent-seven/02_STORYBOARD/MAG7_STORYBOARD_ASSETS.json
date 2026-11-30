@@ -168,7 +168,7 @@
   "S19_END": {
     "file": "ACT_03/MAG7_SHOT_19_END_R01.png",
     "job": "a6ec079d-e36d-45f7-ab76-8c5d574b0e8c",
-    "qa": "SOFT FAIL: Linda red skirt and black patent pump correct, but the swan-wing door's hinges are drawn on its free (rear) edge; recommend 1-credit retake",
+    "qa": "PASS (corrected 2026-11-30): hinges sit on the door's front edge where it meets the body, correct for a front-hinged swan-wing door seen from behind; earlier soft-fail note was a misread. Minor stylisation: hinges drawn as exposed brackets.",
     "status": "pending director approval"
   },
   "S13-19_START": "Not generated: per-car door-opening frames (no foot) to follow, or post-built from the END frames by removing the foot."
