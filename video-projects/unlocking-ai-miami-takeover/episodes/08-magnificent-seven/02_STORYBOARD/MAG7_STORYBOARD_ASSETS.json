@@ -230,36 +230,6 @@
     "qa": "Seven employees by the barrier, count 7, each recognizable.",
     "status": "pending director approval"
   },
-  "S21_START": {
-    "file": "ACT_04/MAG7_SHOT_21_START_R01.png",
-    "job": "0231a99a-010a-408b-8af4-02513321de29",
-    "qa": "HERO_A: count 8, Noelle front centre, gaze screen-left, parked row behind, headroom for title. The group hides Noelle's yellow car (nearest in the row).",
-    "status": "pending director approval"
-  },
-  "S22_START": {
-    "file": "ACT_04/MAG7_SHOT_22_START_R03.png",
-    "job": "b826f1d1-f6c8-4047-a018-50711f0a03e7",
-    "qa": "Built from S21: the eight people in place (drift goes around them), low curb per plate R02, ruby Ferrari sideways at the far end with tyre marks only behind it; lane toward camera clean. Noelle's I-heart-AI shirt restored.",
-    "status": "pending director approval",
-    "retired": [
-      {
-        "file": "ACT_04/retired/MAG7_SHOT_22_START_R01.png",
-        "job": "5a691e5f-03ef-4a73-973e-1a607c511ef3",
-        "qa": "Director: tyre marks ahead of the car before it reaches the midpoint; no people in frame."
-      },
-      {
-        "file": "ACT_04/retired/MAG7_SHOT_22_START_R02.png",
-        "job": "27a9f2d9-10fb-4d38-9703-a81564529748",
-        "qa": "FAIL (self-caught): Noelle's shirt graphic lost."
-      }
-    ]
-  },
-  "S22_END": {
-    "file": "ACT_04/MAG7_SHOT_22_END_R01.png",
-    "job": "b4dd9f34-0319-46b7-88a8-fd4267066a72",
-    "qa": "Ferrari at far end of the row, smoke drifting; parked cars unchanged. Open question: the ruby Ferrari stops in the near lane, while S27 parks it at the far end of the row.",
-    "status": "pending director approval"
-  },
   "S24_END": {
     "file": "ACT_05/MAG7_SHOT_24_END_R02.png",
     "job": "b1e74633-a451-41fe-914d-f59ddcb3ce61",
@@ -287,23 +257,6 @@
     "job": "2e2678fe-63d7-4a74-b41e-1711f455a088",
     "qa": "Noelle close-up, sunglasses on, mouth closed, facing screen-right; existing master hair (v2 curls withdrawn).",
     "status": "pending director approval"
-  },
-  "S27_START": {
-    "file": "ACT_05/MAG7_SHOT_27_START_R01.png",
-    "job": "ebd53e25-3e4b-4357-b4cc-9a3d2dd73522",
-    "qa": "HERO_B: built from S21; count 9, Allison slotted between Penny and Walter, poses match S21, ruby Ferrari at far end of the row.",
-    "status": "pending director approval"
-  },
-  "S23_END": {
-    "file": "ACT_04/MAG7_SHOT_23_END_R02.png",
-    "status": "pending director approval",
-    "retired_R01": {
-      "job": "60a5bf8e-b763-46a4-a51c-d8016aba4220",
-      "qa": "FAIL: tyre smoke reads as a surf wave breaking over the lot; several heads still face screen-left.",
-      "file": "ACT_04/retired/MAG7_SHOT_23_END_R01.png"
-    },
-    "job": "9ed121f2-02b7-43fd-8cea-da25fc60d919",
-    "qa": "HERO_A_TURNED built from S21: positions and poses match, all eight heads turned screen-right, faint low tyre-smoke haze at the far end of the row (animation can thicken it)."
   },
   "S24_START": {
     "file": "ACT_05/MAG7_SHOT_24_START_R02.png",
@@ -337,5 +290,125 @@
     "note": "Director: Noelle's glasses reaction (S26) plays after the Ferrari stops and before Allison steps out. Shot IDs kept; the edit follows this order."
   },
   "S22_END_brief_director_2026-11-30": "Allison's Ferrari drifts around the 8 people and finishes with its rear end facing camera, licence plate 'IFALO UP' (Florida plate, replaced in post with a designed plate asset like BBY TIGR).",
-  "S25_START_brief_director_2026-11-30": "Camera on the Ferrari's right side; Allison steps out on the far side with the car between her and camera; same wave."
+  "S25_START_brief_director_2026-11-30": "Camera on the Ferrari's right side; Allison steps out on the far side with the car between her and camera; same wave.",
+  "lineup_direction_director_2026-11-30": {
+    "note": "Ensemble hero = the director's wide lineup art (everyone looking up over the ocean). 9:16 shows it as a slow lateral pan ending on Noelle; 16:9 can use the art unchanged. Allison drifts around the line and stops right in front of Noelle (who is at the head of the line). S26 plays after the car stops, before Allison steps out.",
+    "user_refs": {
+      "SEVEN_supplied": {
+        "file": "01_REFERENCES/ENSEMBLE_USER/MAG7_USER_LINEUP_SEVEN.png",
+        "media": "916f3639-8c44-4845-a864-7b98f9935483",
+        "note": "Supplied with 6 employees + Noelle (Linda missing)."
+      },
+      "EIGHT_supplied": {
+        "file": "01_REFERENCES/ENSEMBLE_USER/MAG7_USER_LINEUP_EIGHT.png",
+        "media": "c4cdf7bb-4776-489f-90c1-b2c8eb070909",
+        "note": "Used unchanged for S27. 2172x724: needs an upscale before final 1080x1920 output."
+      },
+      "SEVEN_plus_Linda": {
+        "file": "01_REFERENCES/ENSEMBLE_USER/MAG7_LINEUP_SEVEN_PLUS_LINDA_R01.png",
+        "job": "3d67053d-cc29-41be-80df-217f0279266c",
+        "origin": "model edit of the director's SEVEN image (director chose 'Add Linda'), 21:9 2k",
+        "qa": "8 people; Linda added between Eva and Noelle; other faces/outfits hold."
+      }
+    },
+    "retired_frames": {
+      "S21_START": {
+        "file": "ACT_04/retired/MAG7_SHOT_21_START_R01.png",
+        "job": "0231a99a-010a-408b-8af4-02513321de29",
+        "qa": "HERO_A: count 8, Noelle front centre, gaze screen-left, parked row behind, headroom for title. The group hides Noelle's yellow car (nearest in the row).",
+        "status": "retired",
+        "retired_reason": "Superseded by the director lineup direction (2026-11-30)."
+      },
+      "S22_START": {
+        "file": "ACT_04/retired/MAG7_SHOT_22_START_R03.png",
+        "job": "b826f1d1-f6c8-4047-a018-50711f0a03e7",
+        "qa": "Built from S21: the eight people in place (drift goes around them), low curb per plate R02, ruby Ferrari sideways at the far end with tyre marks only behind it; lane toward camera clean. Noelle's I-heart-AI shirt restored.",
+        "status": "retired",
+        "retired": [
+          {
+            "file": "ACT_04/retired/MAG7_SHOT_22_START_R01.png",
+            "job": "5a691e5f-03ef-4a73-973e-1a607c511ef3",
+            "qa": "Director: tyre marks ahead of the car before it reaches the midpoint; no people in frame."
+          },
+          {
+            "file": "ACT_04/retired/MAG7_SHOT_22_START_R02.png",
+            "job": "27a9f2d9-10fb-4d38-9703-a81564529748",
+            "qa": "FAIL (self-caught): Noelle's shirt graphic lost."
+          }
+        ],
+        "retired_reason": "Superseded by the director lineup direction (2026-11-30)."
+      },
+      "S22_END": {
+        "file": "ACT_04/retired/MAG7_SHOT_22_END_R01.png",
+        "job": "b4dd9f34-0319-46b7-88a8-fd4267066a72",
+        "qa": "Ferrari at far end of the row, smoke drifting; parked cars unchanged. Open question: the ruby Ferrari stops in the near lane, while S27 parks it at the far end of the row.",
+        "status": "retired",
+        "retired_reason": "Superseded by the director lineup direction (2026-11-30)."
+      },
+      "S23_END": {
+        "file": "ACT_04/retired/MAG7_SHOT_23_END_R02.png",
+        "status": "retired",
+        "retired_R01": {
+          "job": "60a5bf8e-b763-46a4-a51c-d8016aba4220",
+          "qa": "FAIL: tyre smoke reads as a surf wave breaking over the lot; several heads still face screen-left.",
+          "file": "ACT_04/retired/MAG7_SHOT_23_END_R01.png"
+        },
+        "job": "9ed121f2-02b7-43fd-8cea-da25fc60d919",
+        "qa": "HERO_A_TURNED built from S21: positions and poses match, all eight heads turned screen-right, faint low tyre-smoke haze at the far end of the row (animation can thicken it).",
+        "retired_reason": "Superseded by the director lineup direction (2026-11-30)."
+      },
+      "S27_START": {
+        "file": "ACT_05/retired/MAG7_SHOT_27_START_R01.png",
+        "job": "ebd53e25-3e4b-4357-b4cc-9a3d2dd73522",
+        "qa": "HERO_B: built from S21; count 9, Allison slotted between Penny and Walter, poses match S21, ruby Ferrari at far end of the row.",
+        "status": "retired",
+        "retired_reason": "Superseded by the director lineup direction (2026-11-30)."
+      }
+    },
+    "abandoned_job": {
+      "job": "042746c4-e073-4f81-b9a0-83f588097e52",
+      "note": "Earlier S22 END attempt (old layout) stuck in progress for 20+ min; superseded, not used."
+    }
+  },
+  "S21_PAN": {
+    "start": "ACT_04/MAG7_SHOT_21_PAN_START_R01.png",
+    "end": "ACT_04/MAG7_SHOT_21_PAN_END_R01.png",
+    "source": "SEVEN_plus_Linda",
+    "method": "post-built lateral pan, left to right, ending on Noelle; title THE MAGNIFICENT SEVEN in post",
+    "status": "pending director approval"
+  },
+  "S22_START": {
+    "file": "ACT_04/MAG7_SHOT_22_START_R04.png",
+    "job": "ef795541-5104-4123-ba41-df48de648936",
+    "qa": "Eight in one diagonal line, Noelle nearest at the head, gazing out over the ocean; low curb; ruby Ferrari entering sideways far right, clean pavement ahead of it. Note: Noelle wears heels here (earlier frames: white sneakers).",
+    "status": "pending director approval"
+  },
+  "S22_END": {
+    "file": "ACT_04/MAG7_SHOT_22_END_R04.png",
+    "job": "447bf064-2294-4629-bebd-bfcda109abe6",
+    "qa": "Ferrari drifted around the line, stopped in front of Noelle, rear to camera, plate reads IFALO UP (replace in post with a designed plate). Rear emblem removed (R03 b9ac20d6 had a horse badge). People sit slightly higher/smaller than in START: align in post or use a dissolve-free method at animation.",
+    "retired_R03": {
+      "file": "ACT_04/retired/MAG7_SHOT_22_END_R03.png",
+      "job": "b9ac20d6-ad82-4079-8dc4-d27a51fc2c4e",
+      "qa": "FAIL (self-caught): rear emblem visible."
+    },
+    "status": "pending director approval"
+  },
+  "S23_PAN": {
+    "start": "ACT_04/MAG7_SHOT_23_PAN_START_R01.png",
+    "end": "ACT_04/MAG7_SHOT_23_PAN_END_R01.png",
+    "source": {
+      "file": "ACT_04/MAG7_SHOT_23_LINEUP_R01.png",
+      "job": "60a5c17e-ff61-4f76-8e5c-fb7b7efe7d8a"
+    },
+    "qa": "Same lineup; everyone's gaze dropped down-left to the car, surprised; Noelle intrigued half-smile, mouth closed.",
+    "status": "pending director approval"
+  },
+  "S27_PAN": {
+    "start": "ACT_05/MAG7_SHOT_27_PAN_START_R01.png",
+    "end": "ACT_05/MAG7_SHOT_27_PAN_END_R01.png",
+    "source": "EIGHT_supplied (unchanged)",
+    "method": "same pan as S21; title SEVEN struck, EIGHT written in, in post",
+    "status": "pending director approval"
+  }
 }
