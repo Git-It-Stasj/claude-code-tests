@@ -237,10 +237,22 @@
     "status": "pending director approval"
   },
   "S22_START": {
-    "file": "ACT_04/MAG7_SHOT_22_START_R01.png",
-    "job": "5a691e5f-03ef-4a73-973e-1a607c511ef3",
-    "qa": "Ruby Ferrari entering the lane sideways, smoke from rear tyres; parked row static.",
-    "status": "pending director approval"
+    "file": "ACT_04/MAG7_SHOT_22_START_R03.png",
+    "job": "b826f1d1-f6c8-4047-a018-50711f0a03e7",
+    "qa": "Built from S21: the eight people in place (drift goes around them), low curb per plate R02, ruby Ferrari sideways at the far end with tyre marks only behind it; lane toward camera clean. Noelle's I-heart-AI shirt restored.",
+    "status": "pending director approval",
+    "retired": [
+      {
+        "file": "ACT_04/retired/MAG7_SHOT_22_START_R01.png",
+        "job": "5a691e5f-03ef-4a73-973e-1a607c511ef3",
+        "qa": "Director: tyre marks ahead of the car before it reaches the midpoint; no people in frame."
+      },
+      {
+        "file": "ACT_04/retired/MAG7_SHOT_22_START_R02.png",
+        "job": "27a9f2d9-10fb-4d38-9703-a81564529748",
+        "qa": "FAIL (self-caught): Noelle's shirt graphic lost."
+      }
+    ]
   },
   "S22_END": {
     "file": "ACT_04/MAG7_SHOT_22_END_R01.png",
@@ -260,10 +272,15 @@
     }
   },
   "S25_START": {
-    "file": "ACT_05/MAG7_SHOT_25_START_R01.png",
-    "job": "19c72641-a1d9-4555-93be-8351eca86da7",
-    "qa": "Allison full body beside the ruby Ferrari, grin toward screen-left; identity per sheet.",
-    "status": "pending director approval"
+    "file": "ACT_05/MAG7_SHOT_25_START_R02.png",
+    "job": "af716610-4eac-4ff2-bb4e-8e207e99d169",
+    "qa": "Camera on the Ferrari's right side; car between camera and Allison, who stands up out of the far-side driver door with the same wave and grin. Lower half of frame is empty pavement (crop/push-in room).",
+    "status": "pending director approval",
+    "retired_R01": {
+      "file": "ACT_05/retired/MAG7_SHOT_25_START_R01.png",
+      "job": "19c72641-a1d9-4555-93be-8351eca86da7",
+      "qa": "Director: camera must be on the right side with the car between Allison and camera."
+    }
   },
   "S26_START": {
     "file": "ACT_05/MAG7_SHOT_26_START_R01.png",
@@ -305,5 +322,20 @@
     "qa": "Glasses tipped down at the hinge with fingers (a pinch, not a one-finger slide), eyes visible toward screen-right, eyebrow raised, closed-mouth smile.",
     "status": "pending director approval"
   },
-  "pier_edge_rule_director_2026-11-30": "The pier edge in front of the parked cars is a low ~6 in curb, not a tall wall."
+  "pier_edge_rule_director_2026-11-30": "The pier edge in front of the parked cars is a low ~6 in curb, not a tall wall.",
+  "edit_order_director_2026-11-30": {
+    "order": [
+      "S20",
+      "S21",
+      "S22",
+      "S23",
+      "S26",
+      "S24",
+      "S25",
+      "S27"
+    ],
+    "note": "Director: Noelle's glasses reaction (S26) plays after the Ferrari stops and before Allison steps out. Shot IDs kept; the edit follows this order."
+  },
+  "S22_END_brief_director_2026-11-30": "Allison's Ferrari drifts around the 8 people and finishes with its rear end facing camera, licence plate 'IFALO UP' (Florida plate, replaced in post with a designed plate asset like BBY TIGR).",
+  "S25_START_brief_director_2026-11-30": "Camera on the Ferrari's right side; Allison steps out on the far side with the car between her and camera; same wave."
 }
