@@ -295,10 +295,10 @@
     }
   },
   "S20_START": {
-    "file": "ACT_04/MAG7_SHOT_20_START_R02.png",
+    "file": "ACT_04/retired/MAG7_SHOT_20_START_R02.png",
     "job": "168f122a-8d3b-43db-8afa-2ea0a4f8b0c6",
     "qa": "Barrier lowered to the film standard (24 in, as S25).",
-    "status": "pending director approval",
+    "status": "CUT by director 2026-11-30: the ensemble opens on the lineup (S21)",
     "retired": [
       {
         "file": "ACT_04/retired/MAG7_SHOT_20_START_R01.png",
@@ -309,20 +309,28 @@
     ]
   },
   "S24_END": {
-    "file": "ACT_05/MAG7_SHOT_24_END_R02.png",
-    "job": "b1e74633-a451-41fe-914d-f59ddcb3ce61",
-    "qa": "Footwear master framing; pump planted, bare leg with black pencil-skirt hem (matches S25/S27), smoke wisps; wheel blocks the view past the door.",
+    "file": "ACT_05/MAG7_SHOT_24_END_R03.png",
+    "job": "895eb96b-8d43-45e9-8a0d-16829902096d",
+    "qa": "Redrawn in the bold comic lineup style; composition unchanged.",
     "status": "pending director approval",
-    "retired_R01": {
-      "file": "ACT_05/retired/MAG7_SHOT_24_END_R01.png",
-      "job": "a02908ba-c714-4b65-ac7e-01d92ef920ec",
-      "qa": "FAIL (self-caught): black trousers; Allison wears a pencil skirt in S25/S27."
-    }
+    "retired": [
+      {
+        "file": "ACT_05/retired/MAG7_SHOT_24_END_R01.png",
+        "job": "a02908ba-c714-4b65-ac7e-01d92ef920ec",
+        "qa": "FAIL (self-caught): black trousers; Allison wears a pencil skirt in S25/S27."
+      },
+      {
+        "file": "ACT_05/retired/MAG7_SHOT_24_END_R02.png",
+        "job": "b1e74633-a451-41fe-914d-f59ddcb3ce61",
+        "qa": "Footwear master framing; pump planted, bare leg with black pencil-skirt hem (matches S25/S27), smoke wisps; wheel blocks the view past the door.",
+        "status": "retired"
+      }
+    ]
   },
   "S25_START": {
-    "file": "ACT_05/MAG7_SHOT_25_START_R04.png",
-    "job": "f1bc91c6-1d34-4f08-a2ff-fce17f8f8eec",
-    "qa": "Background now open water with only a sliver of skyline at the left edge; barrier height unchanged (the film standard).",
+    "file": "ACT_05/MAG7_SHOT_25_START_R05.png",
+    "job": "db533a94-7984-4583-ba5d-3c625f19535c",
+    "qa": "Redrawn in the bold comic lineup style; composition unchanged. Water view, skyline sliver left, standard barrier.",
     "status": "pending director approval",
     "retired": [
       {
@@ -340,24 +348,37 @@
         "job": "14f9a8ea-d35a-4095-9e63-e3735ae52a12",
         "qa": "Reverse side per director: nose to screen-right, camera faces inland (sun off-screen, warm light from camera side), Art Deco skyline and palms behind; car between camera and Allison, who stands out of the far-side driver door with the same wave and grin. Lower ~40% is empty pavement (room for a crop/push-in).",
         "status": "retired"
+      },
+      {
+        "file": "ACT_05/retired/MAG7_SHOT_25_START_R04.png",
+        "job": "f1bc91c6-1d34-4f08-a2ff-fce17f8f8eec",
+        "qa": "Background now open water with only a sliver of skyline at the left edge; barrier height unchanged (the film standard).",
+        "status": "retired"
       }
     ]
   },
   "S24_START": {
-    "file": "ACT_05/MAG7_SHOT_24_START_R02.png",
-    "job": "7bd8017a-2c20-438d-8692-7ac87cd3c71b",
-    "qa": "Same framing as S24 END; pump in the footwell, skirt hem, pavement empty.",
+    "file": "ACT_05/MAG7_SHOT_24_START_R03.png",
+    "job": "7171e90d-643e-44a3-81c6-f869f7c248ae",
+    "qa": "Redrawn in the bold comic lineup style; composition unchanged.",
     "status": "pending director approval",
-    "retired_R01": {
-      "file": "ACT_05/retired/MAG7_SHOT_24_START_R01.png",
-      "job": "3e8ea190-7b4d-4ee7-8f12-2d27bd47caa0",
-      "qa": "FAIL (self-caught): black trousers; Allison wears a pencil skirt in S25/S27."
-    }
+    "retired": [
+      {
+        "file": "ACT_05/retired/MAG7_SHOT_24_START_R01.png",
+        "job": "3e8ea190-7b4d-4ee7-8f12-2d27bd47caa0",
+        "qa": "FAIL (self-caught): black trousers; Allison wears a pencil skirt in S25/S27."
+      },
+      {
+        "file": "ACT_05/retired/MAG7_SHOT_24_START_R02.png",
+        "job": "7bd8017a-2c20-438d-8692-7ac87cd3c71b",
+        "qa": "Same framing as S24 END; pump in the footwell, skirt hem, pavement empty.",
+        "status": "retired"
+      }
+    ]
   },
   "pier_edge_rule_director_2026-11-30": "The pier edge in front of the parked cars is a low ~6 in curb, not a tall wall.",
   "edit_order_director_2026-11-30": {
     "order": [
-      "S20",
       "S21",
       "S22",
       "S23",
@@ -369,7 +390,7 @@
       "S25",
       "S27"
     ],
-    "note": "S22 is the START lineup only; the drift is S23A-C, camera tracking the group as the Ferrari orbits behind and around them."
+    "note": "S20 cut: the ensemble opens on the lineup. S22 is the START lineup; the drift is S23A-C."
   },
   "S22_END_brief_director_2026-11-30": "Allison's Ferrari drifts around the 8 people and finishes with its rear end facing camera, licence plate 'IFALO UP' (Florida plate, replaced in post with a designed plate asset like BBY TIGR).",
   "S25_START_brief_director_2026-11-30": "Camera on the Ferrari's right side; Allison steps out on the far side with the car between her and camera; same wave.",
