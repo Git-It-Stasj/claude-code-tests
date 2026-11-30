@@ -14,8 +14,11 @@ R02 (director notes 2026-11-30: pier wall stuck to the hoods; ocean should move)
     1.65 s, hold to 2.0 s. Rim turns anti-clockwise by distance / rolling radius and lands at 0 deg
     (spokes as in the END frame). Braking nose-dip and damped settle on the body only. Off-screen
     rounded, inked nose cap (the END frames crop each nose). 10-sample motion blur, 180-degree shutter.
-Input frames are never modified. Writes 04_GENERATED_CLIPS/post_built/MAG7_SHOT_<NN>_POSTBUILT_R02.mp4
-(752x1344, 24 fps, 2.0 s) and the 14 s sequence MAG7_S06-S12_POSTBUILT_SEQ_R02.mp4.
+  - Camera (director 2026-11-30, option B): one slow pull-back across all seven shots, 1.15x at the
+    start of S06 easing out to 1.0x (the approved framing) as Rachel parks at the end of S12. Pivot at
+    wheel-hub height, frame centre. Applied after compositing, on the global 14 s clock.
+Input frames are never modified. Writes 04_GENERATED_CLIPS/post_built/MAG7_SHOT_<NN>_POSTBUILT_R03.mp4
+(752x1344, 24 fps, 2.0 s) and the 14 s sequence MAG7_S06-S12_POSTBUILT_SEQ_R03.mp4.
 Usage: python3 scripts/mag7_wheel_rollin.py"""
 import os, subprocess
 import numpy as np, cv2
@@ -25,7 +28,7 @@ EP = os.path.join(ROOT, 'episodes/08-magnificent-seven')
 EMPTY = os.path.join(EP, '01_REFERENCES/CAMERA_MASTERS/CAM_WHEEL_EMPTY_R02.png')
 END = os.path.join(EP, '02_STORYBOARD/ACT_02/MAG7_SHOT_%02d_END_R01.png')
 OUT = os.path.join(EP, '04_GENERATED_CLIPS/post_built')
-REV = 'R02'
+REV = 'R03'
 FPS, DUR, T_BRAKE, T_STOP = 24, 2.0, 1.2, 1.65
 SUB, SHUTTER = 10, 0.5
 TYRE_K = 1.19                    # tyre outer radius / rim radius (measured on S06: 272 / 229)
@@ -180,6 +183,17 @@ def render(prev, car, ocean, T0):
         frames.append(np.clip(acc / SUB, 0, 255).astype(np.uint8))
     return frames
 
+Z0, SEQ_DUR, PIVOT = 1.15, 7 * 2.0, (376.0, 775.0)
+
+def dolly(frame, T):
+    """Pull-back on the sequence clock T (0 = start of S06, 14 = end of S12)."""
+    u = np.clip(T / (SEQ_DUR - 1 / FPS), 0, 1); e = u * u * (3 - 2 * u)      # ease in and out
+    z = Z0 + (1.0 - Z0) * e
+    px, py = PIVOT
+    M = np.float32([[z, 0, px - z * px], [0, z, py - z * py]])
+    return cv2.warpAffine(frame, M, (frame.shape[1], frame.shape[0]), flags=cv2.INTER_LANCZOS4,
+                          borderMode=cv2.BORDER_REFLECT)
+
 def write(path, frames):
     H, W = frames[0].shape[:2]
     p = subprocess.Popen(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'bgr24',
@@ -197,6 +211,7 @@ if __name__ == '__main__':
         car = Car(n, empty)
         if not only or n in only:
             frames = render(prev, car, ocean, (n - 6) * DUR)
+            frames = [dolly(f, (n - 6) * DUR + k / FPS) for k, f in enumerate(frames)]
             write(os.path.join(OUT, f'MAG7_SHOT_{n:02d}_POSTBUILT_{REV}.mp4'), frames); seq += frames
             print('S%02d wheel (%.0f,%.0f) rim %.0f tyre %.0f travel %d px' % (n, car.cx, car.cy, car.r, car.R, car.D))
         prev = car

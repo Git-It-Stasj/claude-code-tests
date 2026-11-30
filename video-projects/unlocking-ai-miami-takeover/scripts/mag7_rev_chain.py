@@ -30,8 +30,8 @@ REVS = [
     ('RACHEL_LAMBO',  12, 'rachel_scream.mp3', '567af99b-7538-4703-b88e-9bb56a8617ef', 27.2, 'Mazda RX-8 RENESIS rev (high-revving)'),
 ]
 LINDA_IN_S05 = 0.3            # seconds into S05: the rev that makes Noelle turn
-SEQ = 'MAG7_S06-S12_POSTBUILT_SEQ_R02.mp4'                 # post-built roll-ins to preview over
-PREVIEW = 'MAG7_S05-S12_POSTBUILT_REVS_PREVIEW_R02.mp4'
+SEQ = 'MAG7_S06-S12_POSTBUILT_SEQ_R03.mp4'                 # post-built roll-ins to preview over
+PREVIEW = 'MAG7_S05-S12_POSTBUILT_REVS_PREVIEW_R03.mp4'
 
 def load(path, start, dur):
     raw = subprocess.run(['ffmpeg', '-v', 'error', '-ss', str(start), '-t', str(dur), '-i', path, '-ac', '2',
