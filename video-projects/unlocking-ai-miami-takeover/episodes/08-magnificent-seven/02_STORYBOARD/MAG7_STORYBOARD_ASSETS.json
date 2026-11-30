@@ -1356,5 +1356,40 @@
         "reason": "superseded by R02"
       }
     ]
+  },
+  "ENGINE_TEST_S01_S05": {
+    "status": "T01 complete (15 of 15 clips); awaiting director engine choice",
+    "scope": "director-approved paid test: S01-S05 on Seedance 2.0 720p, Seedance 2.5 720p (omni_reference) and Kling 4.0 (image-to-video), 9:16, no audio. S06-S12 paid renders (queue indices 15-28) ON HOLD until an engine is chosen (director 2026-11-30).",
+    "clips": [
+      "04_GENERATED_CLIPS/model_test/MAG7_SHOT_S01_seedance_2_0_T01.mp4",
+      "04_GENERATED_CLIPS/model_test/MAG7_SHOT_S01_seedance_2_5_T01.mp4",
+      "04_GENERATED_CLIPS/model_test/MAG7_SHOT_S01_kling4_0_T01.mp4",
+      "04_GENERATED_CLIPS/model_test/MAG7_SHOT_S02_seedance_2_0_T01.mp4",
+      "04_GENERATED_CLIPS/model_test/MAG7_SHOT_S02_seedance_2_5_T01.mp4",
+      "04_GENERATED_CLIPS/model_test/MAG7_SHOT_S02_kling4_0_T01.mp4",
+      "04_GENERATED_CLIPS/model_test/MAG7_SHOT_S03_seedance_2_0_T01.mp4",
+      "04_GENERATED_CLIPS/model_test/MAG7_SHOT_S03_seedance_2_5_T01.mp4",
+      "04_GENERATED_CLIPS/model_test/MAG7_SHOT_S03_kling4_0_T01.mp4",
+      "04_GENERATED_CLIPS/model_test/MAG7_SHOT_S04_seedance_2_0_T01.mp4",
+      "04_GENERATED_CLIPS/model_test/MAG7_SHOT_S04_seedance_2_5_T01.mp4",
+      "04_GENERATED_CLIPS/model_test/MAG7_SHOT_S04_kling4_0_T01.mp4",
+      "04_GENERATED_CLIPS/model_test/MAG7_SHOT_S05_seedance_2_0_T01.mp4",
+      "04_GENERATED_CLIPS/model_test/MAG7_SHOT_S05_seedance_2_5_T01.mp4",
+      "04_GENERATED_CLIPS/model_test/MAG7_SHOT_S05_kling4_0_T01.mp4"
+    ],
+    "comparison_reel": "04_GENERATED_CLIPS/model_test/MAG7_S01-S05_ENGINE_COMPARE_T01.mp4 (3-up, 21.2 s; built by scripts/mag7_model_compare.py)",
+    "S05_in_rev_chain_previews": [
+      "04_GENERATED_CLIPS/model_test/MAG7_S05-S12_REVS_S05-seedance_2_0_T01_PREVIEW_R03.mp4",
+      "04_GENERATED_CLIPS/model_test/MAG7_S05-S12_REVS_S05-seedance_2_5_T01_PREVIEW_R03.mp4",
+      "04_GENERATED_CLIPS/model_test/MAG7_S05-S12_REVS_S05-kling4_0_T01_PREVIEW_R03.mp4"
+    ],
+    "review_notes_T01": [
+      "S01: the three engines move the camera differently; Seedance 2.5 and Kling keep the gate posts and palms of the start frame closer.",
+      "S02: all three hold the BBY TIGR plate legibly; Seedance 2.5 lets the car pull away further.",
+      "S03: all three similar; car and driver hold their shape.",
+      "S04: timing differs mid-shot (Kling still at the door at 2 s, Seedance 2.5 already walking); all three reach the end pose.",
+      "S05: Seedance 2.0 and Kling turn Noelle within the first 2 s (the S05 slot); Seedance 2.5 turns late and has not turned by 2 s, and its last frame leaves the I-heart-AI shirt mostly covered (differs from the END frame)."
+    ],
+    "note": "Clip names normalised to MAG7_SHOT_S0N_<model>_T01.mp4 (S04 Kling and S05 Seedance 2.0 were first saved as MAG7_SHOT_0N_...)."
   }
 }

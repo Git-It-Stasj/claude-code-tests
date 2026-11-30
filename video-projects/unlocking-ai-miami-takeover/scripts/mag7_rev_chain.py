@@ -12,7 +12,9 @@ replace them at GATE 05. Sources and trims are listed in REVS below and in the c
 Writes 05_AUDIO/ENGINES/TEMP/MAG7_REV_<CAR>_TEMP_R01.wav (one trimmed rev each),
 05_AUDIO/ENGINES/MAG7_REV_CHAIN_S05-S12_TEMP_R01.wav (the chain, starting at S05 = 0:10)
 and a preview: S05 storyboard frames (2 s) + the post-built S06-S12 roll-ins with the chain.
-Usage: python3 scripts/mag7_rev_chain.py <folder with the downloaded library mp3s>"""
+Optional: a generated S05 clip as the 2nd argument replaces the two storyboard stills with the clip's first
+2 s (the S05 slot), so the rev and Noelle's turn can be judged together; the output is named after the clip.
+Usage: python3 scripts/mag7_rev_chain.py <folder with the downloaded library mp3s> [S05 clip]"""
 import os, sys, subprocess
 import numpy as np
 
@@ -75,11 +77,20 @@ if __name__ == '__main__':
     pb = os.path.join(EP, '04_GENERATED_CLIPS/post_built')
     s5 = [os.path.join(EP, '02_STORYBOARD/ACT_01/MAG7_SHOT_05_START_R03.png'),
           os.path.join(EP, '02_STORYBOARD/ACT_01/MAG7_SHOT_05_END_R02.png')]
-    out = os.path.join(pb, PREVIEW)
-    flt = ('[0:v]scale=752:1344,setsar=1,fps=24[a];[1:v]scale=752:1344,setsar=1,fps=24[b];'
-           '[2:v]fps=24,setsar=1[c];[a][b][c]concat=n=3:v=1:a=0[v]')
-    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-loop', '1', '-t', '1', '-i', s5[0], '-loop', '1', '-t', '1', '-i', s5[1],
-                    '-i', os.path.join(pb, SEQ), '-i', chain,
-                    '-filter_complex', flt, '-map', '[v]', '-map', '3:a', '-c:v', 'libx264', '-crf', '18',
+    s05 = sys.argv[2] if len(sys.argv) > 2 else None
+    if s05:                                                 # generated S05 clip, first 2 s (the S05 slot)
+        tag = os.path.basename(s05).replace('MAG7_SHOT_S05_', '').replace('.mp4', '')
+        out = os.path.join(EP, '04_GENERATED_CLIPS/model_test', PREVIEW.replace('POSTBUILT_REVS', f'REVS_S05-{tag}'))
+        ins = ['-t', str(SLOT), '-i', s05]
+        flt = ('[0:v]scale=752:1344,setsar=1,fps=24[a];[1:v]fps=24,setsar=1[c];[a][c]concat=n=2:v=1:a=0[v]')
+        amap = '2:a'
+    else:
+        out = os.path.join(pb, PREVIEW)
+        ins = ['-loop', '1', '-t', '1', '-i', s5[0], '-loop', '1', '-t', '1', '-i', s5[1]]
+        flt = ('[0:v]scale=752:1344,setsar=1,fps=24[a];[1:v]scale=752:1344,setsar=1,fps=24[b];'
+               '[2:v]fps=24,setsar=1[c];[a][b][c]concat=n=3:v=1:a=0[v]')
+        amap = '3:a'
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', *ins, '-i', os.path.join(pb, SEQ), '-i', chain,
+                    '-filter_complex', flt, '-map', '[v]', '-map', amap, '-c:v', 'libx264', '-crf', '18',
                     '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k', '-shortest', out], check=True)
     print(out)
