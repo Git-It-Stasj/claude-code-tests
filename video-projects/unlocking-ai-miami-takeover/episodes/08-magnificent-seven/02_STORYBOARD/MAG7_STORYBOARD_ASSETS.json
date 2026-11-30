@@ -240,14 +240,19 @@
   "S22_END": {
     "file": "ACT_04/MAG7_SHOT_22_END_R01.png",
     "job": "b4dd9f34-0319-46b7-88a8-fd4267066a72",
-    "qa": "Ferrari at far end of the row, smoke drifting; parked cars unchanged.",
+    "qa": "Ferrari at far end of the row, smoke drifting; parked cars unchanged. Open question: the ruby Ferrari stops in the near lane, while S27 parks it at the far end of the row.",
     "status": "pending director approval"
   },
   "S24_END": {
-    "file": "ACT_05/MAG7_SHOT_24_END_R01.png",
-    "job": "a02908ba-c714-4b65-ac7e-01d92ef920ec",
-    "qa": "Footwear master framing; ruby door open, black pointed pump planted, smoke wisps; wheel blocks the view past the door.",
-    "status": "pending director approval"
+    "file": "ACT_05/MAG7_SHOT_24_END_R02.png",
+    "job": "b1e74633-a451-41fe-914d-f59ddcb3ce61",
+    "qa": "Footwear master framing; pump planted, bare leg with black pencil-skirt hem (matches S25/S27), smoke wisps; wheel blocks the view past the door.",
+    "status": "pending director approval",
+    "retired_R01": {
+      "file": "ACT_05/retired/MAG7_SHOT_24_END_R01.png",
+      "job": "a02908ba-c714-4b65-ac7e-01d92ef920ec",
+      "qa": "FAIL (self-caught): black trousers; Allison wears a pencil skirt in S25/S27."
+    }
   },
   "S25_START": {
     "file": "ACT_05/MAG7_SHOT_25_START_R01.png",
@@ -279,10 +284,15 @@
     "qa": "HERO_A_TURNED built from S21: positions and poses match, all eight heads turned screen-right, faint low tyre-smoke haze at the far end of the row (animation can thicken it)."
   },
   "S24_START": {
-    "file": "ACT_05/MAG7_SHOT_24_START_R01.png",
-    "job": "3e8ea190-7b4d-4ee7-8f12-2d27bd47caa0",
-    "qa": "Same framing as S24 END; pump in the footwell, pavement empty.",
-    "status": "pending director approval"
+    "file": "ACT_05/MAG7_SHOT_24_START_R02.png",
+    "job": "7bd8017a-2c20-438d-8692-7ac87cd3c71b",
+    "qa": "Same framing as S24 END; pump in the footwell, skirt hem, pavement empty.",
+    "status": "pending director approval",
+    "retired_R01": {
+      "file": "ACT_05/retired/MAG7_SHOT_24_START_R01.png",
+      "job": "3e8ea190-7b4d-4ee7-8f12-2d27bd47caa0",
+      "qa": "FAIL (self-caught): black trousers; Allison wears a pencil skirt in S25/S27."
+    }
   },
   "S26_END": {
     "file": "ACT_05/MAG7_SHOT_26_END_R01.png",
