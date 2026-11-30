@@ -130,10 +130,16 @@
     "status": "pending director approval"
   },
   "S14_END": {
-    "file": "ACT_03/MAG7_SHOT_14_END_R01.png",
-    "job": "f2aa2385-6636-4ff8-81d8-d128b5987f9e",
-    "qa": "PASS: Eva pink trousers, black stiletto; rear-hinged coach door at right, red interior",
-    "status": "pending director approval"
+    "file": "ACT_03/MAG7_SHOT_14_END_R02.png",
+    "job": "ac10899f-819f-4aeb-a3d7-42b5bef0453e",
+    "qa": "PASS: rear-hinged coach door seen edge-on at right (painted leading edge, sliver of red inner panel)",
+    "status": "pending director approval",
+    "retired_R01": {
+      "file": "ACT_03/retired/MAG7_SHOT_14_END_R01.png",
+      "job": "f2aa2385-6636-4ff8-81d8-d128b5987f9e",
+      "qa": "PASS: Eva pink trousers, black stiletto; rear-hinged coach door at right, red interior",
+      "status": "RETIRED: director 2026-11-30, door inside drawn squashed instead of showing its edge"
+    }
   },
   "S15_END": {
     "file": "ACT_03/MAG7_SHOT_15_END_R01.png",
