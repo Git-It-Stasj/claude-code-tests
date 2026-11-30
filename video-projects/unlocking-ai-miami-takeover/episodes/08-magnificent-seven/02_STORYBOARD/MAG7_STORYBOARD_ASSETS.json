@@ -107,19 +107,19 @@
     "file": "ACT_02/MAG7_SHOT_10_END_R01.png",
     "job": "9b5f9145-af34-4974-9b02-daa3648a2388",
     "qa": "PASS: Penny, emerald, red caliper",
-    "status": "pending director approval"
+    "status": "APPROVED by director 2026-11-30"
   },
   "S11_END": {
     "file": "ACT_02/MAG7_SHOT_11_END_R01.png",
     "job": "e42882a0-b495-41e7-ad2c-36b459664565",
     "qa": "PASS: Walter, matches WHEEL_FL",
-    "status": "pending director approval"
+    "status": "APPROVED by director 2026-11-30"
   },
   "S12_END": {
     "file": "ACT_02/MAG7_SHOT_12_END_R01.png",
     "job": "7ee2eb6f-577b-4d8e-9b45-fafcaad6bd55",
     "qa": "PASS: Linda, matches WHEEL_FL",
-    "status": "pending director approval"
+    "status": "APPROVED by director 2026-11-30"
   },
   "S06-12_START": "shared: 01_REFERENCES/CAMERA_MASTERS/CAM_WHEEL_EMPTY_R02.png",
   "stop_position_rule_director_2026-11-30": "Cars never stop with the nose against the pier wall; leave a gap of open pavement. Applies to all later shots (parked row, ensemble, hero poses).",
@@ -127,13 +127,13 @@
     "file": "ACT_03/MAG7_SHOT_13_END_R01.png",
     "job": "10e2064d-e362-46ae-86dc-c072bd0d2246",
     "qa": "PASS: = approved footwear master example (Rachel), job 10e2064d-e362-46ae-86dc-c072bd0d2246",
-    "status": "pending director approval"
+    "status": "APPROVED by director 2026-11-30"
   },
   "S14_END": {
     "file": "ACT_03/MAG7_SHOT_14_END_R02.png",
     "job": "ac10899f-819f-4aeb-a3d7-42b5bef0453e",
     "qa": "PASS: rear-hinged coach door seen edge-on at right (painted leading edge, sliver of red inner panel)",
-    "status": "pending director approval",
+    "status": "APPROVED by director 2026-11-30",
     "retired_R01": {
       "file": "ACT_03/retired/MAG7_SHOT_14_END_R01.png",
       "job": "f2aa2385-6636-4ff8-81d8-d128b5987f9e",
@@ -145,72 +145,149 @@
     "file": "ACT_03/MAG7_SHOT_15_END_R01.png",
     "job": "938d28a6-b907-49f4-b657-c03a438a9b38",
     "qa": "PASS: Sonny red trouser leg, black penny loafer; dihedral door raised up and forward",
-    "status": "pending director approval"
+    "status": "APPROVED by director 2026-11-30"
   },
   "S16_END": {
     "file": "ACT_03/MAG7_SHOT_16_END_R01.png",
     "job": "b7a86ccf-2d1d-476b-b935-f7edd0aa93eb",
     "qa": "PASS: Stan charcoal trousers, navy sock, tan brogue; tan interior, blue caliper",
-    "status": "pending director approval"
+    "status": "APPROVED by director 2026-11-30"
   },
   "S17_END": {
     "file": "ACT_03/MAG7_SHOT_17_END_R01.png",
     "job": "0023ee24-6905-4165-907e-805775429c1e",
     "qa": "PASS: Penny green trousers, teal flat; red caliper",
-    "status": "pending director approval"
+    "status": "APPROVED by director 2026-11-30"
   },
   "S18_END": {
     "file": "ACT_03/MAG7_SHOT_18_END_R01.png",
     "job": "e03baf81-1914-49e1-b4e9-a070f410b474",
     "qa": "PASS: Walter grey trousers, black derby; bucket seat and red cage bar",
-    "status": "pending director approval"
+    "status": "APPROVED by director 2026-11-30"
   },
   "S19_END": {
     "file": "ACT_03/MAG7_SHOT_19_END_R01.png",
     "job": "a6ec079d-e36d-45f7-ab76-8c5d574b0e8c",
     "qa": "PASS (corrected 2026-11-30): hinges sit on the door's front edge where it meets the body, correct for a front-hinged swan-wing door seen from behind; earlier soft-fail note was a misread. Minor stylisation: hinges drawn as exposed brackets.",
-    "status": "pending director approval"
+    "status": "APPROVED by director 2026-11-30"
   },
   "S13_START": {
     "file": "ACT_03/MAG7_SHOT_13_START_R01.png",
     "job": "c9712847-48ad-40bd-81cf-e4dd4f917d8d",
     "qa": "PASS: same framing as END, door open, no foot (= approved empty footwear master)",
-    "status": "pending director approval"
+    "status": "APPROVED by director 2026-11-30"
   },
   "S14_START": {
     "file": "ACT_03/MAG7_SHOT_14_START_R01.png",
     "job": "0493bd3e-b17f-4c17-9ae7-46788720957f",
     "qa": "PASS: same framing as END, door open, no foot",
-    "status": "pending director approval"
+    "status": "APPROVED by director 2026-11-30"
   },
   "S15_START": {
     "file": "ACT_03/MAG7_SHOT_15_START_R01.png",
     "job": "1a361cd9-d2f3-4745-bbe4-fd664baab604",
     "qa": "PASS: same framing as END, door open, no foot",
-    "status": "pending director approval"
+    "status": "APPROVED by director 2026-11-30"
   },
   "S16_START": {
     "file": "ACT_03/MAG7_SHOT_16_START_R01.png",
     "job": "bcd7938f-8dbe-46ab-bdde-0a8abfda112f",
     "qa": "PASS: same framing as END, door open, no foot",
-    "status": "pending director approval"
+    "status": "APPROVED by director 2026-11-30"
   },
   "S17_START": {
     "file": "ACT_03/MAG7_SHOT_17_START_R01.png",
     "job": "7380a3c5-da6c-43a2-8cfa-172fb89f19a0",
     "qa": "PASS: same framing as END, door open, no foot",
-    "status": "pending director approval"
+    "status": "APPROVED by director 2026-11-30"
   },
   "S18_START": {
     "file": "ACT_03/MAG7_SHOT_18_START_R01.png",
     "job": "5ac3d702-1a5e-4bfb-92b1-ceedf61e7765",
     "qa": "PASS: same framing as END, door open, no foot",
-    "status": "pending director approval"
+    "status": "APPROVED by director 2026-11-30"
   },
   "S19_START": {
     "file": "ACT_03/MAG7_SHOT_19_START_R01.png",
     "job": "f9b83048-9912-42ea-9197-569f784882c5",
     "qa": "PASS: same framing as END, door open, no foot",
+    "status": "APPROVED by director 2026-11-30"
+  },
+  "PARKED_ROW_PLATE": {
+    "file": "ACT_04/MAG7_PARKED_ROW_PLATE_R01.png",
+    "job": "44c68f0d-f90f-4fe5-bf69-6ef814ae3333",
+    "qa": "8 cars nose-in toward the ocean with a gap to the wall; lane on the right for the drift. Near to far: yellow, black, white, scarlet, blue, green, silver, aubergine. Model added painted parking lines.",
+    "status": "pending director approval"
+  },
+  "S20_START": {
+    "file": "ACT_04/MAG7_SHOT_20_START_R01.png",
+    "job": "31a0e096-17f1-401a-b07d-b4e21fa3086e",
+    "qa": "Seven employees by the barrier, count 7, each recognizable.",
+    "status": "pending director approval"
+  },
+  "S21_START": {
+    "file": "ACT_04/MAG7_SHOT_21_START_R01.png",
+    "job": "0231a99a-010a-408b-8af4-02513321de29",
+    "qa": "HERO_A: count 8, Noelle front centre, gaze screen-left, parked row behind, headroom for title. The group hides Noelle's yellow car (nearest in the row).",
+    "status": "pending director approval"
+  },
+  "S22_START": {
+    "file": "ACT_04/MAG7_SHOT_22_START_R01.png",
+    "job": "5a691e5f-03ef-4a73-973e-1a607c511ef3",
+    "qa": "Ruby Ferrari entering the lane sideways, smoke from rear tyres; parked row static.",
+    "status": "pending director approval"
+  },
+  "S22_END": {
+    "file": "ACT_04/MAG7_SHOT_22_END_R01.png",
+    "job": "b4dd9f34-0319-46b7-88a8-fd4267066a72",
+    "qa": "Ferrari at far end of the row, smoke drifting; parked cars unchanged.",
+    "status": "pending director approval"
+  },
+  "S24_END": {
+    "file": "ACT_05/MAG7_SHOT_24_END_R01.png",
+    "job": "a02908ba-c714-4b65-ac7e-01d92ef920ec",
+    "qa": "Footwear master framing; ruby door open, black pointed pump planted, smoke wisps; wheel blocks the view past the door.",
+    "status": "pending director approval"
+  },
+  "S25_START": {
+    "file": "ACT_05/MAG7_SHOT_25_START_R01.png",
+    "job": "19c72641-a1d9-4555-93be-8351eca86da7",
+    "qa": "Allison full body beside the ruby Ferrari, grin toward screen-left; identity per sheet.",
+    "status": "pending director approval"
+  },
+  "S26_START": {
+    "file": "ACT_05/MAG7_SHOT_26_START_R01.png",
+    "job": "2e2678fe-63d7-4a74-b41e-1711f455a088",
+    "qa": "Noelle close-up, sunglasses on, mouth closed, facing screen-right; existing master hair (v2 curls withdrawn).",
+    "status": "pending director approval"
+  },
+  "S27_START": {
+    "file": "ACT_05/MAG7_SHOT_27_START_R01.png",
+    "job": "ebd53e25-3e4b-4357-b4cc-9a3d2dd73522",
+    "qa": "HERO_B: built from S21; count 9, Allison slotted between Penny and Walter, poses match S21, ruby Ferrari at far end of the row.",
+    "status": "pending director approval"
+  },
+  "S23_END": {
+    "file": "ACT_04/MAG7_SHOT_23_END_R02.png",
+    "status": "pending director approval",
+    "retired_R01": {
+      "job": "60a5bf8e-b763-46a4-a51c-d8016aba4220",
+      "qa": "FAIL: tyre smoke reads as a surf wave breaking over the lot; several heads still face screen-left.",
+      "file": "ACT_04/retired/MAG7_SHOT_23_END_R01.png"
+    },
+    "job": "9ed121f2-02b7-43fd-8cea-da25fc60d919",
+    "qa": "HERO_A_TURNED built from S21: positions and poses match, all eight heads turned screen-right, faint low tyre-smoke haze at the far end of the row (animation can thicken it)."
+  },
+  "S24_START": {
+    "file": "ACT_05/MAG7_SHOT_24_START_R01.png",
+    "job": "3e8ea190-7b4d-4ee7-8f12-2d27bd47caa0",
+    "qa": "Same framing as S24 END; pump in the footwell, pavement empty.",
+    "status": "pending director approval"
+  },
+  "S26_END": {
+    "file": "ACT_05/MAG7_SHOT_26_END_R01.png",
+    "job": "76a0b36d-ea2a-4208-83c9-9155c73802b9",
+    "qa": "Glasses tipped down at the hinge with fingers (a pinch, not a one-finger slide), eyes visible toward screen-right, eyebrow raised, closed-mouth smile.",
     "status": "pending director approval"
   }
 }
