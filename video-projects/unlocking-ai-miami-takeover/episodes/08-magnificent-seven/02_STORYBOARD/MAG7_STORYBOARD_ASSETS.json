@@ -419,7 +419,7 @@
   "edit_order_director_2026-11-30": {
     "order": [
       "S21",
-      "S22",
+      "S21P",
       "S23",
       "S23A",
       "S23B",
@@ -427,9 +427,39 @@
       "S26",
       "S24",
       "S25",
-      "S27"
+      "S28",
+      "S29"
     ],
-    "note": "S20 cut: the ensemble opens on the lineup. S22 is the START lineup; the drift is S23A-C."
+    "prev": {
+      "order": [
+        "S21",
+        "S22",
+        "S23",
+        "S23A",
+        "S23B",
+        "S23C",
+        "S26",
+        "S24",
+        "S25",
+        "S27"
+      ],
+      "note": "S20 cut: the ensemble opens on the lineup. S22 is the START lineup; the drift is S23A-C."
+    },
+    "note": "Director 2026-11-30 (later): after the lineup pan, an ensemble movie-poster card THE MAGNIFICENT SEVEN (S21P); tyre screech heard during the poster leads into S23 turn. S22 lineup moves to the end as S28 (same shot with Allison added). S29 = the poster revised: Linda VO \"I found a discrepancy\", SEVEN highlighted like a contract review and redlined to EIGHT. S27 nine-pan replaced by S28+S29 (assumed; confirm).",
+    "timing_proposal_s": {
+      "S01-S19": "0-40 unchanged",
+      "S21": "40-44",
+      "S21P": "44-47 (screech from ~46)",
+      "S23": "47-48.5",
+      "S23A": "48.5-49.5",
+      "S23B": "49.5-50.5",
+      "S23C": "50.5-52",
+      "S26": "52-53.5",
+      "S24": "53.5-54.5",
+      "S25": "54.5-57.5",
+      "S28": "57.5-60",
+      "S29": "60-65"
+    }
   },
   "S22_END_brief_director_2026-11-30": "Allison's Ferrari drifts around the 8 people and finishes with its rear end facing camera, licence plate 'IFALO UP' (Florida plate, replaced in post with a designed plate asset like BBY TIGR).",
   "S25_START_brief_director_2026-11-30": "Camera on the Ferrari's right side; Allison steps out on the far side with the car between her and camera; same wave.",
@@ -1026,5 +1056,22 @@
       }
     ]
   },
-  "hero_door_rule_director_2026-11-30": "All hero-insert doors open at normal height, swung outward and behind the character; only Sonny's McLaren door lifts. Eva's Rolls-Royce coach door is hinged aft of the driver, opens toward camera, Eva stands behind it. The camera sees the pearl-white exterior face of Eva's door, not the leather interior."
+  "hero_door_rule_director_2026-11-30": "All hero-insert doors open at normal height, swung outward and behind the character; only Sonny's McLaren door lifts. Eva's Rolls-Royce coach door is hinged aft of the driver, opens toward camera, Eva stands behind it. The camera sees the pearl-white exterior face of Eva's door, not the leather interior.",
+  "S05_motion_note_director_2026-11-30": "Noelle turns in S05 because she hears engines revving (the first arrival approaching). SFX: engines revving off-screen right just before/at the turn.",
+  "S21P_poster_plan": {
+    "concept": "Original ensemble movie-poster key art in the spirit of a superhero team poster (no borrowed logos, title designs or characters): Noelle centre front, the seven around her, sunset Miami pier and skyline.",
+    "title": "THE MAGNIFICENT SEVEN set in post (generated text comes out garbled)",
+    "status": "not generated; awaiting director approval of scope"
+  },
+  "S29_poster_revised_plan": {
+    "base": "S21P poster art with Allison added",
+    "vo": "Linda (voice Soraya): \"I found a discrepancy.\"",
+    "graphic": "post: SEVEN gets a contract-review highlight, then a red strike-through and EIGHT written in red, like a tracked-changes redline",
+    "status": "not generated"
+  },
+  "S28_plan": {
+    "base": "S22 START R09 (low angle from the water, barrier to the knees)",
+    "change": "Allison added to the lineup",
+    "status": "not generated"
+  }
 }

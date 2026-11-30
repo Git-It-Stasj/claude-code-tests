@@ -23,6 +23,8 @@
 > | 7th | S12 Rachel | S19 Rachel | S06 / S13 |
 > Wheel shots: S06 starts on the empty pier; S07–S12 each start on the previous shot's END frame (the parked car), and the arriving car covers it. Frame files were renamed to the new shot numbers; `02_STORYBOARD/MAG7_STORYBOARD_ASSETS.json` keeps each `former_id`. The per-shot briefs below still carry the old numbering until they are rewritten.
 
+> **ENDING REVISION (director, 2026-11-30, later).** S05: engines revving off-screen make Noelle turn. Edit order from 0:40: S21 lineup pan → **S21P** poster card THE MAGNIFICENT SEVEN (tyre screech starts during it) → S23 turn → S23A–C drift → S26 → S24 → S25 → **S28** (S22 low angle from the water, now with Allison) → **S29** poster with Allison; Linda VO "I found a discrepancy", SEVEN highlighted and redlined to EIGHT in post. S20 cut; S22 moves to the end as S28; S27 nine-pan replaced by S28 + S29. Details: `02_STORYBOARD/MAG7_STORYLINE_2026-11-30.md`.
+
 ## Shot table
 
 | Shot | Time | Beat | Frames to supply | Method |
