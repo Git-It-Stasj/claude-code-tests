@@ -7,7 +7,7 @@
       "file": "CAM_WHEEL_EMPTY_R02.png",
       "job": "2ff2c702-3301-4f0a-a9db-37fc7c90885a",
       "qa": "PASS: horizon and background match the example",
-      "status": "pending director approval"
+      "status": "APPROVED by director 2026-11-30"
     },
     "EXAMPLE": {
       "file": "CAM_WHEEL_EXAMPLE_RACHEL_R01.png",
@@ -18,7 +18,7 @@
         "RACHEL SIDE_L ab432076"
       ],
       "qa": "PASS: Y-fork 5-spoke, black caliper, centred; black paint picks up purple sunset reflections",
-      "status": "pending director approval"
+      "status": "APPROVED by director 2026-11-30"
     },
     "retired": [
       {
@@ -35,7 +35,7 @@
       "file": "CAM_FOOTWEAR_EMPTY_R02.png",
       "job": "2760d5d4-722d-4c63-bd07-3f7871776e88",
       "qa": "SOFT PASS: sill height and horizon match the example, door drawn a little larger",
-      "status": "pending director approval"
+      "status": "REJECTED by director 2026-11-30"
     },
     "EXAMPLE": {
       "file": "CAM_FOOTWEAR_EXAMPLE_RACHEL_R01.png",
@@ -46,7 +46,7 @@
         "RACHEL SHEET 7f802c3e"
       ],
       "qa": "PASS: green cropped trousers and teal pointed flat match Rachel's sheet; sole flat on pavement",
-      "status": "pending director approval"
+      "status": "REJECTED by director 2026-11-30"
     },
     "retired": [
       {
@@ -54,6 +54,7 @@
         "job": "85a3e5c0-0324-435a-b0ee-9fd477b13ab1",
         "reason": "wider framing than the example; did not match"
       }
-    ]
+    ],
+    "director_feedback": "The footwear frames show the pier past the door, which is physically impossible: the whole front of the car (front wheel onward) sits in front of the door hinge, so it must block that view."
   }
 }

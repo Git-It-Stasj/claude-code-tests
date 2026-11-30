@@ -1,0 +1,94 @@
+{
+  "_note": "MAG7 Gate 03 storyboard frames, gpt_image_2_6 medium. Director approved generating S01-05 and S06-12 on 2026-11-30.",
+  "S01_START": {
+    "file": "ACT_01/MAG7_SHOT_01_START_R01.png",
+    "job": "15c206a9-65ea-477f-b077-d4fc2cf658da",
+    "qa": "PASS: aerial with the yellow car entering at screen-right; the aerial still shows its own palms (director kept the aerial)",
+    "status": "pending director approval"
+  },
+  "S02_START": {
+    "file": "ACT_01/MAG7_SHOT_02_START_R01.png",
+    "job": "cb82a7e5-65e7-4413-8f29-e77cca69771e",
+    "qa": "SOFT PASS: low rear 3/4 from the driver side on ROAD R03; car heads into depth along the barrier more than toward screen-left; driver's curls not visible; plate blank for BBY TIGR",
+    "status": "pending director approval"
+  },
+  "S03_START": {
+    "file": "ACT_01/MAG7_SHOT_03_START_R01.png",
+    "job": "b672d793-61fe-4c73-b783-d2a0703e87a4",
+    "qa": "PASS: car slightly right of its stop, Noelle visible driving",
+    "status": "pending director approval"
+  },
+  "S03_END": {
+    "file": "ACT_01/MAG7_SHOT_03_END_R01.png",
+    "job": "cd4228e2-da57-424e-9809-8d95466a8285",
+    "qa": "PASS: STOP R02 composition with Noelle seated",
+    "status": "pending director approval"
+  },
+  "S04_START": {
+    "file": "ACT_01/MAG7_SHOT_04_START_R01.png",
+    "job": "d6c02c7b-daca-4083-9027-f71a64c11729",
+    "qa": "PASS: front-hinged door open toward camera, Noelle stepping out",
+    "status": "pending director approval"
+  },
+  "S04_END": {
+    "file": "ACT_01/MAG7_SHOT_04_END_R01.png",
+    "job": "282de626-f449-4695-937e-6cb3d5088b03",
+    "qa": "PASS: standing beside closed door, looking toward the ocean",
+    "status": "pending director approval"
+  },
+  "S05_START": {
+    "file": "ACT_01/MAG7_SHOT_05_START_R01.png",
+    "job": "fb422067-5b5e-4805-be77-1373bf6bd004",
+    "qa": "PASS: medium shot, looking to screen-left",
+    "status": "pending director approval"
+  },
+  "S05_END": {
+    "file": "ACT_01/MAG7_SHOT_05_END_R01.png",
+    "job": "e4e05ce0-5d6e-472d-90fe-024663855f42",
+    "qa": "PASS: turned to screen-right, knowing smile; she sits a little more centred than in START",
+    "status": "pending director approval"
+  },
+  "S06_END": {
+    "file": "ACT_02/MAG7_SHOT_06_END_R01.png",
+    "job": "153e347e-2758-49a2-95e0-ee536f440a3e",
+    "qa": "PASS: = Gate 02 wheel example (Rachel)",
+    "status": "pending director approval"
+  },
+  "S07_END": {
+    "file": "ACT_02/MAG7_SHOT_07_END_R01.png",
+    "job": "1b9850bb-ec55-453b-8a3f-087b3c2fa5d5",
+    "qa": "SOFT PASS: Eva; wheel slightly left of centre and a little small",
+    "status": "pending director approval"
+  },
+  "S08_END": {
+    "file": "ACT_02/MAG7_SHOT_08_END_R01.png",
+    "job": "a6ae3eb2-25d8-46e8-b35e-746ae8f1ce4b",
+    "qa": "PASS: Sonny, bronze split-spoke",
+    "status": "pending director approval"
+  },
+  "S09_END": {
+    "file": "ACT_02/MAG7_SHOT_09_END_R01.png",
+    "job": "cfd7cd90-bcc8-46a8-a10c-1c569b09b6a2",
+    "qa": "PASS: Stan, sky-blue, blue caliper; wheel slightly left of centre",
+    "status": "pending director approval"
+  },
+  "S10_END": {
+    "file": "ACT_02/MAG7_SHOT_10_END_R01.png",
+    "job": "9b5f9145-af34-4974-9b02-daa3648a2388",
+    "qa": "PASS: Penny, emerald, red caliper",
+    "status": "pending director approval"
+  },
+  "S11_END": {
+    "file": "ACT_02/MAG7_SHOT_11_END_R01.png",
+    "job": "e42882a0-b495-41e7-ad2c-36b459664565",
+    "qa": "PASS: Walter, matches WHEEL_FL",
+    "status": "pending director approval"
+  },
+  "S12_END": {
+    "file": "ACT_02/MAG7_SHOT_12_END_R01.png",
+    "job": "7ee2eb6f-577b-4d8e-9b45-fafcaad6bd55",
+    "qa": "PASS: Linda, matches WHEEL_FL",
+    "status": "pending director approval"
+  },
+  "S06-12_START": "shared: 01_REFERENCES/CAMERA_MASTERS/CAM_WHEEL_EMPTY_R02.png"
+}
