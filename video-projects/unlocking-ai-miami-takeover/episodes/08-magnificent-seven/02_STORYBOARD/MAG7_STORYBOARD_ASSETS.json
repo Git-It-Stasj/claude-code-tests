@@ -273,27 +273,6 @@
       }
     ]
   },
-  "S26_START": {
-    "file": "ACT_05/MAG7_SHOT_26_START_R04.png",
-    "job": "d65cf4a2-e984-4b97-bed9-80790b872328",
-    "qa": "Backlit by the sunset: Noelle's back, hair and face in cool shadow with warm rim light.",
-    "status": "pending director approval",
-    "retired": [
-      {
-        "file": "ACT_05/retired/MAG7_SHOT_26_START_R02.png",
-        "job": "1881a2cb-5b48-44ca-aac1-38db37a95357",
-        "qa": "Redrawn in the lineup's bold comic style: Noelle close-up looking screen-right, sunglasses on, mouth closed, I-heart-AI visible.",
-        "status": "retired",
-        "retired_reason": "Director: shoot from behind Noelle, over-the-shoulder glance."
-      },
-      {
-        "file": "ACT_05/retired/MAG7_SHOT_26_START_R03.png",
-        "job": "90685f09-0cf7-43cf-a555-2140fb88fb61",
-        "qa": "Camera behind Noelle, back to camera, facing the sunset over the barrier; starts turning her head over her right shoulder, sunglasses on. Crew blurred at edges.",
-        "status": "retired"
-      }
-    ]
-  },
   "S24_START": {
     "file": "ACT_05/MAG7_SHOT_24_START_R02.png",
     "job": "7bd8017a-2c20-438d-8692-7ac87cd3c71b",
@@ -305,27 +284,6 @@
       "qa": "FAIL (self-caught): black trousers; Allison wears a pencil skirt in S25/S27."
     }
   },
-  "S26_END": {
-    "file": "ACT_05/MAG7_SHOT_26_END_R04.png",
-    "job": "b00ddb2e-1410-431b-b046-af4ce3d4233c",
-    "qa": "Backlit as START R04; eyes over the glasses readable. Crew at the frame edges still missing vs START (match in post).",
-    "status": "pending director approval",
-    "retired": [
-      {
-        "file": "ACT_05/retired/MAG7_SHOT_26_END_R02.png",
-        "job": "6bcdeae9-a114-46d2-9607-c7a130545d73",
-        "qa": "One index finger slides the glasses down; eyes visible looking screen-right, eyebrow raised, closed-mouth smile.",
-        "status": "retired",
-        "retired_reason": "Director: shoot from behind Noelle, over-the-shoulder glance."
-      },
-      {
-        "file": "ACT_05/retired/MAG7_SHOT_26_END_R03.png",
-        "job": "50303af8-7857-49a9-ab3c-8ade24658f0a",
-        "qa": "Over-the-shoulder glance to camera, one finger lowers the sunglasses, eyebrow raised, closed-mouth smile. Crew at the edges is missing vs START (minor).",
-        "status": "retired"
-      }
-    ]
-  },
   "pier_edge_rule_director_2026-11-30": "The pier edge in front of the parked cars is a low ~6 in curb, not a tall wall.",
   "edit_order_director_2026-11-30": {
     "order": [
@@ -333,12 +291,15 @@
       "S21",
       "S22",
       "S23",
+      "S23A",
+      "S23B",
+      "S23C",
       "S26",
       "S24",
       "S25",
       "S27"
     ],
-    "note": "Director: Noelle's glasses reaction (S26) plays after the Ferrari stops and before Allison steps out. Shot IDs kept; the edit follows this order."
+    "note": "S22 is the START lineup only; the drift is S23A-C, camera tracking the group as the Ferrari orbits behind and around them."
   },
   "S22_END_brief_director_2026-11-30": "Allison's Ferrari drifts around the 8 people and finishes with its rear end facing camera, licence plate 'IFALO UP' (Florida plate, replaced in post with a designed plate asset like BBY TIGR).",
   "S25_START_brief_director_2026-11-30": "Camera on the Ferrari's right side; Allison steps out on the far side with the car between her and camera; same wave.",
@@ -455,33 +416,6 @@
       }
     ]
   },
-  "S22_END": {
-    "file": "ACT_04/MAG7_SHOT_22_END_R09.png",
-    "job": "a6ce5a79-21c5-422f-9ee5-4dcfd379b6e2",
-    "qa": "Low camera; Ferrari stopped side-on, nose right, blocks group from the waist down. OPEN: it sits in front of the row rather than at its left end, so the nose points along the row, not at Noelle.",
-    "status": "pending director approval",
-    "retired": [
-      [
-        {
-          "file": "ACT_04/retired/MAG7_SHOT_22_END_R06.png",
-          "job": "d98c597b-8315-4052-a140-8c07c5d92d00",
-          "qa": "FAIL (self-caught): women in skirts."
-        }
-      ],
-      {
-        "file": "ACT_04/retired/MAG7_SHOT_22_END_R07.png",
-        "job": "bbdcd95f-2076-4cd0-987b-448e14ca266a",
-        "qa": "Ferrari stopped to the LEFT of Noelle, ~10 ft from her, nose to the water, rear 3/4 to camera, IFALO UP; arc of tyre marks from right foreground; nobody covered; trousers restored.",
-        "status": "retired"
-      },
-      {
-        "file": "ACT_04/retired/MAG7_SHOT_22_END_R08.png",
-        "job": "f39aede3-358f-4cb1-b097-422fdea6146a",
-        "qa": "Orbital drift final stop: Ferrari stopped left of the group ~10 ft from Noelle, side profile, nose pointing right at Noelle; tyre-mark arc sweeps from right through the foreground. Wardrobe per character sheets.",
-        "status": "retired"
-      }
-    ]
-  },
   "S27_PAN": {
     "start": "ACT_05/MAG7_SHOT_27_PAN_START_R02.png",
     "end": "ACT_05/MAG7_SHOT_27_PAN_END_R02.png",
@@ -490,10 +424,22 @@
     "status": "pending director approval"
   },
   "noelle_footwear_rule_director_2026-11-30": "Noelle wears heels (black pointed pumps) in every frame.",
+  "pier_barrier_rule_director_2026-11-30b": "Where the crew stands at the pier edge, a ~24 in concrete barrier separates them from the water and hides them up to the knees from the low angle.",
+  "S22_orbital_drift_director_2026-11-30": {
+    "source": "director overhead diagram, 2026-11-30",
+    "path": "clockwise around the outside of the group on the camera side: (1) ENTRY from right, nose left; (2) REAR SWEEP between camera and group, nose to the group, rear and IFALO UP plate to camera (S22_MID); (3) FINAL STOP at left, nose pointing right at Noelle",
+    "frames": [
+      "S23A",
+      "S23B",
+      "S23C"
+    ]
+  },
+  "ensemble_wardrobe_rule_director_2026-11-30": "All ensemble frames follow the master character sheets (01_REFERENCES/CHARACTERS): Rachel navy blazer + green trousers, Penny green blouse + green trousers, Linda light blue blouse, dark red tie, red pencil skirt, Walter dark velvet blazer + light grey trousers.",
+  "S22_low_angle_rule_director_2026-11-30c": "S22 START/S23: camera at the water surface so the 24 in barrier appears to reach the knees by perspective (barrier height unchanged). S22 drift frames: low camera on the pavement, Ferrari blocks the group from the waist down. S26: Noelle backlit by the sunset.",
   "S23_START": {
-    "file": "ACT_04/MAG7_SHOT_23_START_R04.png",
-    "job": "ef16f141-9513-48ea-8f71-bd26b9c0d177",
-    "qa": "Camera at water surface; barrier to knees via perspective; inset lights; smoke plume, no car.",
+    "file": "ACT_04/MAG7_SHOT_23_START_R05.png",
+    "job": "4549d606-a6b8-4ddf-87e5-4eefa4d9199f",
+    "qa": "Barrier inset lights now match S22 START R08 (rectangular slot lights).",
     "status": "pending director approval",
     "retired": [
       {
@@ -514,14 +460,41 @@
         "job": "79a6e46e-1a1d-4ab1-85b3-876c21876dcc",
         "qa": "R02 with wardrobe matched to character sheets (as S22 START R07); barrier inset lights now present.",
         "status": "retired"
+      },
+      {
+        "file": "ACT_04/retired/MAG7_SHOT_23_START_R04.png",
+        "job": "ef16f141-9513-48ea-8f71-bd26b9c0d177",
+        "qa": "Camera at water surface; barrier to knees via perspective; inset lights; smoke plume, no car.",
+        "status": "retired",
+        "former_id": "S23_START"
       }
     ]
   },
-  "pier_barrier_rule_director_2026-11-30b": "Where the crew stands at the pier edge, a ~24 in concrete barrier separates them from the water and hides them up to the knees from the low angle.",
-  "S22_MID": {
-    "file": "ACT_04/MAG7_SHOT_22_MID_R03.png",
-    "job": "ba903eb9-e10b-4580-bc6b-c53692b09e8f",
-    "qa": "Low camera; rear sweep, IFALO UP to camera, car blocks group from the waist down; wardrobe per character sheets.",
+  "S23A": {
+    "file": "ACT_04/MAG7_SHOT_23A_R01.png",
+    "job": "d5db6010-921b-4d41-ae48-789792142c72",
+    "qa": "Low camera tracking the group from behind; only the Ferrari's nose and front wheel poke in from the right edge with smoke; crew turning toward it.",
+    "status": "pending director approval",
+    "retired": [
+      {
+        "file": "ACT_04/retired/MAG7_SHOT_22_ENTRY_R01.png",
+        "job": "ad5051f8-a650-4bec-a209-c7b19c5f3097",
+        "qa": "Orbital drift entry: Ferrari enters from the right on the camera side of the group, side profile, nose pointing left, rear starting to slide with smoke; tyre marks only behind it. Wardrobe per character sheets.",
+        "status": "retired"
+      },
+      {
+        "file": "ACT_04/retired/MAG7_SHOT_22_ENTRY_R02.png",
+        "job": "0cf675b6-c76b-4cc5-b266-900e3bf07cc1",
+        "qa": "Low camera on the pavement; Ferrari sliding in side profile, nose left, smoke at rear; car blocks the group from the waist down.",
+        "status": "retired",
+        "former_id": "S22_ENTRY"
+      }
+    ]
+  },
+  "S23B": {
+    "file": "ACT_04/MAG7_SHOT_23B_R01.png",
+    "job": "0bf20da0-f749-4d95-8a66-d067cd713d75",
+    "qa": "Dead-centre rear shot matching S02's BBY TIGR angle; IFALO UP plate in the BBY TIGR design with the orange graphic; crew beyond, waist down hidden.",
     "status": "pending director approval",
     "retired": [
       {
@@ -541,32 +514,110 @@
         "job": "1f8ceb1e-df31-49bc-93ac-36504c2e5250",
         "qa": "Reverse angle mid-drift: ~10 ft gap between the crew and the car's front; nose toward Noelle, rear to camera, IFALO UP; trousers restored. OPEN: wardrobe predates the character-sheet fix (Linda, Penny, Rachel, Walter in black trousers); needs a retake.",
         "status": "retired"
+      },
+      {
+        "file": "ACT_04/retired/MAG7_SHOT_22_MID_R03.png",
+        "job": "ba903eb9-e10b-4580-bc6b-c53692b09e8f",
+        "qa": "Low camera; rear sweep, IFALO UP to camera, car blocks group from the waist down; wardrobe per character sheets.",
+        "status": "retired",
+        "former_id": "S22_MID"
       }
     ]
   },
-  "S22_ENTRY": {
-    "file": "ACT_04/MAG7_SHOT_22_ENTRY_R02.png",
-    "job": "0cf675b6-c76b-4cc5-b266-900e3bf07cc1",
-    "qa": "Low camera on the pavement; Ferrari sliding in side profile, nose left, smoke at rear; car blocks the group from the waist down.",
+  "S23C": {
+    "file": "ACT_04/MAG7_SHOT_23C_R02.png",
+    "job": "d2eaf661-34d2-468d-9ab1-39013d885eca",
+    "qa": "Ferrari stopped at an angle to camera, nose toward Noelle ~3 ft away; order and wardrobe per character sheets. Post: paint out the yellow wheel centre cap and the small nose dot (no-logo rule).",
+    "status": "pending director approval",
+    "retired_R01_wrong_order": {
+      "file": "ACT_04/retired/MAG7_SHOT_23C_R01.png",
+      "job": "2da5a50a-8695-49b8-b275-b37ea60e97ec",
+      "status": "retired",
+      "qa": "Crew order and wardrobe shuffled."
+    },
+    "retired": [
+      [
+        {
+          "file": "ACT_04/retired/MAG7_SHOT_22_END_R06.png",
+          "job": "d98c597b-8315-4052-a140-8c07c5d92d00",
+          "qa": "FAIL (self-caught): women in skirts."
+        }
+      ],
+      {
+        "file": "ACT_04/retired/MAG7_SHOT_22_END_R07.png",
+        "job": "bbdcd95f-2076-4cd0-987b-448e14ca266a",
+        "qa": "Ferrari stopped to the LEFT of Noelle, ~10 ft from her, nose to the water, rear 3/4 to camera, IFALO UP; arc of tyre marks from right foreground; nobody covered; trousers restored.",
+        "status": "retired"
+      },
+      {
+        "file": "ACT_04/retired/MAG7_SHOT_22_END_R08.png",
+        "job": "f39aede3-358f-4cb1-b097-422fdea6146a",
+        "qa": "Orbital drift final stop: Ferrari stopped left of the group ~10 ft from Noelle, side profile, nose pointing right at Noelle; tyre-mark arc sweeps from right through the foreground. Wardrobe per character sheets.",
+        "status": "retired"
+      },
+      {
+        "file": "ACT_04/retired/MAG7_SHOT_22_END_R09.png",
+        "job": "a6ce5a79-21c5-422f-9ee5-4dcfd379b6e2",
+        "qa": "Low camera; Ferrari stopped side-on, nose right, blocks group from the waist down. OPEN: it sits in front of the row rather than at its left end, so the nose points along the row, not at Noelle.",
+        "status": "retired",
+        "former_id": "S22_END"
+      }
+    ]
+  },
+  "S26_START": {
+    "file": "ACT_05/MAG7_SHOT_26_START_R05.png",
+    "job": "ede39ef9-3c0c-4d4b-b43f-78f593dfefae",
+    "qa": "Backlit Noelle alone; crew off-frame to her right; pier wall below frame.",
     "status": "pending director approval",
     "retired": [
       {
-        "file": "ACT_04/retired/MAG7_SHOT_22_ENTRY_R01.png",
-        "job": "ad5051f8-a650-4bec-a209-c7b19c5f3097",
-        "qa": "Orbital drift entry: Ferrari enters from the right on the camera side of the group, side profile, nose pointing left, rear starting to slide with smoke; tyre marks only behind it. Wardrobe per character sheets.",
+        "file": "ACT_05/retired/MAG7_SHOT_26_START_R02.png",
+        "job": "1881a2cb-5b48-44ca-aac1-38db37a95357",
+        "qa": "Redrawn in the lineup's bold comic style: Noelle close-up looking screen-right, sunglasses on, mouth closed, I-heart-AI visible.",
+        "status": "retired",
+        "retired_reason": "Director: shoot from behind Noelle, over-the-shoulder glance."
+      },
+      {
+        "file": "ACT_05/retired/MAG7_SHOT_26_START_R03.png",
+        "job": "90685f09-0cf7-43cf-a555-2140fb88fb61",
+        "qa": "Camera behind Noelle, back to camera, facing the sunset over the barrier; starts turning her head over her right shoulder, sunglasses on. Crew blurred at edges.",
         "status": "retired"
+      },
+      {
+        "file": "ACT_05/retired/MAG7_SHOT_26_START_R04.png",
+        "job": "d65cf4a2-e984-4b97-bed9-80790b872328",
+        "qa": "Backlit by the sunset: Noelle's back, hair and face in cool shadow with warm rim light.",
+        "status": "retired",
+        "former_id": "S26_START"
       }
     ]
   },
-  "S22_orbital_drift_director_2026-11-30": {
-    "source": "director overhead diagram, 2026-11-30",
-    "path": "clockwise around the outside of the group on the camera side: (1) ENTRY from right, nose left; (2) REAR SWEEP between camera and group, nose to the group, rear and IFALO UP plate to camera (S22_MID); (3) FINAL STOP at left, nose pointing right at Noelle",
-    "frames": [
-      "S22_ENTRY",
-      "S22_MID",
-      "S22_END"
+  "S26_END": {
+    "file": "ACT_05/MAG7_SHOT_26_END_R05.png",
+    "job": "50990916-035d-4311-943e-d6d58e91a3e7",
+    "qa": "As START R05 with the glasses drop; no crew, no wall.",
+    "status": "pending director approval",
+    "retired": [
+      {
+        "file": "ACT_05/retired/MAG7_SHOT_26_END_R02.png",
+        "job": "6bcdeae9-a114-46d2-9607-c7a130545d73",
+        "qa": "One index finger slides the glasses down; eyes visible looking screen-right, eyebrow raised, closed-mouth smile.",
+        "status": "retired",
+        "retired_reason": "Director: shoot from behind Noelle, over-the-shoulder glance."
+      },
+      {
+        "file": "ACT_05/retired/MAG7_SHOT_26_END_R03.png",
+        "job": "50303af8-7857-49a9-ab3c-8ade24658f0a",
+        "qa": "Over-the-shoulder glance to camera, one finger lowers the sunglasses, eyebrow raised, closed-mouth smile. Crew at the edges is missing vs START (minor).",
+        "status": "retired"
+      },
+      {
+        "file": "ACT_05/retired/MAG7_SHOT_26_END_R04.png",
+        "job": "b00ddb2e-1410-431b-b046-af4ce3d4233c",
+        "qa": "Backlit as START R04; eyes over the glasses readable. Crew at the frame edges still missing vs START (match in post).",
+        "status": "retired",
+        "former_id": "S26_END"
+      }
     ]
-  },
-  "ensemble_wardrobe_rule_director_2026-11-30": "All ensemble frames follow the master character sheets (01_REFERENCES/CHARACTERS): Rachel navy blazer + green trousers, Penny green blouse + green trousers, Linda light blue blouse, dark red tie, red pencil skirt, Walter dark velvet blazer + light grey trousers.",
-  "S22_low_angle_rule_director_2026-11-30c": "S22 START/S23: camera at the water surface so the 24 in barrier appears to reach the knees by perspective (barrier height unchanged). S22 drift frames: low camera on the pavement, Ferrari blocks the group from the waist down. S26: Noelle backlit by the sunset."
+  }
 }
