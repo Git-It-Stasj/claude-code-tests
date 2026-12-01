@@ -1544,5 +1544,18 @@
       "mid-swing (1.0-1.6 s) only one leg shows, so the red hem at mid-calf could read as a trouser cuff; director to judge",
       "edit: the 0.9 s slot would use about 1.2-2.1 s (foot lands on the beat)"
     ]
+  },
+  "S13_GROK_LITE_TEST": {
+    "file": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_13_grok_lite_T01.mp4",
+    "model": "grok_video_v15_lite",
+    "duration_s": 1.04,
+    "resolution": "704x1280",
+    "credits": 1,
+    "job_id": "49c23c6f-6157-4509-95d0-102ea1f121fc",
+    "start_frame": "S13_START (f9b83048)",
+    "end_frame": "none (start-only model)",
+    "date": "2026-12-01",
+    "qa": "Foot swings out and lands flat at ~0.75 s, holds to 1.04 s. Camera drift <=3 px. Skirt reads clearly as a red pencil skirt throughout. Skirt brightens from dark red to bright red over the first 0.4 s. Last frame not anchored to S13_END (start-only).",
+    "status": "awaiting director review"
   }
 }
