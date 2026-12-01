@@ -1480,5 +1480,30 @@
       "last frame matches the S07 END frame; no badges or wordmarks seen (plain centre cap)",
       "S06 to S07 cut is continuous (S07 starts on S06's last frame)"
     ]
+  },
+  "DOLLY_RIG_POC": {
+    "status": "R01 two-car proof of concept; awaiting director approval before the full ensemble",
+    "brief": "director 2026-12-01: Foreground Supercar Arrival Sequence (successive nearer-lane arrivals, continuous backward dolly)",
+    "method": "post-built 2.5D rig, 0 credits: scripts/mag7_dolly_rig.py (reuses the mag7_wheel_rollin car cut-outs); plate CAM_WHEEL_EMPTY_R02 unmodified",
+    "clip": "04_GENERATED_CLIPS/post_built/MAG7_DOLLY_POC_S06-S07_R01.mp4 (752x1344, 24 fps, 5.25 s)",
+    "settings": {
+      "cars": [
+        6,
+        7
+      ],
+      "recede_per_arrival": 0.6,
+      "lane_spacing_depth_units": 0.963,
+      "dolly_s": 2.6,
+      "hold_s": 0.25,
+      "roll_in_s": 1.65,
+      "tail_s": 0.75
+    },
+    "review_notes": [
+      "frame 0 = approved empty plate (max diff 4 levels); last frame matches MAG7_SHOT_07_END_R01 framing (mean diff 5.7)",
+      "camera backs straight away along the pier: seams and grain slide toward the horizon, new pavement and seams appear at the bottom, wall lamps slide toward the vanishing point and new ones enter from the left; sky, sun, skyline stay put",
+      "Aston stays parked in its lane and recedes to 0.6x; GT3 arrives in the nearer lane, is drawn larger while nearer than its parking distance, covers the Aston and stops wheel-centred",
+      "known: the Aston's off-screen nose cap (from the roll-in cut-out) shows horizontal streaking at the far left mid-dolly; pavement nearer than the plate is synthesised from the plate's nearest band",
+      "interpretation: the plate's seawall runs along the left of the pier, so the camera dollies back along the pier with the wall alongside (not away from a wall in front)"
+    ]
   }
 }
