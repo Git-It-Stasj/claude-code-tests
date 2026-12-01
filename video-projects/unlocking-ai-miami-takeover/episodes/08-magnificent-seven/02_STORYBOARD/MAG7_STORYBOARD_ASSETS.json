@@ -1792,6 +1792,24 @@
     "credits": 3,
     "date": "2026-12-01",
     "qa": "Face holds to the sheet for 3 s; clear right-hand wave throughout; black skirt at waist; car between Allison and camera. Notes: she waves and looks toward screen-right (prompt said screen-left); grin shows teeth, lip sync will drive the mouth.",
+    "status": "SUPERSEDED by S25_GROK_LITE_T02 (director: door wrong in the start frame; lips did not move)"
+  },
+  "S25_START_R06": {
+    "file": "ACT_05/MAG7_SHOT_25_START_R06.png",
+    "job": "c5ccdc7c-03c0-4472-8484-7c50db406234",
+    "model": "gpt_image_2_6 medium, ref = S25_START R05",
+    "credits": 1,
+    "date": "2026-12-01",
+    "qa": "Door fix only: conventional far-side driver door hinged at the windscreen pillar, swung open, window frame visible above the hood in front of Allison (R05 showed a detached upright door shape). Everything else unchanged. R05 file left in place.",
+    "status": "AWAITING DIRECTOR REVIEW (director asked for the door fix 2026-12-01)"
+  },
+  "S25_GROK_LITE_T02": {
+    "file": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_25_grok_lite_T02.mp4",
+    "model": "grok_video_v15_lite 3 s, start = S25_START R06, prompt includes speaking 'Did I miss it?'",
+    "job_id": "bc492a10-018b-4322-ac9b-52793ecf532e",
+    "credits": 3,
+    "date": "2026-12-01",
+    "qa": "Wave ~0-1.8 s; mouth visibly opens and closes ~0.5-1.5 s; then hand lowers, eyes close briefly and head turns slightly screen-left; door stays attached; face holds; face-crop change rises to ~13 by 3 s. Mouth motion is generic, not timed to the VO: sync_so lip sync still needed to match the take.",
     "status": "AWAITING DIRECTOR REVIEW"
   }
 }
