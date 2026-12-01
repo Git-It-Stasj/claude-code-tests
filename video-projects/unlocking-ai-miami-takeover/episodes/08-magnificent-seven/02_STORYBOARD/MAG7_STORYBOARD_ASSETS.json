@@ -1463,5 +1463,22 @@
       "car rolls in nose-first and is near rest by about 2 s; clip is 4 s, so the 2 s S06 slot needs a trim or a retime",
       "last frame matches the approved END frame closely; no badges or wordmarks seen"
     ]
+  },
+  "S07_KLING_CONT_TEST": {
+    "status": "T01 done; awaiting director review",
+    "approved_scope": "director 2026-12-01: \"Run S07 as a continuation of S05-S06\" (S07 on Kling 4.0, 10 credits)",
+    "job": "bd2cc1d9-7c1c-4e63-a12c-8ba082f920f8",
+    "model": "kling4_0 image-to-video 720p 4 s",
+    "start_image": "04_GENERATED_CLIPS/model_test/frames/MAG7_SHOT_S06_kling4_0_PULLBACK_T01_LAST.png (media ec235264)",
+    "end_image": "S07 END frame (media 552ee511)",
+    "clip": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_S07_kling4_0_CONT_T01.mp4",
+    "preview_with_rev": "04_GENERATED_CLIPS/model_test/MAG7_S05-S07_kling4_0_CONT_REV_PREVIEW_T01.mp4 (Kling S05 first 2 s + S06 T01 + S07 T01; Linda TEMP rev at 0.3 s, Walter TEMP rev at 4.0 s when the Aston settles)",
+    "review_notes": [
+      "silver GT3 rolls in from screen-right, nose first, and covers the parked Aston; only a sliver of the Aston headlight shows mid-clip",
+      "no camera pull-back: skyline, sun and horizon stay the same size; start and end framings are identical, so Kling held the camera",
+      "GT3 settles at about 3.4 s of the 4 s clip; the 2 s slot needs a trim or a retime",
+      "last frame matches the S07 END frame; no badges or wordmarks seen (plain centre cap)",
+      "S06 to S07 cut is continuous (S07 starts on S06's last frame)"
+    ]
   }
 }
