@@ -1774,5 +1774,24 @@
     "date": "2026-12-01",
     "qa": "PASS: head lifts slightly and a broad grin builds ~0.25-0.75 s and holds (face change ~4.5x T01). Phone stays in hand, door unchanged, drift 0.",
     "status": "ACCEPTED 2026-12-01 (director moved on after hero reel T03: 'Keep this take. What's left')"
+  },
+  "S24_GROK_LITE_REVERSE_T01": {
+    "raw": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_24_grok_lite_T01_withdraw_RAW.mp4",
+    "file": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_24_grok_lite_T01_REV.mp4",
+    "model": "grok_video_v15_lite 1 s, start = S24_END R03, reversed in ffmpeg",
+    "job_id": "8d1f05d2-74cb-414b-8346-8b6934cafc3c",
+    "credits": 1,
+    "date": "2026-12-01",
+    "qa": "PASS: leg enters from upper right at seat height, toe points left (step-out direction lock holds); black pencil skirt hem visible; ends on the approved S24 END frame.",
+    "status": "AWAITING DIRECTOR REVIEW"
+  },
+  "S25_GROK_LITE_T01": {
+    "file": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_25_grok_lite_T01.mp4",
+    "model": "grok_video_v15_lite 3 s, start = S25_START R05",
+    "job_id": "99e2d6d5-31dd-4510-b475-bf5ddc625d22",
+    "credits": 3,
+    "date": "2026-12-01",
+    "qa": "Face holds to the sheet for 3 s; clear right-hand wave throughout; black skirt at waist; car between Allison and camera. Notes: she waves and looks toward screen-right (prompt said screen-left); grin shows teeth, lip sync will drive the mouth.",
+    "status": "AWAITING DIRECTOR REVIEW"
   }
 }
