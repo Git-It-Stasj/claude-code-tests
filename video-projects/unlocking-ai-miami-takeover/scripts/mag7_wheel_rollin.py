@@ -7,6 +7,8 @@ R02 (director notes 2026-11-30: pier wall stuck to the hoods; ocean should move)
     the empty plate, then filled column by column from the hood line down to the tyre contact, so the
     wall, lights, sky and floor never travel with a car. Its reflection is the car's own silhouette
     mirrored about the ground line, fading with depth.
+  - R04 also fixes the hood-line mask (Rachel's dark, sunset-reflecting hood had holes and a flat block):
+    the hood line is now also taken from the first sustained difference against the empty plate.
   - R04 (director 2026-12-01): no dissolve. Every parked car stays drawn; the arriving car simply covers
     it. While each new car rolls in, the camera backs away: all parked cars recede (x0.6 per arrival,
     smoothstep over the roll-in) toward the horizon at the right frame edge, so they sink behind the
@@ -17,7 +19,8 @@ R02 (director notes 2026-11-30: pier wall stuck to the hoods; ocean should move)
     rounded, inked nose cap (the END frames crop each nose). 10-sample motion blur, 180-degree shutter.
   - S12B (R04, director option "close-ups, then pull back"): after Rachel parks, the camera pulls back
     and up from her wheel into the approved parked-row plate (MAG7_PARKED_ROW_PLATE_R02), so the
-    whole line of seven shows. Zoom-dissolve matched on Rachel's front wheel, 2.0 s.
+    whole line of seven shows. The close-up dissolves (0.5 s) into the plate at 3x on Rachel's front
+    wheel, which then eases out to the approved framing; 2.0 s.
 Input frames are never modified. Writes 04_GENERATED_CLIPS/post_built/MAG7_SHOT_<NN>_POSTBUILT_R04.mp4
 (752x1344, 24 fps, 2.0 s), MAG7_SHOT_12B_POSTBUILT_R04.mp4 (2.0 s) and the 16 s sequence
 MAG7_S06-S12B_POSTBUILT_SEQ_R04.mp4. Shot numbers as arguments render only those (13 = S12B).
@@ -88,6 +91,14 @@ def car_mask(end, empty, cx, cy, R):
         runs = np.convolve(c, np.ones(60), 'valid') >= 60
         if runs.any():
             top[x] = np.argmax(runs); bot[x] = len(c) - 1 - np.argmax(c[::-1])
+    # R04: dark, sunset-reflecting hoods (Rachel) can fool GrabCut; also take the first sustained
+    # difference against the empty plate (>= 25 levels for 25 px) as a hood-line candidate
+    dd = (d[:ground + 6] > 25).astype(np.float32)
+    for x in range(W):
+        runs = np.convolve(dd[250:, x], np.ones(25), 'valid') >= 25
+        if runs.any() and m[:ground + 6, x].any():
+            top[x] = min(top[x], 250 + np.argmax(runs))
+            if bot[x] == 0: bot[x] = len(m[:ground + 6, x]) - 1 - np.argmax(m[:ground + 6, x][::-1])
     ok = top < H
     top = np.where(ok, cv2.medianBlur(top.astype(np.float32).reshape(1, -1), 5).ravel(), H)
     rows = np.arange(H)[:, None]
@@ -204,25 +215,19 @@ def render(parked, car, ocean, T0):
     return frames
 
 def pullback(last, car, n=int(DUR * FPS)):
-    """S12B: from Rachel's close-up (last frame) back and up into the parked-row plate."""
+    """S12B: from Rachel's close-up (last frame) back and up into the parked-row plate.
+    The plate starts at 3x on Rachel's front wheel (placed where her close-up wheel is) and eases out to
+    the approved framing; the full-frame close-up dissolves into it over the first 0.5 s."""
     row = cv2.imread(ROW).astype(np.float32); H, W = row.shape[:2]
-    rx, ry, rr = ROW_WHEEL; z0 = car.R / rr; lastf = last.astype(np.float32)
-    feather = np.ones((H, W), np.float32); cv2.rectangle(feather, (0, 0), (W - 1, H - 1), 0, 12)
-    feather = cv2.GaussianBlur(feather, (0, 0), 6)
-    out = []
+    rx, ry, _ = ROW_WHEEL; z0 = 3.0; lastf = last.astype(np.float32); out = []
     for k in range(n):
         u = k / (n - 1); e = u * u * (3 - 2 * u)
         zp = z0 ** (1 - e)                                    # plate zoom, log-eased to 1.0
         cx, cy = car.cx + (rx - car.cx) * e, car.cy + (ry - car.cy) * e
         Mp = np.float32([[zp, 0, cx - zp * rx], [0, zp, cy - zp * ry]])
         f = cv2.warpAffine(row, Mp, (W, H), flags=cv2.INTER_CUBIC, borderMode=cv2.BORDER_REFLECT)
-        zc = zp / z0                                          # the close-up rides the same move
-        Mc = np.float32([[zc, 0, cx - zc * car.cx], [0, zc, cy - zc * car.cy]])
-        c = cv2.warpAffine(lastf, Mc, (W, H), flags=cv2.INTER_AREA)
-        m = cv2.warpAffine(feather, Mc, (W, H), flags=cv2.INTER_LINEAR)
-        m = 1 - (1 - m) * np.clip((1 - zc) / 0.1, 0, 1)        # no soft border while still full frame
-        a = m[..., None] * np.clip(1 - e / 0.3, 0, 1)         # gone by 30 % of the move
-        out.append(np.clip(f * (1 - a) + c * a, 0, 255).astype(np.uint8))
+        a = np.clip(1 - k / (0.5 * FPS), 0, 1); a = a * a * (3 - 2 * a)
+        out.append(np.clip(f * (1 - a) + lastf * a, 0, 255).astype(np.uint8))
     return out
 
 def write(path, frames):
