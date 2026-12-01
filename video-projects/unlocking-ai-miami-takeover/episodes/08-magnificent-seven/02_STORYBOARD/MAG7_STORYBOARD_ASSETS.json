@@ -1704,7 +1704,7 @@
     "job_id": "86f1b766-5f3c-436e-b488-70d476d8ca8e",
     "credits": 5.25,
     "date": "2026-12-01",
-    "qa": "PASS (self-QA, 7 crops vs keyframe): face and pose match keyframe, camera drift 0 px. Clean hair flick ~0.8-1.6 s, settles; other hand on hip. Brief arm motion blur ~1.0 s (outside cut start? starts at 0.8 - check).",
+    "qa": "PASS (self-QA, 7 crops vs keyframe): face and pose match keyframe, camera drift 0 px. Clean hair flick ~0.8-1.6 s, settles; other hand on hip. Brief arm motion blur as the hand rises (~0.5-0.75 s) falls before the cut; frames 0.85-1.2 s checked clean.",
     "status": "awaiting director review"
   },
   "S16H_KLING3_T01": {
