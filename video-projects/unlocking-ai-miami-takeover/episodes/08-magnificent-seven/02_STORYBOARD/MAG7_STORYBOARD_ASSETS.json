@@ -1556,6 +1556,17 @@
     "end_frame": "none (start-only model)",
     "date": "2026-12-01",
     "qa": "Foot swings out and lands flat at ~0.75 s, holds to 1.04 s. Camera drift <=3 px. Skirt reads clearly as a red pencil skirt throughout. Skirt brightens from dark red to bright red over the first 0.4 s. Last frame not anchored to S13_END (start-only).",
+    "status": "REJECTED by director: leg came out from the wrong (left/hinge) side"
+  },
+  "S13_GROK_LITE_TEST_T02": {
+    "file": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_13_grok_lite_T02.mp4",
+    "model": "grok_video_v15_lite",
+    "duration_s": 1.04,
+    "credits": 1,
+    "job_id": "6240aed5-41f0-4332-9149-e071cbbdd29a",
+    "start_frame": "S13_START (f9b83048)",
+    "date": "2026-12-01",
+    "qa": "Leg enters from the right as asked, but drops in from the top edge of frame outside the car body, so it reads as someone stepping into shot rather than out of the cabin. Lands ~0.5 s, holds. Car, door, camera steady.",
     "status": "awaiting director review"
   }
 }
