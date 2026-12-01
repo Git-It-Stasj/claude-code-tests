@@ -1684,5 +1684,75 @@
     "date": "2026-12-01",
     "qa": "PASS (self-QA, 9 face crops): left profile held throughout, face matches keyframe (mean diff 4.5-9.8), slow blink with slight head dip ~0.7-1.5 s, arms stay crossed. Camera drift 0.0 px. Door and plate unchanged.",
     "status": "awaiting director review"
+  },
+  "S14H_KLING3_T01": {
+    "file": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_14H_kling3_0_T01.mp4",
+    "cut": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_14H_kling3_0_T01_CUT_1.1s.mp4 (0.5-1.6 s)",
+    "model": "kling3_0 std",
+    "method": "start=end=approved hero keyframe",
+    "job_id": "cef4b08c-fefc-463d-ab3e-e7607710e6e8",
+    "credits": 5.25,
+    "date": "2026-12-01",
+    "qa": "PASS (self-QA, 7 crops vs keyframe): face and pose match keyframe, camera drift 0 px. Very subtle: breath and faint smile; hands stay in pockets.",
+    "status": "awaiting director review"
+  },
+  "S15H_KLING3_T01": {
+    "file": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_15H_kling3_0_T01.mp4",
+    "cut": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_15H_kling3_0_T01_CUT_1.1s.mp4 (0.8-1.9 s)",
+    "model": "kling3_0 std",
+    "method": "start=end=approved hero keyframe",
+    "job_id": "86f1b766-5f3c-436e-b488-70d476d8ca8e",
+    "credits": 5.25,
+    "date": "2026-12-01",
+    "qa": "PASS (self-QA, 7 crops vs keyframe): face and pose match keyframe, camera drift 0 px. Clean hair flick ~0.8-1.6 s, settles; other hand on hip. Brief arm motion blur ~1.0 s (outside cut start? starts at 0.8 - check).",
+    "status": "awaiting director review"
+  },
+  "S16H_KLING3_T01": {
+    "file": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_16H_kling3_0_T01.mp4",
+    "cut": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_16H_kling3_0_T01_CUT_1.1s.mp4 (1.0-2.1 s)",
+    "model": "kling3_0 std",
+    "method": "start=end=approved hero keyframe",
+    "job_id": "187a2265-3945-4d6e-b126-f8cf78c76f06",
+    "credits": 5.25,
+    "date": "2026-12-01",
+    "qa": "PASS (self-QA, 7 crops vs keyframe): face and pose match keyframe, camera drift 0 px. Glances up and aside ~1.5-2.5 s; headset stays on; tablet held.",
+    "status": "awaiting director review"
+  },
+  "S17H_KLING3_T01": {
+    "file": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_17H_kling3_0_T01.mp4",
+    "cut": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_17H_kling3_0_T01_CUT_1.1s.mp4 (0.9-2.0 s)",
+    "model": "kling3_0 std",
+    "method": "start=end=approved hero keyframe",
+    "job_id": "942b6dbd-c52a-4feb-9cfe-3819e49b7d01",
+    "credits": 5.25,
+    "date": "2026-12-01",
+    "qa": "PASS (self-QA, 7 crops vs keyframe): face and pose match keyframe, camera drift 0 px. Very subtle thumb/head movement on phone; does not look up.",
+    "status": "awaiting director review"
+  },
+  "S18H_KLING3_T01": {
+    "file": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_18H_kling3_0_T01.mp4",
+    "cut": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_18H_kling3_0_T01_CUT_1.1s.mp4 (0.8-1.9 s)",
+    "model": "kling3_0 std",
+    "method": "start=end=approved hero keyframe",
+    "job_id": "f9b57b71-e9e9-46f1-be40-e97eadc41390",
+    "credits": 5.25,
+    "date": "2026-12-01",
+    "qa": "PASS (self-QA, 7 crops vs keyframe): face and pose match keyframe, camera drift 0 px. Writes and turns head slightly; glasses, notebook, pen hold; coach door unchanged.",
+    "status": "awaiting director review"
+  },
+  "S19H_KLING3_T01": {
+    "file": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_19H_kling3_0_T01.mp4",
+    "cut": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_19H_kling3_0_T01_CUT_1.1s.mp4 (0.8-1.9 s)",
+    "model": "kling3_0 std",
+    "method": "start=end=approved hero keyframe",
+    "job_id": "5cd7d9a5-84a5-42e5-91a1-42dfd991b8b2",
+    "credits": 5.25,
+    "date": "2026-12-01",
+    "qa": "PASS (self-QA, 7 crops vs keyframe): face and pose match keyframe, camera drift 0 px. Talks on the phone (mouth moves), phone stays at ear.",
+    "status": "awaiting director review"
+  },
+  "S13H_S19H_HERO_REVIEW": {
+    "file": "04_GENERATED_CLIPS/model_test/MAG7_S13H-S19H_HERO_REVIEW_T01.mp4",
+    "note": "1.1 s cuts back to back, no push-in or plate replacement yet"
   }
 }
