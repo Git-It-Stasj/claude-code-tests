@@ -1404,7 +1404,7 @@
     ]
   },
   "ENGINE_TEST_S01_S05": {
-    "status": "T01 complete; director chose Kling 4.0 for S01-S05 (2026-12-01)",
+    "status": "FINAL: director 2026-12-01 'Clips are final' (Kling 4.0 T01 for S01-S05)",
     "scope": "director-approved paid test: S01-S05 on Seedance 2.0 720p, Seedance 2.5 720p (omni_reference) and Kling 4.0 (image-to-video), 9:16, no audio. S06-S12 paid renders (queue indices 15-28) ON HOLD until an engine is chosen (director 2026-11-30). Queue indices 15-28 (S06-S12 on Seedance) remain unsubmitted; S06-S12 stay post-built pending the roll-in rework.",
     "clips": [
       "04_GENERATED_CLIPS/model_test/MAG7_SHOT_S01_seedance_2_0_T01.mp4",
@@ -1584,7 +1584,7 @@
     "job_id": "a186a522-4884-4698-a424-352a989f2c5c",
     "date": "2026-12-01",
     "qa": "Direction lock met on all sampled frames: leg enters from the right at seat height, toe points left throughout, lands ~0.75 s and holds. Ends on the approved END frame. Clip opens with the foot already at the door opening (not an empty doorway).",
-    "status": "awaiting director review"
+    "status": "APPROVED by director 2026-12-01 ('Foot falls pass')"
   },
   "S14_GROK_LITE_REVERSE_T01": {
     "file": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_14_grok_lite_T01_REV.mp4",
@@ -1596,7 +1596,7 @@
     "duration_s": 1.04,
     "date": "2026-12-01",
     "qa": "Direction lock met on 8 sampled frames (leg from right at seat height, toe left). Camera drift <=0.6 px. Ends on approved END frame. Foot starts at far left with the leg stretched out, then swings down-right to plant.",
-    "status": "awaiting director review"
+    "status": "APPROVED by director 2026-12-01 ('Foot falls pass')"
   },
   "S15_GROK_LITE_REVERSE_T01": {
     "file": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_15_grok_lite_T01_REV.mp4",
@@ -1608,7 +1608,7 @@
     "duration_s": 1.04,
     "date": "2026-12-01",
     "qa": "Direction lock met on 8 sampled frames (leg from right at seat height, toe left). Camera drift <=0.6 px. Ends on approved END frame. Clean drop from the door opening.",
-    "status": "awaiting director review"
+    "status": "APPROVED by director 2026-12-01 ('Foot falls pass')"
   },
   "S16_GROK_LITE_REVERSE_T01": {
     "file": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_16_grok_lite_T01_REV.mp4",
@@ -1620,7 +1620,7 @@
     "duration_s": 1.04,
     "date": "2026-12-01",
     "qa": "Direction lock met on 8 sampled frames (leg from right at seat height, toe left). Camera drift <=0.6 px. Ends on approved END frame. Foot starts at far left with the leg stretched out, then swings down-right to plant.",
-    "status": "awaiting director review"
+    "status": "APPROVED by director 2026-12-01 ('Foot falls pass')"
   },
   "S17_GROK_LITE_REVERSE_T01": {
     "file": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_17_grok_lite_T01_REV.mp4",
@@ -1632,7 +1632,7 @@
     "duration_s": 1.04,
     "date": "2026-12-01",
     "qa": "Direction lock met on 8 sampled frames (leg from right at seat height, toe left). Camera drift <=0.6 px. Ends on approved END frame. Cleanest: shoe enters from the right edge inside the cabin.",
-    "status": "awaiting director review"
+    "status": "APPROVED by director 2026-12-01 ('Foot falls pass')"
   },
   "S18_GROK_LITE_REVERSE_T01": {
     "file": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_18_grok_lite_T01_REV.mp4",
@@ -1644,7 +1644,7 @@
     "duration_s": 1.04,
     "date": "2026-12-01",
     "qa": "Direction lock met on 8 sampled frames (leg from right at seat height, toe left). Camera drift <=0.6 px. Ends on approved END frame. Clean drop from the door opening.",
-    "status": "awaiting director review"
+    "status": "APPROVED by director 2026-12-01 ('Foot falls pass')"
   },
   "S19_GROK_LITE_REVERSE_T01": {
     "file": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_19_grok_lite_T01_REV.mp4",
@@ -1656,7 +1656,7 @@
     "duration_s": 1.04,
     "date": "2026-12-01",
     "qa": "Direction lock met on 8 sampled frames (leg from right at seat height, toe left). Camera drift <=0.6 px. Ends on approved END frame. Clean drop from the door opening.",
-    "status": "awaiting director review"
+    "status": "APPROVED by director 2026-12-01 ('Foot falls pass')"
   },
   "S13_S19_REVERSE_REVIEW": {
     "file": "04_GENERATED_CLIPS/model_test/MAG7_S13-S19_REVERSE_REVIEW_T01.mp4",

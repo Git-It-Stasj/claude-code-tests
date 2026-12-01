@@ -5,11 +5,11 @@ Legend: ✅ approved · 🟡 done, awaiting your review · ⬜ not started
 ## Act I — Arrival (0:00–0:12)
 | Shot | Beat | Method | Status |
 |---|---|---|---|
-| S01 | Aerial, Ferrari approaches | Kling 4.0 (engine chosen) | 🟡 T01 clip exists; confirm final |
-| S02 | Rear tracking, BBY TIGR | Kling 4.0 | 🟡 T01 clip exists; confirm final |
-| S03 | Ferrari stops | Kling 4.0 | 🟡 T01 clip exists; confirm final |
-| S04 | Noelle steps out | Kling 4.0 | 🟡 T01 clip exists; confirm final |
-| S05 | Engines rev; Noelle turns | Kling 4.0 | 🟡 T01 clip exists; confirm final |
+| S01 | Aerial, Ferrari approaches | Kling 4.0 (engine chosen) | ✅ final (2026-12-01) |
+| S02 | Rear tracking, BBY TIGR | Kling 4.0 | ✅ final (2026-12-01) |
+| S03 | Ferrari stops | Kling 4.0 | ✅ final (2026-12-01) |
+| S04 | Noelle steps out | Kling 4.0 | ✅ final (2026-12-01) |
+| S05 | Engines rev; Noelle turns | Kling 4.0 | ✅ final (2026-12-01) |
 
 ## Act II — Roll-in (0:12–0:26)
 | Shot | Beat | Method | Status |
@@ -20,8 +20,8 @@ Legend: ✅ approved · 🟡 done, awaiting your review · ⬜ not started
 ## Act III — Footfalls and hero inserts (0:26–0:40)
 | Shot | Beat | Method | Status |
 |---|---|---|---|
-| S13–S19 | Seven footfalls | Grok Lite reverse method | 🟡 done (9 cr); review reel sent |
-| S13H–S19H | Seven hero inserts | Post-built push-in, 0 cr (proposed) | ⬜ |
+| S13–S19 | Seven footfalls | Grok Lite reverse method | ✅ approved (9 cr) |
+| S13H–S19H | Seven hero inserts | Subtle movement wanted; method pending | ⬜ |
 
 ## Act IV — Lineup, drift, Allison (0:40–1:05)
 | Shot | Beat | Method | Est. cr | Status |
