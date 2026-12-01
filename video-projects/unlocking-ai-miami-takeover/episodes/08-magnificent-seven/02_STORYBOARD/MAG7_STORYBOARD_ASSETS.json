@@ -1672,5 +1672,17 @@
     "date": "2026-12-01",
     "qa": "FAIL (self-QA): Linda turns from left profile to face camera by ~0.5 s and the face is redrawn (wider eyes, different nose/brow); camera pushes ~14 px despite locked-camera prompt. Arms stay crossed, plate and door hold.",
     "status": "REJECTED (self-QA), not for use"
+  },
+  "S13H_KLING3_TEST": {
+    "file": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_13H_kling3_0_T01.mp4",
+    "cut": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_13H_kling3_0_T01_CUT_1.1s.mp4 (0.45-1.55 s)",
+    "model": "kling3_0 std",
+    "method": "start=end=S13H keyframe (13203031)",
+    "job_id": "6b389b66-83cb-455b-bcf4-0cd8789a4b48",
+    "credits": 5.25,
+    "duration_s": 3.04,
+    "date": "2026-12-01",
+    "qa": "PASS (self-QA, 9 face crops): left profile held throughout, face matches keyframe (mean diff 4.5-9.8), slow blink with slight head dip ~0.7-1.5 s, arms stay crossed. Camera drift 0.0 px. Door and plate unchanged.",
+    "status": "awaiting director review"
   }
 }
