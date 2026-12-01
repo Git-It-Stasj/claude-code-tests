@@ -1903,7 +1903,7 @@
     "credits": 1,
     "date": "2026-12-01",
     "qa": "Car on the right, tail angled toward camera-right, nose to upper left; smoke trails right; group in order.",
-    "status": "AWAITING DIRECTOR REVIEW"
+    "status": "RETIRED (director 2026-12-01: shrink the group so the low camera hides their lower halves; nose always points at Eva and Walter)"
   },
   "S23B_ARC_END_R01": {
     "file": "ACT_04/MAG7_SHOT_23B_ARC_END_R01.png",
@@ -1912,14 +1912,41 @@
     "credits": 1,
     "date": "2026-12-01",
     "qa": "Car on the left, tail angled toward camera-left, nose to upper right (leads into S23C); smoke trails right along the arc.",
-    "status": "AWAITING DIRECTOR REVIEW"
+    "status": "RETIRED (director 2026-12-01: shrink the group so the low camera hides their lower halves; nose always points at Eva and Walter)"
   },
   "S23B_MINIMAX_PLAN": {
     "model": "minimax_h3_max 5 s 768p",
-    "start": "S23B_ARC_START_R01",
-    "end": "S23B_ARC_END_R01",
-    "image_reference": "S23B R02 (square-on midpoint)",
-    "quote": "12.5 credits",
+    "start": "S23B_ARC_START_R02",
+    "end": "S23B_ARC_END_R02",
+    "image_reference": "S23B_ARC_MID_R01",
+    "quote": "12.5 credits (quote:7GJvHevmFTGybed_TrLkFw)",
     "status": "QUOTED, awaiting approval"
+  },
+  "S23B_ARC_START_R02": {
+    "model": "gpt_image_2_6 medium, ref = S23B R02",
+    "credits": 1,
+    "date": "2026-12-01",
+    "status": "AWAITING DIRECTOR REVIEW",
+    "file": "ACT_04/MAG7_SHOT_23B_ARC_START_R02.png",
+    "job": "fe83892a-2126-4a6c-871e-84ca954238b9",
+    "qa": "Car right of frame, tail angled to camera-right, nose toward Walter and Eva; group small, chest-up only; smoke trails right."
+  },
+  "S23B_ARC_MID_R01": {
+    "model": "gpt_image_2_6 medium, ref = S23B R02",
+    "credits": 1,
+    "date": "2026-12-01",
+    "status": "AWAITING DIRECTOR REVIEW",
+    "file": "ACT_04/MAG7_SHOT_23B_ARC_MID_R01.png",
+    "job": "a2a80e3c-0953-4913-b529-217ebaa52b62",
+    "qa": "Rear square to camera, nose at Walter and Eva; group small, chest-up; smoke trails right; plate blank (replaced in post)."
+  },
+  "S23B_ARC_END_R02": {
+    "model": "gpt_image_2_6 medium, ref = S23B R02",
+    "credits": 1,
+    "date": "2026-12-01",
+    "status": "AWAITING DIRECTOR REVIEW",
+    "file": "ACT_04/MAG7_SHOT_23B_ARC_END_R02.png",
+    "job": "78bddc8e-5389-4452-9728-89d98c7113f6",
+    "qa": "Car left of centre, tail angled to camera-left, nose toward the group centre (upper right); smoke trails right."
   }
 }
