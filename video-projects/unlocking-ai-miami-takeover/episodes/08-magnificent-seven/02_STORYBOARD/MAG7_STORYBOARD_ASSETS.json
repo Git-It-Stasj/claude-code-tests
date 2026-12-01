@@ -1783,7 +1783,7 @@
     "credits": 1,
     "date": "2026-12-01",
     "qa": "PASS: leg enters from upper right at seat height, toe points left (step-out direction lock holds); black pencil skirt hem visible; ends on the approved S24 END frame.",
-    "status": "AWAITING DIRECTOR REVIEW"
+    "status": "APPROVED by director 2026-12-01"
   },
   "S25_GROK_LITE_T01": {
     "file": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_25_grok_lite_T01.mp4",
@@ -1821,6 +1821,79 @@
     "audio": "05_AUDIO/VO/MAG7_S25_ALLISON_DID_I_MISS_IT_R01.mp3, delayed 0.5 s and padded to 2.0 s",
     "date": "2026-12-01",
     "qa": "Mouth motion follows the audio (active 0.6-1.4 s, quiet before and after; correlation 0.42), lips close at ~0.9 s; no visible paste seam. Limits: she starts from a toothy grin, so articulation is shallow outside the lip closure (known sync_so weakness on grins).",
-    "status": "AWAITING DIRECTOR REVIEW"
+    "status": "APPROVED by director 2026-12-01"
+  },
+  "S23_GROK_LITE_T01": {
+    "file": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_23_grok_lite_T01.mp4",
+    "cut": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_23_grok_lite_T01_CUT_1.5s.mp4 (0.3-1.8 s)",
+    "model": "grok_video_v15_lite 2 s, start = S23_START R05",
+    "job_id": "f10ab25b-d34c-4c6c-a52e-476bd3bdd26f",
+    "credits": 2,
+    "qa": "Staggered head turns and surprised faces; line order holds; Noelle's sunglasses stay dark.",
+    "status": "AWAITING DIRECTOR REVIEW",
+    "date": "2026-12-01"
+  },
+  "S23A_GROK_LITE_T01": {
+    "file": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_23A_grok_lite_T01.mp4",
+    "cut": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_23A_grok_lite_T01_CUT_1.0s.mp4 (0.3-1.3 s)",
+    "model": "grok_video_v15_lite 2 s, start = S23A R01",
+    "job_id": "ecef2bcc-b680-4cde-be18-3c52387fc79c",
+    "credits": 2,
+    "qa": "Car slides in from the right and travels right to left past the line with rear smoke; no contact; no driver. Slip angle is mild (reads as a fast slide more than a drift).",
+    "status": "AWAITING DIRECTOR REVIEW",
+    "date": "2026-12-01"
+  },
+  "S23B_END_R01": {
+    "file": "ACT_04/MAG7_SHOT_23B_END_R01.png",
+    "job": "5b10b4a5-59b0-4098-acd3-10ef8a55ef50",
+    "model": "gpt_image_2_6 medium, ref = S23B R02",
+    "credits": 1,
+    "qa": "Push-in end frame: rear and plate large and centred, group in order behind the wing, no badges. Plate replaced in post.",
+    "status": "AWAITING DIRECTOR REVIEW",
+    "date": "2026-12-01"
+  },
+  "S23B_KLING3_T01": {
+    "file": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_23B_kling3_0_T01.mp4",
+    "cut": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_23B_kling3_0_T01_CUT_1.0s.mp4 (2.0-3.0 s)",
+    "model": "kling3_0 std 3 s, start = S23B R02, end = S23B_END R01",
+    "job_id": "afa86110-d41e-40c0-a735-4f8a03a82d8b",
+    "credits": 5.25,
+    "qa": "Steady push-in onto the plate, smoke rolling from both rear wheels, group holds. Little sideways sweep (push-in carries the energy).",
+    "status": "AWAITING DIRECTOR REVIEW",
+    "date": "2026-12-01"
+  },
+  "S23C_GROK_LITE_T01": {
+    "file": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_23C_grok_lite_T01.mp4",
+    "model": "grok_video_v15_lite 2 s, start = S23C R06 (uploaded media 98f25846-9fd6-4457-95a9-ae3f63fbd66f)",
+    "job_id": "c8f1c384-1899-4071-9f40-a4829187fc3f",
+    "credits": 2,
+    "qa": "FAIL (self-caught): car turned and drove toward camera until it filled the foreground, not stopping by Noelle.",
+    "status": "REJECTED",
+    "date": "2026-12-01"
+  },
+  "S23C_GROK_LITE_T02": {
+    "file": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_23C_grok_lite_T02.mp4",
+    "cut": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_23C_grok_lite_T02_CUT_1.0s.mp4 (0-1.0 s)",
+    "model": "grok_video_v15_lite 2 s, start = S23C R06, car held in place",
+    "job_id": "f36fde08-96c1-421b-ade7-94037ee16f73",
+    "credits": 2,
+    "qa": "Car slides a short distance in the first ~0.5 s, then rocks and settles at the same size and angle; smoke thins; line reacts.",
+    "status": "AWAITING DIRECTOR REVIEW",
+    "date": "2026-12-01"
+  },
+  "S26_KLING3_T01": {
+    "file": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_26_kling3_0_T01.mp4",
+    "cut": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_26_kling3_0_T01_CUT_1.0s.mp4 (1.9-2.9 s)",
+    "model": "kling3_0 std 3 s, start = S26_START R02, end = S26_END R07",
+    "job_id": "0fbb26be-7b2a-4eb6-ac72-e57fe510db5b",
+    "credits": 5.25,
+    "qa": "Right hand raises, glasses lower, eyes appear with a lifted eyebrow; mouth closed; tee unchanged.",
+    "status": "AWAITING DIRECTOR REVIEW",
+    "date": "2026-12-01"
+  },
+  "S23_S25_ACT_IV_REVIEW_T01": {
+    "file": "04_GENERATED_CLIPS/model_test/MAG7_S23-S25_ACT_IV_REVIEW_T01.mp4",
+    "note": "S23 1.5 + S23A/B/C 1.0 + S26 1.0 + S24 1.04 + S25 2.0 = 8.54 s, VO at 7.04 s. Review reel only, not the final edit.",
+    "date": "2026-12-01"
   }
 }
