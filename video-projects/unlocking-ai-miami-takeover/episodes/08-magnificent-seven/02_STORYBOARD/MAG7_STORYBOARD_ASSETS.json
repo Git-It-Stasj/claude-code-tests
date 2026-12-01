@@ -1825,7 +1825,7 @@
   },
   "S23_GROK_LITE_T01": {
     "file": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_23_grok_lite_T01.mp4",
-    "cut": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_23_grok_lite_T01_CUT_1.5s.mp4 (0.3-1.8 s)",
+    "cut": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_23_grok_lite_T01_REV_CUT_1.5s.mp4 (0-1.5 s reversed; ends on the approved start frame, everyone looking back; director 2026-12-01)",
     "model": "grok_video_v15_lite 2 s, start = S23_START R05",
     "job_id": "f10ab25b-d34c-4c6c-a52e-476bd3bdd26f",
     "credits": 2,
@@ -1859,7 +1859,7 @@
     "job_id": "afa86110-d41e-40c0-a735-4f8a03a82d8b",
     "credits": 5.25,
     "qa": "Steady push-in onto the plate, smoke rolling from both rear wheels, group holds. Little sideways sweep (push-in carries the energy).",
-    "status": "AWAITING DIRECTOR REVIEW",
+    "status": "RETIRED (director 2026-12-01: needs a right-to-left orbital drift with smoke trailing the car, not a push-in)",
     "date": "2026-12-01"
   },
   "S23C_GROK_LITE_T01": {
@@ -1873,11 +1873,11 @@
   },
   "S23C_GROK_LITE_T02": {
     "file": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_23C_grok_lite_T02.mp4",
-    "cut": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_23C_grok_lite_T02_CUT_1.0s.mp4 (0-1.0 s)",
+    "cut": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_23C_grok_lite_T02_SETTLED_CUT_1.0s.mp4 (1.25-2.04 s slowed to 1.0 s)",
     "model": "grok_video_v15_lite 2 s, start = S23C R06, car held in place",
     "job_id": "f36fde08-96c1-421b-ade7-94037ee16f73",
     "credits": 2,
-    "qa": "Car slides a short distance in the first ~0.5 s, then rocks and settles at the same size and angle; smoke thins; line reacts.",
+    "qa": "Car slides a short distance in the first ~0.5 s, then rocks and settles at the same size and angle; smoke thins; line reacts. Director 2026-12-01: the car hopped (\"jumping for joy\", nose lifts 0.33-1.2 s); cut moved to the settled tail, car level throughout.",
     "status": "AWAITING DIRECTOR REVIEW",
     "date": "2026-12-01"
   },
@@ -1895,5 +1895,31 @@
     "file": "04_GENERATED_CLIPS/model_test/MAG7_S23-S25_ACT_IV_REVIEW_T01.mp4",
     "note": "S23 1.5 + S23A/B/C 1.0 + S26 1.0 + S24 1.04 + S25 2.0 = 8.54 s, VO at 7.04 s. Review reel only, not the final edit.",
     "date": "2026-12-01"
+  },
+  "S23B_ARC_START_R01": {
+    "file": "ACT_04/MAG7_SHOT_23B_ARC_START_R01.png",
+    "job": "eba364ef-c44e-4400-93ce-9f865e4798b3",
+    "model": "gpt_image_2_6 medium, ref = S23B R02",
+    "credits": 1,
+    "date": "2026-12-01",
+    "qa": "Car on the right, tail angled toward camera-right, nose to upper left; smoke trails right; group in order.",
+    "status": "AWAITING DIRECTOR REVIEW"
+  },
+  "S23B_ARC_END_R01": {
+    "file": "ACT_04/MAG7_SHOT_23B_ARC_END_R01.png",
+    "job": "e8e15537-ddbf-4651-82b0-9ddf28d00f12",
+    "model": "gpt_image_2_6 medium, ref = S23B R02",
+    "credits": 1,
+    "date": "2026-12-01",
+    "qa": "Car on the left, tail angled toward camera-left, nose to upper right (leads into S23C); smoke trails right along the arc.",
+    "status": "AWAITING DIRECTOR REVIEW"
+  },
+  "S23B_MINIMAX_PLAN": {
+    "model": "minimax_h3_max 5 s 768p",
+    "start": "S23B_ARC_START_R01",
+    "end": "S23B_ARC_END_R01",
+    "image_reference": "S23B R02 (square-on midpoint)",
+    "quote": "12.5 credits",
+    "status": "QUOTED, awaiting approval"
   }
 }
