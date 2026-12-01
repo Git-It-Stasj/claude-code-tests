@@ -7,18 +7,20 @@ R02 (director notes 2026-11-30: pier wall stuck to the hoods; ocean should move)
     the empty plate, then filled column by column from the hood line down to the tyre contact, so the
     wall, lights, sky and floor never travel with a car. Its reflection is the car's own silhouette
     mirrored about the ground line, fading with depth.
-  - The parked car from the previous shot stays as a layer behind the arriving car; any part of it left
-    above the new car dissolves over 0.35 s after the new nose passes that column (it would otherwise be
-    sliced by a vertical line), so each shot ends on the approved END framing.
+  - R04 (director 2026-12-01): no dissolve. Every parked car stays drawn; the arriving car simply covers
+    it. While each new car rolls in, the camera backs away: all parked cars recede (x0.6 per arrival,
+    smoothstep over the roll-in) toward the horizon at the right frame edge, so they sink behind the
+    new car the way a car one space further back would, and their cropped right side never shows.
   - Motion (as R01): nose-first from screen-right; constant speed to 1.2 s, smooth braking, stop at
     1.65 s, hold to 2.0 s. Rim turns anti-clockwise by distance / rolling radius and lands at 0 deg
     (spokes as in the END frame). Braking nose-dip and damped settle on the body only. Off-screen
     rounded, inked nose cap (the END frames crop each nose). 10-sample motion blur, 180-degree shutter.
-  - Camera (director 2026-11-30, option B): one slow pull-back across all seven shots, 1.15x at the
-    start of S06 easing out to 1.0x (the approved framing) as Rachel parks at the end of S12. Pivot at
-    wheel-hub height, frame centre. Applied after compositing, on the global 14 s clock.
-Input frames are never modified. Writes 04_GENERATED_CLIPS/post_built/MAG7_SHOT_<NN>_POSTBUILT_R03.mp4
-(752x1344, 24 fps, 2.0 s) and the 14 s sequence MAG7_S06-S12_POSTBUILT_SEQ_R03.mp4.
+  - S12B (R04, director option "close-ups, then pull back"): after Rachel parks, the camera pulls back
+    and up from her wheel into the approved parked-row plate (MAG7_PARKED_ROW_PLATE_R02), so the
+    whole line of seven shows. Zoom-dissolve matched on Rachel's front wheel, 2.0 s.
+Input frames are never modified. Writes 04_GENERATED_CLIPS/post_built/MAG7_SHOT_<NN>_POSTBUILT_R04.mp4
+(752x1344, 24 fps, 2.0 s), MAG7_SHOT_12B_POSTBUILT_R04.mp4 (2.0 s) and the 16 s sequence
+MAG7_S06-S12B_POSTBUILT_SEQ_R04.mp4. Shot numbers as arguments render only those (13 = S12B).
 Usage: python3 scripts/mag7_wheel_rollin.py"""
 import os, subprocess
 import numpy as np, cv2
@@ -28,12 +30,14 @@ EP = os.path.join(ROOT, 'episodes/08-magnificent-seven')
 EMPTY = os.path.join(EP, '01_REFERENCES/CAMERA_MASTERS/CAM_WHEEL_EMPTY_R02.png')
 END = os.path.join(EP, '02_STORYBOARD/ACT_02/MAG7_SHOT_%02d_END_R01.png')
 OUT = os.path.join(EP, '04_GENERATED_CLIPS/post_built')
-REV = 'R03'
+REV = 'R04'
+ROW = os.path.join(EP, '02_STORYBOARD/ACT_04/MAG7_PARKED_ROW_PLATE_R02.png')
+ROW_WHEEL = (231.0, 881.0, 34.0)  # Rachel's front wheel in the parked-row plate (centre, tyre radius)
 FPS, DUR, T_BRAKE, T_STOP = 24, 2.0, 1.2, 1.65
 SUB, SHUTTER = 10, 0.5
 TYRE_K = 1.19                    # tyre outer radius / rim radius (measured on S06: 272 / 229)
 PAD, CAP = 90, 70
-FADE_PREV = 0.35                 # the covered car's leftover top dissolves this long after the nose passes
+RECEDE, PIVOT_R = 0.6, (752.0, 358.0)   # parked cars shrink x0.6 per arrival toward the right-edge horizon
 INKC = np.array([18, 12, 14], np.float32)
 OCEAN = np.array([[0, 356], [272, 356], [272, 362], [0, 426]], np.int32)   # band left of the pier wall
 
@@ -165,34 +169,61 @@ def dip(t):
     if t < T_STOP: s = (t - T_BRAKE) / (T_STOP - T_BRAKE); return 2.5 * s * s * (3 - 2 * s)
     u = t - T_STOP; return 2.5 * np.exp(-7 * u) * np.cos(2 * np.pi * 2.6 * u)
 
-def render(prev, car, ocean, T0):
-    W, H = car.W, car.H; cols = np.arange(W, dtype=np.float32)
-    ts = np.linspace(0, DUR, 2001); nose = np.array([offset(t, car.D) for t in ts]) + car.nose
-    t_pass = np.interp(-cols, -nose, ts)                     # when the new nose passes each column
-    frames = []
+def rest(car):
+    """The parked car (reflection, body, wheel at rest) as premultiplied colour + alpha in frame space."""
+    W, H = car.W, car.H; f = np.zeros((H, W, 3), np.float32); a = np.zeros((H, W), np.float32)
+    M = np.float32([[1, 0, -PAD], [0, 1, 0]]); sh = lambda im: cv2.warpAffine(im, M, (W, H))
+    img = sh(car.img)
+    for al in (car.refl, np.clip(car.body + car.tyre, 0, 1)):
+        aa = np.clip(sh(al), 0, 1); f = f * (1 - aa[..., None]) + img * aa[..., None]; a = a + aa * (1 - a)
+    return f, a
+
+def recede(t):
+    u = np.clip(t / T_STOP, 0, 1); return RECEDE ** (u * u * (3 - 2 * u))
+
+def draw_parked(f, parked, t):
+    """parked: [(colour, alpha, depth)], oldest first; depth = arrivals already behind; t = roll-in clock."""
+    px, py = PIVOT_R
+    for c, a, depth in parked:
+        z = RECEDE ** depth * recede(t)
+        M = np.float32([[z, 0, px - z * px], [0, z, py - z * py]])
+        cw = cv2.warpAffine(c, M, (f.shape[1], f.shape[0]), flags=cv2.INTER_AREA)
+        aw = cv2.warpAffine(a, M, (f.shape[1], f.shape[0]), flags=cv2.INTER_AREA)[..., None]
+        f = f * (1 - aw) + cw * aw
+    return f
+
+def render(parked, car, ocean, T0):
+    W, H = car.W, car.H; frames = []
     for k in range(int(DUR * FPS)):
         acc = np.zeros((H, W, 3), np.float32)
         bg = ocean(T0 + k / FPS)
         for s in range(SUB):
             t = max((k + SHUTTER * (s + 0.5) / SUB - SHUTTER / 2) / FPS, 0.0) if k else 0.0
-            x = offset(t, car.D); f = bg
-            if prev is not None:                              # hidden as the new nose passes
-                wipe = np.repeat(np.clip(1 - (t - t_pass) / FADE_PREV, 0, 1)[None], H, 0)
-                f = prev.draw(f, 0.0, 9.0, wipe)
-            acc += car.draw(f, x, t)
+            acc += car.draw(draw_parked(bg, parked, t), offset(t, car.D), t)
         frames.append(np.clip(acc / SUB, 0, 255).astype(np.uint8))
     return frames
 
-Z0, SEQ_DUR, PIVOT = 1.15, 7 * 2.0, (376.0, 775.0)
-
-def dolly(frame, T):
-    """Pull-back on the sequence clock T (0 = start of S06, 14 = end of S12)."""
-    u = np.clip(T / (SEQ_DUR - 1 / FPS), 0, 1); e = u * u * (3 - 2 * u)      # ease in and out
-    z = Z0 + (1.0 - Z0) * e
-    px, py = PIVOT
-    M = np.float32([[z, 0, px - z * px], [0, z, py - z * py]])
-    return cv2.warpAffine(frame, M, (frame.shape[1], frame.shape[0]), flags=cv2.INTER_LANCZOS4,
-                          borderMode=cv2.BORDER_REFLECT)
+def pullback(last, car, n=int(DUR * FPS)):
+    """S12B: from Rachel's close-up (last frame) back and up into the parked-row plate."""
+    row = cv2.imread(ROW).astype(np.float32); H, W = row.shape[:2]
+    rx, ry, rr = ROW_WHEEL; z0 = car.R / rr; lastf = last.astype(np.float32)
+    feather = np.ones((H, W), np.float32); cv2.rectangle(feather, (0, 0), (W - 1, H - 1), 0, 12)
+    feather = cv2.GaussianBlur(feather, (0, 0), 6)
+    out = []
+    for k in range(n):
+        u = k / (n - 1); e = u * u * (3 - 2 * u)
+        zp = z0 ** (1 - e)                                    # plate zoom, log-eased to 1.0
+        cx, cy = car.cx + (rx - car.cx) * e, car.cy + (ry - car.cy) * e
+        Mp = np.float32([[zp, 0, cx - zp * rx], [0, zp, cy - zp * ry]])
+        f = cv2.warpAffine(row, Mp, (W, H), flags=cv2.INTER_CUBIC, borderMode=cv2.BORDER_REFLECT)
+        zc = zp / z0                                          # the close-up rides the same move
+        Mc = np.float32([[zc, 0, cx - zc * car.cx], [0, zc, cy - zc * car.cy]])
+        c = cv2.warpAffine(lastf, Mc, (W, H), flags=cv2.INTER_AREA)
+        m = cv2.warpAffine(feather, Mc, (W, H), flags=cv2.INTER_LINEAR)
+        m = 1 - (1 - m) * np.clip((1 - zc) / 0.1, 0, 1)        # no soft border while still full frame
+        a = m[..., None] * np.clip(1 - e / 0.3, 0, 1)         # gone by 30 % of the move
+        out.append(np.clip(f * (1 - a) + c * a, 0, 255).astype(np.uint8))
+    return out
 
 def write(path, frames):
     H, W = frames[0].shape[:2]
@@ -206,14 +237,17 @@ if __name__ == '__main__':
     import sys
     os.makedirs(OUT, exist_ok=True)
     only = [int(a) for a in sys.argv[1:]]
-    empty = cv2.imread(EMPTY); ocean = ocean_layer(empty); seq = []; prev = None
+    empty = cv2.imread(EMPTY); ocean = ocean_layer(empty); seq = []; parked = []; frames = None
     for n in range(6, 13):
         car = Car(n, empty)
-        if not only or n in only:
-            frames = render(prev, car, ocean, (n - 6) * DUR)
-            frames = [dolly(f, (n - 6) * DUR + k / FPS) for k, f in enumerate(frames)]
-            write(os.path.join(OUT, f'MAG7_SHOT_{n:02d}_POSTBUILT_{REV}.mp4'), frames); seq += frames
+        if not only or n in only or (n == 12 and 13 in only):
+            frames = render(parked, car, ocean, (n - 6) * DUR)
+            if not only or n in only:
+                write(os.path.join(OUT, f'MAG7_SHOT_{n:02d}_POSTBUILT_{REV}.mp4'), frames); seq += frames
             print('S%02d wheel (%.0f,%.0f) rim %.0f tyre %.0f travel %d px' % (n, car.cx, car.cy, car.r, car.R, car.D))
-        prev = car
+        parked = [(c, a, d + 1) for c, a, d in parked] + [(*rest(car), 0)]
+    if not only or 13 in only:
+        pb = pullback(frames[-1], car)
+        write(os.path.join(OUT, f'MAG7_SHOT_12B_POSTBUILT_{REV}.mp4'), pb); seq += pb
     if not only:
-        write(os.path.join(OUT, f'MAG7_S06-S12_POSTBUILT_SEQ_{REV}.mp4'), seq)
+        write(os.path.join(OUT, f'MAG7_S06-S12B_POSTBUILT_SEQ_{REV}.mp4'), seq)

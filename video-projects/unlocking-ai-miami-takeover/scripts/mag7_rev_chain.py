@@ -13,7 +13,7 @@ Writes 05_AUDIO/ENGINES/TEMP/MAG7_REV_<CAR>_TEMP_R01.wav (one trimmed rev each),
 05_AUDIO/ENGINES/MAG7_REV_CHAIN_S05-S12_TEMP_R01.wav (the chain, starting at S05 = 0:10)
 and a preview: S05 storyboard frames (2 s) + the post-built S06-S12 roll-ins with the chain.
 Optional: a generated S05 clip as the 2nd argument replaces the two storyboard stills with the clip's first
-2 s (the S05 slot), so the rev and Noelle's turn can be judged together; the output is named after the clip.
+2 s (the S05 slot), so the rev and Noelle's turn play together; the output name carries the clip's engine tag.
 Usage: python3 scripts/mag7_rev_chain.py <folder with the downloaded library mp3s> [S05 clip]"""
 import os, sys, subprocess
 import numpy as np
@@ -32,8 +32,8 @@ REVS = [
     ('RACHEL_LAMBO',  12, 'rachel_scream.mp3', '567af99b-7538-4703-b88e-9bb56a8617ef', 27.2, 'Mazda RX-8 RENESIS rev (high-revving)'),
 ]
 LINDA_IN_S05 = 0.3            # seconds into S05: the rev that makes Noelle turn
-SEQ = 'MAG7_S06-S12_POSTBUILT_SEQ_R03.mp4'                 # post-built roll-ins to preview over
-PREVIEW = 'MAG7_S05-S12_POSTBUILT_REVS_PREVIEW_R03.mp4'
+SEQ = 'MAG7_S06-S12B_POSTBUILT_SEQ_R04.mp4'                # post-built roll-ins + S12B pull-back (16 s)
+PREVIEW = 'MAG7_S05-S12B_POSTBUILT_REVS_PREVIEW_R04.mp4'
 
 def load(path, start, dur):
     raw = subprocess.run(['ffmpeg', '-v', 'error', '-ss', str(start), '-t', str(dur), '-i', path, '-ac', '2',
@@ -62,7 +62,7 @@ def wav(path, x):
 if __name__ == '__main__':
     src = sys.argv[1]
     tmp = os.path.join(EP, '05_AUDIO/ENGINES/TEMP'); os.makedirs(tmp, exist_ok=True)
-    total = SLOT + 7 * SLOT                                 # S05 + S06..S12, chain starts at 0:10
+    total = SLOT + 8 * SLOT                                 # S05 + S06..S12 + S12B, chain starts at 0:10
     mix = np.zeros((int(total * SR) + SR, 2), np.float32)
     for name, shot, f, _, st, _ in REVS:
         x = pan_right(shape(load(os.path.join(src, f), st, LEN)))
@@ -80,7 +80,7 @@ if __name__ == '__main__':
     s05 = sys.argv[2] if len(sys.argv) > 2 else None
     if s05:                                                 # generated S05 clip, first 2 s (the S05 slot)
         tag = os.path.basename(s05).replace('MAG7_SHOT_S05_', '').replace('.mp4', '')
-        out = os.path.join(EP, '04_GENERATED_CLIPS/model_test', PREVIEW.replace('POSTBUILT_REVS', f'REVS_S05-{tag}'))
+        out = os.path.join(pb, PREVIEW.replace('POSTBUILT_REVS', f'POSTBUILT_S05-{tag}_REVS'))
         ins = ['-t', str(SLOT), '-i', s05]
         flt = ('[0:v]scale=752:1344,setsar=1,fps=24[a];[1:v]fps=24,setsar=1[c];[a][c]concat=n=2:v=1:a=0[v]')
         amap = '2:a'
