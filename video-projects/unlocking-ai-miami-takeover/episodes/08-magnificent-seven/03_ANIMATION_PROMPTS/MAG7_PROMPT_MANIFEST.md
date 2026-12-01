@@ -154,6 +154,8 @@ Each shot starts on the previous shot's END (the parked car) and the arriving ca
 
 Each 2 s slot = ~0.9 s footfall (S13–S19, foot lands on the beat) + ~1.1 s low-angle hero insert (S13H–S19H). Hero framing (template S17H R03): ground-level camera behind the rear driver-side quarter, whole rear and centred plate in frame, character head to toe. Door open at normal height, swung outward and behind the character (it does NOT lift). Only Sonny's door lifts; Eva stands behind her rear-hinged door.
 
+**STEP-OUT DIRECTION LOCK (director, 2026-12-01, applies to S13–S19):** every car's nose points screen-LEFT. The leg enters from the RIGHT side of the frame at seat height (upper right, hem/trouser at the top-right edge), the shin angles down and to the left, and the foot plants with the TOE POINTING LEFT, toward the nose, exactly as in each shot's approved END frame. The foot never comes from the left/pedal/hinge side, never drops vertically from the top edge, and never points right. QA each take on frame strips: entry side, entry height, toe direction at every sampled frame. (Grok Lite T01 came from the hinge side; T02 came from the right but dropped from the top with the toe pointing right. Both rejected.)
+
 ### S13 · 0:26–0:26.9 · Linda's black patent pump hits the pavement
 - **Frames:** START `02_STORYBOARD/ACT_03/MAG7_SHOT_13_START_R01.png`; END `02_STORYBOARD/ACT_03/MAG7_SHOT_13_END_R02.png`
 - **References:** `01_REFERENCES/CHARACTERS/LINDA/approved/` (footwear panel); `01_REFERENCES/VEHICLES/LINDA_ASTONMARTIN/approved/` DOOR_OPEN_L

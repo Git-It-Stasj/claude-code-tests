@@ -132,3 +132,7 @@
 ## Noelle's sunglasses (user's call, EP05)
 
 - Noelle holds her sunglasses without lowering them. Image-to-video models keep sliding them down over her mouth (EP05 S07, two takes), which breaks lip sync. Prompt: "holds her sunglasses where they are; they do not move or lower at all".
+
+## MAG7 footfalls (director lock, EP08)
+
+- Before animating any MAG7 step-out (S13–S19), lock the direction: the car's nose points screen-left, the leg enters from the right side of frame at seat height, and the foot plants with the toe pointing left (toward the nose), matching the shot's approved END frame. Never from the hinge/pedal side, never dropping from the top edge, never toe-right. Two Grok Lite takes on S13 broke this and the user caught both. Check entry side, height and toe direction on a frame strip before showing a take.

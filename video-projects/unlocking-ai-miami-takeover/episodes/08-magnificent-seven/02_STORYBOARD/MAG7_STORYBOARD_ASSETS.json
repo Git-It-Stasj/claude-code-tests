@@ -1567,6 +1567,11 @@
     "start_frame": "S13_START (f9b83048)",
     "date": "2026-12-01",
     "qa": "Leg enters from the right as asked, but drops in from the top edge of frame outside the car body, so it reads as someone stepping into shot rather than out of the cabin. Lands ~0.5 s, holds. Car, door, camera steady.",
-    "status": "awaiting director review"
+    "status": "REJECTED by director: wrong direction again (dropped from top, toe pointing right)"
+  },
+  "STEPOUT_DIRECTION_LOCK": {
+    "date": "2026-12-01",
+    "applies_to": "S13-S19",
+    "rule": "Nose screen-left; leg enters from right at seat height; toe points left toward the nose, matching each approved END frame."
   }
 }
