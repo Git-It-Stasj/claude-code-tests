@@ -1752,7 +1752,27 @@
     "status": "awaiting director review"
   },
   "S13H_S19H_HERO_REVIEW": {
-    "file": "04_GENERATED_CLIPS/model_test/MAG7_S13H-S19H_HERO_REVIEW_T02.mp4",
-    "note": "T02: S16H/S18H/S19H re-cut on their motion; S14H/S17H still static"
+    "file": "04_GENERATED_CLIPS/model_test/MAG7_S13H-S19H_HERO_REVIEW_T03.mp4",
+    "note": "T03: S14H/S17H retakes cut in"
+  },
+  "S14H_KLING3_T02": {
+    "file": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_14H_kling3_0_T02.mp4",
+    "cut": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_14H_kling3_0_T02_CUT_1.1s.mp4 (0.6-1.7 s)",
+    "model": "kling3_0 std",
+    "job_id": "e29c4712-d4ed-48f1-abea-a831916edef1",
+    "credits": 5.25,
+    "date": "2026-12-01",
+    "qa": "PARTIAL: no head turn as prompted; a small smile forms ~1.0-1.75 s (face change ~2x T01). Face matches keyframe, drift 0.",
+    "status": "awaiting director review"
+  },
+  "S17H_KLING3_T02": {
+    "file": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_17H_kling3_0_T02.mp4",
+    "cut": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_17H_kling3_0_T02_CUT_1.1s.mp4 (0.2-1.3 s)",
+    "model": "kling3_0 std",
+    "job_id": "9f6d2b5d-dbf9-412a-b7ce-ac24bbf0791c",
+    "credits": 5.25,
+    "date": "2026-12-01",
+    "qa": "PASS: head lifts slightly and a broad grin builds ~0.25-0.75 s and holds (face change ~4.5x T01). Phone stays in hand, door unchanged, drift 0.",
+    "status": "awaiting director review"
   }
 }
