@@ -1531,5 +1531,18 @@
       "04_GENERATED_CLIPS/post_built/retired/MAG7_SHOT_12B_POSTBUILT_R04.mp4"
     ],
     "note": "Act II is now the approved dolly sequence MAG7_DOLLY_S06-S12_R01 alone (19.5 s). R04 S06-S12B sequence/preview files kept as history; superseded."
+  },
+  "S13_KLING_TEST": {
+    "status": "T01 done; awaiting director review",
+    "approved_scope": "director 2026-12-01: \"Let's test S13 foot fall first\" (Kling 4.0, 3 s, 7.5 credits)",
+    "job": "780de7e2-3a48-4a3e-9341-2b977c8bc3aa",
+    "model": "kling4_0 image-to-video 720p 3 s, start=S13_START R01 (job f9b83048), end=S13_END R02 (job 7c897554)",
+    "clip": "04_GENERATED_CLIPS/MAG7_SHOT_13_ANIM_T01.mp4 (716x1280, 24 fps, 3.04 s)",
+    "review_notes": [
+      "foot swings in from the cabin side, lands flat at about 1.8-2.0 s, settles by 2.5 s; last frame matches S13_END (mean diff 3.4)",
+      "car, door and camera stay still; black patent pump, bare calf, red skirt hem as on the END frame",
+      "mid-swing (1.0-1.6 s) only one leg shows, so the red hem at mid-calf could read as a trouser cuff; director to judge",
+      "edit: the 0.9 s slot would use about 1.2-2.1 s (foot lands on the beat)"
+    ]
   }
 }
