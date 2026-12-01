@@ -1662,5 +1662,15 @@
     "file": "04_GENERATED_CLIPS/model_test/MAG7_S13-S19_REVERSE_REVIEW_T01.mp4",
     "duration_s": 7.29,
     "note": "review reel only, untrimmed 1.04 s clips back to back"
+  },
+  "S13H_GROK_LITE_TEST": {
+    "file": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_13H_grok_lite_T01.mp4",
+    "model": "grok_video_v15_lite",
+    "job_id": "0952c738-eb82-416d-92d2-560b2cbec669",
+    "credits": 1,
+    "duration_s": 1.04,
+    "date": "2026-12-01",
+    "qa": "FAIL (self-QA): Linda turns from left profile to face camera by ~0.5 s and the face is redrawn (wider eyes, different nose/brow); camera pushes ~14 px despite locked-camera prompt. Arms stay crossed, plate and door hold.",
+    "status": "REJECTED (self-QA), not for use"
   }
 }
