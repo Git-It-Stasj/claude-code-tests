@@ -81,11 +81,13 @@ class Stage:
         (xs, ys) candidates and a blend weight (cross-fade at the plate's near edge)."""
         x, y = self.xx, self.yy; dx = np.maximum(PPX - x, 1e-3)
         zp = A / dx; zs = zp - d
-        delta = 0.35                                     # fade band just past the plate's left edge
-        k = np.maximum(np.ceil((Z_EDGE - zs) / P_WALL), 1)
-        w = np.clip((zs - Z_EDGE + delta) / delta, 0, 1)
+        delta = 0.35                                     # fade band at every period boundary
+        lo = Z_EDGE - delta                              # direct samples may reach delta past the edge
+        k = np.where(zs >= lo, 0, np.ceil((lo - zs) / P_WALL))
+        za = zs + k * P_WALL                             # in [lo, lo + P)
+        w = np.clip((za - lo) / delta, 0, 1)             # near lo, fade to the next period: no jump
         out = []
-        for z in (np.maximum(zs, Z_EDGE - delta), zs + k * P_WALL):
+        for z in (za, za + P_WALL):
             xs = PPX - A / z; ys = YH + (y - YH) * (PPX - xs) / dx
             out.append((np.where(x < PPX, xs, x).astype(np.float32), np.where(x < PPX, ys, y).astype(np.float32)))
         return out, np.where(x < PPX, w, 1.0).astype(np.float32)
