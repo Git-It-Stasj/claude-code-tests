@@ -1585,5 +1585,82 @@
     "date": "2026-12-01",
     "qa": "Direction lock met on all sampled frames: leg enters from the right at seat height, toe points left throughout, lands ~0.75 s and holds. Ends on the approved END frame. Clip opens with the foot already at the door opening (not an empty doorway).",
     "status": "awaiting director review"
+  },
+  "S14_GROK_LITE_REVERSE_T01": {
+    "file": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_14_grok_lite_T01_REV.mp4",
+    "raw": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_14_grok_lite_T01_withdraw_RAW.mp4",
+    "model": "grok_video_v15_lite",
+    "method": "start=S14_END, withdraw, reversed in post",
+    "job_id": "006307c4-a81a-41ec-85b3-78d78394f9e3",
+    "credits": 1,
+    "duration_s": 1.04,
+    "date": "2026-12-01",
+    "qa": "Direction lock met on 8 sampled frames (leg from right at seat height, toe left). Camera drift <=0.6 px. Ends on approved END frame. Foot starts at far left with the leg stretched out, then swings down-right to plant.",
+    "status": "awaiting director review"
+  },
+  "S15_GROK_LITE_REVERSE_T01": {
+    "file": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_15_grok_lite_T01_REV.mp4",
+    "raw": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_15_grok_lite_T01_withdraw_RAW.mp4",
+    "model": "grok_video_v15_lite",
+    "method": "start=S15_END, withdraw, reversed in post",
+    "job_id": "d047ecbb-a21e-41ee-aec7-c0b8c1249ef9",
+    "credits": 1,
+    "duration_s": 1.04,
+    "date": "2026-12-01",
+    "qa": "Direction lock met on 8 sampled frames (leg from right at seat height, toe left). Camera drift <=0.6 px. Ends on approved END frame. Clean drop from the door opening.",
+    "status": "awaiting director review"
+  },
+  "S16_GROK_LITE_REVERSE_T01": {
+    "file": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_16_grok_lite_T01_REV.mp4",
+    "raw": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_16_grok_lite_T01_withdraw_RAW.mp4",
+    "model": "grok_video_v15_lite",
+    "method": "start=S16_END, withdraw, reversed in post",
+    "job_id": "06579ffc-31dd-4189-a9d1-02fbcf8b39d2",
+    "credits": 1,
+    "duration_s": 1.04,
+    "date": "2026-12-01",
+    "qa": "Direction lock met on 8 sampled frames (leg from right at seat height, toe left). Camera drift <=0.6 px. Ends on approved END frame. Foot starts at far left with the leg stretched out, then swings down-right to plant.",
+    "status": "awaiting director review"
+  },
+  "S17_GROK_LITE_REVERSE_T01": {
+    "file": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_17_grok_lite_T01_REV.mp4",
+    "raw": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_17_grok_lite_T01_withdraw_RAW.mp4",
+    "model": "grok_video_v15_lite",
+    "method": "start=S17_END, withdraw, reversed in post",
+    "job_id": "b6c3f34f-f80c-4419-9f4e-3815e7ab13ed",
+    "credits": 1,
+    "duration_s": 1.04,
+    "date": "2026-12-01",
+    "qa": "Direction lock met on 8 sampled frames (leg from right at seat height, toe left). Camera drift <=0.6 px. Ends on approved END frame. Cleanest: shoe enters from the right edge inside the cabin.",
+    "status": "awaiting director review"
+  },
+  "S18_GROK_LITE_REVERSE_T01": {
+    "file": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_18_grok_lite_T01_REV.mp4",
+    "raw": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_18_grok_lite_T01_withdraw_RAW.mp4",
+    "model": "grok_video_v15_lite",
+    "method": "start=S18_END, withdraw, reversed in post",
+    "job_id": "05533849-cf3b-4af9-859a-b9d15c3703ad",
+    "credits": 1,
+    "duration_s": 1.04,
+    "date": "2026-12-01",
+    "qa": "Direction lock met on 8 sampled frames (leg from right at seat height, toe left). Camera drift <=0.6 px. Ends on approved END frame. Clean drop from the door opening.",
+    "status": "awaiting director review"
+  },
+  "S19_GROK_LITE_REVERSE_T01": {
+    "file": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_19_grok_lite_T01_REV.mp4",
+    "raw": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_19_grok_lite_T01_withdraw_RAW.mp4",
+    "model": "grok_video_v15_lite",
+    "method": "start=S19_END, withdraw, reversed in post",
+    "job_id": "c7bf30c2-ab91-4d9e-aca9-5fa5ba00a281",
+    "credits": 1,
+    "duration_s": 1.04,
+    "date": "2026-12-01",
+    "qa": "Direction lock met on 8 sampled frames (leg from right at seat height, toe left). Camera drift <=0.6 px. Ends on approved END frame. Clean drop from the door opening.",
+    "status": "awaiting director review"
+  },
+  "S13_S19_REVERSE_REVIEW": {
+    "file": "04_GENERATED_CLIPS/model_test/MAG7_S13-S19_REVERSE_REVIEW_T01.mp4",
+    "duration_s": 7.29,
+    "note": "review reel only, untrimmed 1.04 s clips back to back"
   }
 }
