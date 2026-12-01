@@ -1693,8 +1693,8 @@
     "job_id": "cef4b08c-fefc-463d-ab3e-e7607710e6e8",
     "credits": 5.25,
     "date": "2026-12-01",
-    "qa": "PASS (self-QA, 7 crops vs keyframe): face and pose match keyframe, camera drift 0 px. Very subtle: breath and faint smile; hands stay in pockets.",
-    "status": "awaiting director review"
+    "qa": "FAIL: effectively static. Self-QA wrongly passed it as 'very subtle'.",
+    "status": "REJECTED by director 2026-12-01: no visible movement (measured p99 change 7/255 over 3 s)"
   },
   "S15H_KLING3_T01": {
     "file": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_15H_kling3_0_T01.mp4",
@@ -1709,7 +1709,7 @@
   },
   "S16H_KLING3_T01": {
     "file": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_16H_kling3_0_T01.mp4",
-    "cut": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_16H_kling3_0_T01_CUT_1.1s.mp4 (1.0-2.1 s)",
+    "cut": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_16H_kling3_0_T01_CUT_1.1s.mp4 (0.45-1.55 s, re-cut on the motion)",
     "model": "kling3_0 std",
     "method": "start=end=approved hero keyframe",
     "job_id": "187a2265-3945-4d6e-b126-f8cf78c76f06",
@@ -1726,12 +1726,12 @@
     "job_id": "942b6dbd-c52a-4feb-9cfe-3819e49b7d01",
     "credits": 5.25,
     "date": "2026-12-01",
-    "qa": "PASS (self-QA, 7 crops vs keyframe): face and pose match keyframe, camera drift 0 px. Very subtle thumb/head movement on phone; does not look up.",
-    "status": "awaiting director review"
+    "qa": "FAIL: effectively static. Self-QA wrongly passed it as 'very subtle'.",
+    "status": "REJECTED by director 2026-12-01: no visible movement (measured p99 change 7/255 over 3 s)"
   },
   "S18H_KLING3_T01": {
     "file": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_18H_kling3_0_T01.mp4",
-    "cut": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_18H_kling3_0_T01_CUT_1.1s.mp4 (0.8-1.9 s)",
+    "cut": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_18H_kling3_0_T01_CUT_1.1s.mp4 (0.25-1.35 s, re-cut on the motion)",
     "model": "kling3_0 std",
     "method": "start=end=approved hero keyframe",
     "job_id": "f9b57b71-e9e9-46f1-be40-e97eadc41390",
@@ -1742,7 +1742,7 @@
   },
   "S19H_KLING3_T01": {
     "file": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_19H_kling3_0_T01.mp4",
-    "cut": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_19H_kling3_0_T01_CUT_1.1s.mp4 (0.8-1.9 s)",
+    "cut": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_19H_kling3_0_T01_CUT_1.1s.mp4 (1.45-2.55 s, re-cut on the motion)",
     "model": "kling3_0 std",
     "method": "start=end=approved hero keyframe",
     "job_id": "5cd7d9a5-84a5-42e5-91a1-42dfd991b8b2",
@@ -1752,7 +1752,7 @@
     "status": "awaiting director review"
   },
   "S13H_S19H_HERO_REVIEW": {
-    "file": "04_GENERATED_CLIPS/model_test/MAG7_S13H-S19H_HERO_REVIEW_T01.mp4",
-    "note": "1.1 s cuts back to back, no push-in or plate replacement yet"
+    "file": "04_GENERATED_CLIPS/model_test/MAG7_S13H-S19H_HERO_REVIEW_T02.mp4",
+    "note": "T02: S16H/S18H/S19H re-cut on their motion; S14H/S17H still static"
   }
 }
