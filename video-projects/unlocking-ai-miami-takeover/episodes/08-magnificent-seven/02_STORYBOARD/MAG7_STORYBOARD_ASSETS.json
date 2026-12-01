@@ -1245,7 +1245,7 @@
     "revision": "R02 2026-11-30: director asked for all plates to look like the original BBY TIGR. R01 (Anton lettering) retired to assets/plates/retired/*_R01_anton.png"
   },
   "S06_S12_postbuilt": {
-    "status": "R04 built (0 credits); awaiting director review",
+    "status": "R04 SUPERSEDED by DOLLY_RIG_S06_S12 R01 (approved 2026-12-01); S12B cut",
     "method": "scripts/mag7_wheel_rollin.py: car cut from approved END frame (diff vs CAM_WHEEL_EMPTY_R02), slid in nose-first from screen-right over the previous END frame; constant speed to 1.2 s, braking, stop on the END pose at 1.65 s, hold to 2.0 s; rim turns CCW by distance/rolling radius and lands at 0 deg; body nose-dip + damped settle; off-screen inked nose cap; 10-sample motion blur. Last frame = END frame exactly.",
     "clips": [
       "04_GENERATED_CLIPS/post_built/MAG7_SHOT_06_POSTBUILT_R04.mp4",
@@ -1482,7 +1482,7 @@
     ]
   },
   "DOLLY_RIG_POC": {
-    "status": "R01 APPROVED (director 2026-12-01: \"Approve of proof of concept\"); full ensemble in progress",
+    "status": "R01 APPROVED (director 2026-12-01: \"Approve of proof of concept\"); superseded by DOLLY_RIG_S06_S12 R01",
     "brief": "director 2026-12-01: Foreground Supercar Arrival Sequence (successive nearer-lane arrivals, continuous backward dolly)",
     "method": "post-built 2.5D rig, 0 credits: scripts/mag7_dolly_rig.py (reuses the mag7_wheel_rollin car cut-outs); plate CAM_WHEEL_EMPTY_R02 unmodified",
     "clip": "04_GENERATED_CLIPS/post_built/MAG7_DOLLY_POC_S06-S07_R01.mp4 (752x1344, 24 fps, 5.25 s)",
@@ -1507,7 +1507,7 @@
     ]
   },
   "DOLLY_RIG_S06_S12": {
-    "status": "R01 built (0 credits); awaiting director review",
+    "status": "R01 APPROVED (director 2026-12-01: \"The roll-in is what I was looking for! Approve.\")",
     "clip": "04_GENERATED_CLIPS/post_built/MAG7_DOLLY_S06-S12_R01.mp4 (752x1344, 24 fps, 19.5 s)",
     "settings": "same as approved proof of concept: recede 0.6 per arrival, dolly 2.6 s, hold 0.25 s, roll-in 1.65 s, tail 0.75 s",
     "arrivals_stop_s": {
@@ -1524,5 +1524,12 @@
       "camera backs off 5.8 depth units in total; pavement, seams and wall lamps beyond the plate are synthesised; lamp-period seams in the reflections fixed (cross-fade at every period)",
       "runtime 19.5 s vs the current 16 s S06-S12B block (S12B pull-back to the parked row not included); shorter dolly = cars arrive larger"
     ]
+  },
+  "S12B_cut_director_2026-12-01": {
+    "decision": "S12B CUT (director 2026-12-01: \"Remove S12B, no need for it.\")",
+    "retired": [
+      "04_GENERATED_CLIPS/post_built/retired/MAG7_SHOT_12B_POSTBUILT_R04.mp4"
+    ],
+    "note": "Act II is now the approved dolly sequence MAG7_DOLLY_S06-S12_R01 alone (19.5 s). R04 S06-S12B sequence/preview files kept as history; superseded."
   }
 }
