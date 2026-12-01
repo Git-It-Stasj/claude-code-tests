@@ -34,8 +34,8 @@ Legend: ✅ approved · 🟡 done, awaiting your review · ⬜ not started
 | S23B | Drift 2: rear sweep, IFALO UP close-up | New close-up end frame (~1) + Kling 3.0 std push-in (5.25); plate replaced in post | ~6.25 | ⬜ |
 | S23C | Drift 3: stops by Noelle | Grok Lite 2 s | 2 | ⬜ |
 | S26 | Noelle lowers her glasses | Kling 3.0 std start+end | 5.25 | ⬜ |
-| S24 | Allison's pump hits the pavement | Grok Lite reverse method (direction lock) | 1 | ⬜ |
-| S25 | Allison: "Did I miss it?" | Grok Lite base + sync_so | ~13 | ⬜ |
+| S24 | Allison's pump hits the pavement | Grok Lite reverse method (direction lock) | 1 | 🟡 T01 done |
+| S25 | Allison: "Did I miss it?" | Start R06 (door fix) + Grok Lite T02, cut to 2 s for assembly; sync_so still to run | 8 spent + ~7 | 🟡 T02 accepted; lip sync pending |
 | S27 | Lineup pan, now nine | Post pan | 0 | ⬜ |
 | S28 | S22 again with Allison | Post, same move as S22 | 0 | ⬜ |
 | S29 | Title card SEVEN → EIGHT | Post | 0 | ✅ |

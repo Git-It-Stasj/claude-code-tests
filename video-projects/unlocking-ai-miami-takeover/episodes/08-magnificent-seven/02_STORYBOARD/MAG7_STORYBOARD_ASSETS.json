@@ -1805,6 +1805,7 @@
   },
   "S25_GROK_LITE_T02": {
     "file": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_25_grok_lite_T02.mp4",
+    "cut": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_25_grok_lite_T02_CUT_2.0s.mp4 (0-2.0 s; director 2026-12-01: clip to 2 s for assembly)",
     "model": "grok_video_v15_lite 3 s, start = S25_START R06, prompt includes speaking 'Did I miss it?'",
     "job_id": "bc492a10-018b-4322-ac9b-52793ecf532e",
     "credits": 3,
