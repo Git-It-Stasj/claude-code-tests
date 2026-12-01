@@ -21,7 +21,7 @@ Legend: ✅ approved · 🟡 done, awaiting your review · ⬜ not started
 | Shot | Beat | Method | Status |
 |---|---|---|---|
 | S13–S19 | Seven footfalls | Grok Lite reverse method | ✅ approved (9 cr) |
-| S13H–S19H | Seven hero inserts | Subtle movement wanted; method pending | ⬜ |
+| S13H–S19H | Seven hero inserts | Kling 3.0 std anchored (S14H, S17H retaken); push-in + plates in post | ✅ (48.25 cr) |
 
 ## Act IV — Lineup, drift, Allison (0:40–1:05)
 | Shot | Beat | Method | Est. cr | Status |

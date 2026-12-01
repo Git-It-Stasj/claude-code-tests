@@ -1683,7 +1683,7 @@
     "duration_s": 3.04,
     "date": "2026-12-01",
     "qa": "PASS (self-QA, 9 face crops): left profile held throughout, face matches keyframe (mean diff 4.5-9.8), slow blink with slight head dip ~0.7-1.5 s, arms stay crossed. Camera drift 0.0 px. Door and plate unchanged.",
-    "status": "awaiting director review"
+    "status": "ACCEPTED 2026-12-01 (director moved on after hero reel T03: 'Keep this take. What's left')"
   },
   "S14H_KLING3_T01": {
     "file": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_14H_kling3_0_T01.mp4",
@@ -1694,7 +1694,7 @@
     "credits": 5.25,
     "date": "2026-12-01",
     "qa": "FAIL: effectively static. Self-QA wrongly passed it as 'very subtle'.",
-    "status": "REJECTED by director 2026-12-01: no visible movement (measured p99 change 7/255 over 3 s)"
+    "status": "RETIRED: replaced by T02"
   },
   "S15H_KLING3_T01": {
     "file": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_15H_kling3_0_T01.mp4",
@@ -1705,7 +1705,7 @@
     "credits": 5.25,
     "date": "2026-12-01",
     "qa": "PASS (self-QA, 7 crops vs keyframe): face and pose match keyframe, camera drift 0 px. Clean hair flick ~0.8-1.6 s, settles; other hand on hip. Brief arm motion blur as the hand rises (~0.5-0.75 s) falls before the cut; frames 0.85-1.2 s checked clean.",
-    "status": "awaiting director review"
+    "status": "ACCEPTED 2026-12-01 (director moved on after hero reel T03: 'Keep this take. What's left')"
   },
   "S16H_KLING3_T01": {
     "file": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_16H_kling3_0_T01.mp4",
@@ -1716,7 +1716,7 @@
     "credits": 5.25,
     "date": "2026-12-01",
     "qa": "PASS (self-QA, 7 crops vs keyframe): face and pose match keyframe, camera drift 0 px. Glances up and aside ~1.5-2.5 s; headset stays on; tablet held.",
-    "status": "awaiting director review"
+    "status": "ACCEPTED 2026-12-01 (director moved on after hero reel T03: 'Keep this take. What's left')"
   },
   "S17H_KLING3_T01": {
     "file": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_17H_kling3_0_T01.mp4",
@@ -1727,7 +1727,7 @@
     "credits": 5.25,
     "date": "2026-12-01",
     "qa": "FAIL: effectively static. Self-QA wrongly passed it as 'very subtle'.",
-    "status": "REJECTED by director 2026-12-01: no visible movement (measured p99 change 7/255 over 3 s)"
+    "status": "RETIRED: replaced by T02"
   },
   "S18H_KLING3_T01": {
     "file": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_18H_kling3_0_T01.mp4",
@@ -1738,7 +1738,7 @@
     "credits": 5.25,
     "date": "2026-12-01",
     "qa": "PASS (self-QA, 7 crops vs keyframe): face and pose match keyframe, camera drift 0 px. Writes and turns head slightly; glasses, notebook, pen hold; coach door unchanged.",
-    "status": "awaiting director review"
+    "status": "ACCEPTED 2026-12-01 (director moved on after hero reel T03: 'Keep this take. What's left')"
   },
   "S19H_KLING3_T01": {
     "file": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_19H_kling3_0_T01.mp4",
@@ -1749,7 +1749,7 @@
     "credits": 5.25,
     "date": "2026-12-01",
     "qa": "PASS (self-QA, 7 crops vs keyframe): face and pose match keyframe, camera drift 0 px. Talks on the phone (mouth moves), phone stays at ear.",
-    "status": "awaiting director review"
+    "status": "ACCEPTED 2026-12-01 (director moved on after hero reel T03: 'Keep this take. What's left')"
   },
   "S13H_S19H_HERO_REVIEW": {
     "file": "04_GENERATED_CLIPS/model_test/MAG7_S13H-S19H_HERO_REVIEW_T03.mp4",
@@ -1763,7 +1763,7 @@
     "credits": 5.25,
     "date": "2026-12-01",
     "qa": "PARTIAL: no head turn as prompted; a small smile forms ~1.0-1.75 s (face change ~2x T01). Face matches keyframe, drift 0.",
-    "status": "awaiting director review"
+    "status": "APPROVED by director 2026-12-01 ('Keep this take')"
   },
   "S17H_KLING3_T02": {
     "file": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_17H_kling3_0_T02.mp4",
@@ -1773,6 +1773,6 @@
     "credits": 5.25,
     "date": "2026-12-01",
     "qa": "PASS: head lifts slightly and a broad grin builds ~0.25-0.75 s and holds (face change ~4.5x T01). Phone stays in hand, door unchanged, drift 0.",
-    "status": "awaiting director review"
+    "status": "ACCEPTED 2026-12-01 (director moved on after hero reel T03: 'Keep this take. What's left')"
   }
 }
