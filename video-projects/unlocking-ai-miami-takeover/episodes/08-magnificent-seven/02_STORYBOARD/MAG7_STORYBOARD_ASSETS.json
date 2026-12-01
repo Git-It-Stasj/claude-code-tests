@@ -1448,5 +1448,20 @@
         "04_GENERATED_CLIPS/model_test/MAG7_SHOT_S05_kling4_0_T01.mp4"
       ]
     }
+  },
+  "S06_KLING_PULLBACK_TEST": {
+    "status": "T01 done; awaiting director review",
+    "approved_scope": "director 2026-12-01: \"One test clip first\" (S06 on Kling 4.0, 10 credits)",
+    "job": "b5d5926f-3306-4a05-9bc5-89d97c39a7ed",
+    "model": "kling4_0 image-to-video 720p 4 s",
+    "start_image": "01_REFERENCES/CAMERA_MASTERS/derived/CAM_WHEEL_EMPTY_R02_PUSHIN135.png (media 3ae58f4b; 1.35x push-in of CAM_WHEEL_EMPTY_R02)",
+    "end_image": "02_STORYBOARD/ACT_02/MAG7_SHOT_06_END_R01.png (media b91e6b40)",
+    "clip": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_S06_kling4_0_PULLBACK_T01.mp4",
+    "preview_with_rev": "04_GENERATED_CLIPS/model_test/MAG7_S05-S06_kling4_0_PULLBACK_REV_PREVIEW_T01.mp4 (Kling S05 first 2 s + this clip, Linda TEMP rev at 0.3 s)",
+    "review_notes": [
+      "camera pulls back visibly through the whole clip (horizon drops, wheel shrinks)",
+      "car rolls in nose-first and is near rest by about 2 s; clip is 4 s, so the 2 s S06 slot needs a trim or a retime",
+      "last frame matches the approved END frame closely; no badges or wordmarks seen"
+    ]
   }
 }
