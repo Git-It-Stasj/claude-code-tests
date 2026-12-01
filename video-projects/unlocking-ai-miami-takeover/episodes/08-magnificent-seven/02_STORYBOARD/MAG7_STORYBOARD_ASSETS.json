@@ -1505,5 +1505,24 @@
       "known: the Aston's off-screen nose cap (from the roll-in cut-out) shows horizontal streaking at the far left mid-dolly; pavement nearer than the plate is synthesised from the plate's nearest band",
       "interpretation: the plate's seawall runs along the left of the pier, so the camera dollies back along the pier with the wall alongside (not away from a wall in front)"
     ]
+  },
+  "DOLLY_RIG_S06_S12": {
+    "status": "R01 built (0 credits); awaiting director review",
+    "clip": "04_GENERATED_CLIPS/post_built/MAG7_DOLLY_S06-S12_R01.mp4 (752x1344, 24 fps, 19.5 s)",
+    "settings": "same as approved proof of concept: recede 0.6 per arrival, dolly 2.6 s, hold 0.25 s, roll-in 1.65 s, tail 0.75 s",
+    "arrivals_stop_s": {
+      "S06": 1.65,
+      "S07": 4.5,
+      "S08": 7.35,
+      "S09": 10.2,
+      "S10": 13.05,
+      "S11": 15.9,
+      "S12": 18.75
+    },
+    "review_notes": [
+      "all seven cars arrive in order from screen-right in successively nearer lanes, each covering the previous one; every car stops on its END framing",
+      "camera backs off 5.8 depth units in total; pavement, seams and wall lamps beyond the plate are synthesised; lamp-period seams in the reflections fixed (cross-fade at every period)",
+      "runtime 19.5 s vs the current 16 s S06-S12B block (S12B pull-back to the parked row not included); shorter dolly = cars arrive larger"
+    ]
   }
 }
