@@ -1241,7 +1241,7 @@
     "contact": "assets/plates/MAG7_PLATES_contact.png",
     "blank": "assets/plates/BLANK_florida_plate.png",
     "use": "replace the drawn plates in post on a polynomial-smoothed track, tinted from the plate bright pixels (CLAUDE.md plate rule)",
-    "status": "R02 built; awaiting director look check",
+    "status": "R02 APPROVED (director 2026-12-01: \"License plates look good\")",
     "revision": "R02 2026-11-30: director asked for all plates to look like the original BBY TIGR. R01 (Anton lettering) retired to assets/plates/retired/*_R01_anton.png"
   },
   "S06_S12_postbuilt": {
@@ -1482,7 +1482,7 @@
     ]
   },
   "DOLLY_RIG_POC": {
-    "status": "R01 two-car proof of concept; awaiting director approval before the full ensemble",
+    "status": "R01 APPROVED (director 2026-12-01: \"Approve of proof of concept\"); full ensemble in progress",
     "brief": "director 2026-12-01: Foreground Supercar Arrival Sequence (successive nearer-lane arrivals, continuous backward dolly)",
     "method": "post-built 2.5D rig, 0 credits: scripts/mag7_dolly_rig.py (reuses the mag7_wheel_rollin car cut-outs); plate CAM_WHEEL_EMPTY_R02 unmodified",
     "clip": "04_GENERATED_CLIPS/post_built/MAG7_DOLLY_POC_S06-S07_R01.mp4 (752x1344, 24 fps, 5.25 s)",
