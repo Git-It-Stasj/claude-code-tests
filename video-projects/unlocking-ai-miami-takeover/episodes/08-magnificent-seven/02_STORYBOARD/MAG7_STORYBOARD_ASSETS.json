@@ -1573,5 +1573,17 @@
     "date": "2026-12-01",
     "applies_to": "S13-S19",
     "rule": "Nose screen-left; leg enters from right at seat height; toe points left toward the nose, matching each approved END frame."
+  },
+  "S13_GROK_LITE_TEST_T03_REV": {
+    "file": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_13_grok_lite_T03_REV.mp4",
+    "raw": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_13_grok_lite_T03_withdraw_RAW.mp4",
+    "model": "grok_video_v15_lite",
+    "method": "start=S13_END (7c897554), leg withdraws up-right, clip reversed in post",
+    "duration_s": 1.04,
+    "credits": 1,
+    "job_id": "a186a522-4884-4698-a424-352a989f2c5c",
+    "date": "2026-12-01",
+    "qa": "Direction lock met on all sampled frames: leg enters from the right at seat height, toe points left throughout, lands ~0.75 s and holds. Ends on the approved END frame. Clip opens with the foot already at the door opening (not an empty doorway).",
+    "status": "awaiting director review"
   }
 }
