@@ -1811,6 +1811,16 @@
     "credits": 3,
     "date": "2026-12-01",
     "qa": "Wave ~0-1.8 s; mouth visibly opens and closes ~0.5-1.5 s; then hand lowers, eyes close briefly and head turns slightly screen-left; door stays attached; face holds; face-crop change rises to ~13 by 3 s. Mouth motion is generic, not timed to the VO: sync_so lip sync still needed to match the take.",
+    "status": "ACCEPTED 2026-12-01 (director: 'Great', cut to 2 s for assembly)"
+  },
+  "S25_LIPSYNC_T01": {
+    "file": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_25_grok_lite_T02_CUT_2.0s_LIPSYNC.mp4",
+    "model": "sync_so (cut_off, default face detection) on a 180 px face crop at x285 y270, upscaled 3x; pasted back with scripts/ep06_facecrop_paste.py",
+    "job_id": "1d218308-8254-42fc-975d-d85a0f96f45c",
+    "credits": 7.2,
+    "audio": "05_AUDIO/VO/MAG7_S25_ALLISON_DID_I_MISS_IT_R01.mp3, delayed 0.5 s and padded to 2.0 s",
+    "date": "2026-12-01",
+    "qa": "Mouth motion follows the audio (active 0.6-1.4 s, quiet before and after; correlation 0.42), lips close at ~0.9 s; no visible paste seam. Limits: she starts from a toothy grin, so articulation is shallow outside the lip closure (known sync_so weakness on grins).",
     "status": "AWAITING DIRECTOR REVIEW"
   }
 }
