@@ -27,7 +27,7 @@ Legend: ✅ approved · 🟡 done, awaiting your review · ⬜ not started
 | Shot | Beat | Method | Est. cr | Status |
 |---|---|---|---|---|
 | S21 | Lineup pan → Noelle | Post pan, 3 s eased (`post_built/MAG7_SHOT_21_PAN_3s_R01.mp4`) | 0 | 🟡 done |
-| S22 | Low hero shot from the water | Post push-in 1.00→1.08 + animated ocean, 2 s (`MAG7_SHOT_22_PUSH_WATER_2s_R01.mp4`) | 0 | 🟡 done |
+| S22 | Low hero shot from the water | Post push-in 1.00→1.08 + animated ocean, 2 s (`MAG7_SHOT_22_PUSH_WATER_2s_R02.mp4`, water R02) | 0 | 🟡 done |
 | S21P | Title card | Post | 0 | ✅ |
 | S23 | Group turns to the screech | Grok Lite 2 s, reversed, cut 1.5 s (ends looking back) | 2 | 🟡 done |
 | S23A | Drift 1: nose enters | Grok Lite 2 s, cut 1.0 s | 2 | 🟡 done |
@@ -37,7 +37,7 @@ Legend: ✅ approved · 🟡 done, awaiting your review · ⬜ not started
 | S24 | Allison's pump hits the pavement | Grok Lite reverse method (direction lock) | 1 | ✅ approved |
 | S25 | Allison: "Did I miss it?" | Start R06 (door fix) + Grok Lite T02, cut to 2 s; sync_so on 3x face crop | 15.2 spent | ✅ approved |
 | S27 | Lineup pan, now nine | Post pan, same easing as S21, 3 s (`MAG7_SHOT_27_PAN_3s_R01.mp4`) | 0 | 🟡 done |
-| S28 | S22 again with Allison | Post, same move as S22, approved START R01 composite (`MAG7_SHOT_28_PUSH_WATER_2s_R01.mp4`) | 0 | 🟡 done |
+| S28 | S22 again with Allison | Post, same move as S22, approved START R01 composite (`MAG7_SHOT_28_PUSH_WATER_2s_R02.mp4`, water R02) | 0 | 🟡 done |
 | S29 | Title card SEVEN → EIGHT | Post | 0 | ✅ |
 
 ## Audio and finish
@@ -47,7 +47,9 @@ Legend: ✅ approved · 🟡 done, awaiting your review · ⬜ not started
 | Engine revs S05–S12 | TEMP library stand-ins, rev chain R01 | 0 | ✅ approved as final (director 2026-12-02) |
 | Music: Miami bed (50 s) + heroic crescendo cue (10 s, used twice) | ElevenLabs Music v2.5 | 8.73 | ✅ approved; placed in 67 s stem (in R01 assembly) |
 | Plates on all on-screen cars | Post, approved R02 assets: S13H–S19H tracked (`*_CUT_1.1s_PLATE.mp4`, `scripts/mag7_plate_track.py`), S23B IFALO UP | 0 | 🟡 done |
-| Assembly (67 s) | `manifests/ep08-magnificent-seven.json` → `06_EDIT/assembly/MAG7_EP08_ASSEMBLY_67s_R01.mp4`; music stem `05_AUDIO/MUSIC/MAG7_MUSIC_STEM_67s_R01.wav` | 0 | 🟡 R01 for review |
+| Assembly (67 s) | `manifests/ep08-magnificent-seven.json` → `06_EDIT/assembly/MAG7_EP08_ASSEMBLY_67s_R02.mp4` (R02: director tweaks); music stem `MAG7_MUSIC_STEM_67s_R02.wav` (no music S21P→S27) | 0 | 🟡 R02 for review |
+| S04 scale fix | Noelle oversized vs Ferrari: START R07 scale edit + Kling 4.0 4 s re-render | 11 | ⬜ awaiting approval |
+| Sonny rev replacement | TEMP R01 muted (backfire); library replacement download blocked | 0 | ⬜ |
 | Missing SFX | Tyre screech, drift engine, doors, footfalls, ocean | quote first | ⬜ |
 
 **Remaining paid work: about 42 credits, about 60 with a ~40% revision reserve.** Every paid job still needs your approval naming its scope.

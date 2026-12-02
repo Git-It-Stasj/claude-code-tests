@@ -2115,5 +2115,21 @@
       "revs placed on the approved dolly R01 arrivals (rule: each car revs as the car before parks): 7.05, 10.9, 13.75, 16.6, 19.45, 22.3, 25.15 s; the 2.0 s-spaced chain WAV was built for the retired R04 roll-in"
     ],
     "status": "R01 for director review"
+  },
+  "ASSEMBLY_R02_2026-12-02": {
+    "export": "06_EDIT/assembly/MAG7_EP08_ASSEMBLY_67s_R02.mp4",
+    "music_stem": "05_AUDIO/MUSIC/MAG7_MUSIC_STEM_67s_R02.wav",
+    "director_tweaks": {
+      "1_S04_scale": "Noelle oversized vs the Ferrari: the cause is the approved S04 START R06 still (seated, head clears the roof). Proposed: S04 START R07 scale edit (gpt_image_2_6 medium, 1 cr) + Kling 4.0 4 s re-render (10 cr) = 11 cr. NOT run, awaiting approval.",
+      "2_Linda_rev": "done: Linda TEMP rev also at dolly start (9.25 s), 1.65 s",
+      "3_Sonny_rev": "TEMP R01 muted (backfire transient ~18 dB over the rev). Replacement (Epidemic Sound Subaru Impreza GC8 Turbo Take 08 Exhaust 1 RPM Ramps, ea2fe5c9-d199-43ce-92ed-65cbb6de29b0) download was blocked by the session permission check; pending.",
+      "4_water": "S22/S28 water R02: ~2.5x displacement + travelling glints (scripts/mag7_post_moves.py). Interpreted \"hero shot water\" as S22/S28; S13H-S19H show no open water.",
+      "5_music": "no music from the end of S21P (48.2 s) to S27 (58.25 s); heroic cue from S27. Screech (Epidemic Sound bc7f5713-beed-468e-b116-a198fefe2d3e) at 47.7 and 50.7 s. Drift-with-engine recording (c2d8ad26-2f22-48c6-aa72-f03dbc5a4669) download blocked; pending."
+    },
+    "superseded": [
+      "06_EDIT/assembly/MAG7_EP08_ASSEMBLY_67s_R01.mp4",
+      "S22/S28 PUSH_WATER R01"
+    ],
+    "status": "R02 for director review"
   }
 }

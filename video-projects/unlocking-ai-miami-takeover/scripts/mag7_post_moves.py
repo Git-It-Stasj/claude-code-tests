@@ -31,10 +31,13 @@ elif mode == 'push':
     p = writer(out)
     for i in range(N):
         t = i / FPS
-        amp = mask * (1.0 + 7.0 * depth ** 1.5)
+        amp = mask * (2.0 + 18.0 * depth ** 1.3)                   # R02: ~2.5x stronger, visibly rolling
         dx = amp * (0.6 * np.sin(2 * np.pi * (yy / (18 + 40 * depth) - 0.9 * t)) + 0.4 * np.sin(2 * np.pi * (xx / 140 + yy / 60 + 0.55 * t)))
         dy = amp * 0.35 * np.sin(2 * np.pi * (xx / 95 - yy / 45 + 0.7 * t))
         fr = cv2.remap(im, xx + dx, yy + dy, cv2.INTER_CUBIC, borderMode=cv2.BORDER_REFLECT)
+        lum = fr.astype(np.float32).max(2, keepdims=True) / 255.0             # travelling glints on the bright crests
+        gl = 1 + mask[..., None] * 0.22 * lum * np.sin(2 * np.pi * (xx / 90 + yy / (45 + 60 * depth) - 1.1 * t))[..., None]
+        fr = np.clip(fr * gl, 0, 255).astype(np.uint8)
         z = 1 + (Z - 1) * ease(i / (N - 1))
         s0 = W / cw; s = s0 * z                                    # z=1: centre 9:16 window; zoom about the focus
         px, py = fx * s0, (fy - (sh - ch) / 2) * s0                # focus point's position on screen at z=1

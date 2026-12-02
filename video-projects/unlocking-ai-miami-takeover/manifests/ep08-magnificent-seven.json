@@ -1,7 +1,7 @@
 {
  "episode": 8,
  "title": "THE MAGNIFICENT SEVEN",
- "version": "assembly R01 (director 2026-12-02: build S21/S22/S27/S28 in post, plates, manifest; keep 67 s)",
+ "version": "assembly R02 (director 2026-12-02 tweaks: Linda roll-in rev, Sonny rev muted pending replacement, S22/S28 water R02, no music S21P->S27, drift screech)",
  "frame": [
   1080,
   1920
@@ -10,7 +10,7 @@
  "clips_dir": ".",
  "overlay_subdir": "06_EDIT/overlays",
  "duration_s": 67.0,
- "music_file": "episodes/08-magnificent-seven/05_AUDIO/MUSIC/MAG7_MUSIC_STEM_67s_R01.wav",
+ "music_file": "episodes/08-magnificent-seven/05_AUDIO/MUSIC/MAG7_MUSIC_STEM_67s_R02.wav",
  "music_at": 0,
  "music_fade_out": [
   66.7,
@@ -25,7 +25,7 @@
    41.2,
    48.2
   ],
-  "bed_2": [
+  "silence_drift_allison": [
    48.2,
    58.25
   ],
@@ -73,15 +73,6 @@
   },
   {
    "type": "native",
-   "path": "episodes/08-magnificent-seven/05_AUDIO/ENGINES/TEMP/MAG7_REV_SONNY_MCLAREN_TEMP_R01.wav",
-   "at": 19.45,
-   "dur": 2.4,
-   "gain_db": -3,
-   "src_in": 0,
-   "note": "SONNY_MCLAREN"
-  },
-  {
-   "type": "native",
    "path": "episodes/08-magnificent-seven/05_AUDIO/ENGINES/TEMP/MAG7_REV_EVA_ROLLS_TEMP_R01.wav",
    "at": 22.3,
    "dur": 2.4,
@@ -97,6 +88,33 @@
    "gain_db": -3,
    "src_in": 0,
    "note": "RACHEL_LAMBO"
+  },
+  {
+   "type": "native",
+   "path": "episodes/08-magnificent-seven/05_AUDIO/ENGINES/TEMP/MAG7_REV_LINDA_ASTON_TEMP_R01.wav",
+   "at": 9.25,
+   "dur": 1.65,
+   "gain_db": -3,
+   "src_in": 0,
+   "note": "LINDA_ASTON roll-in (Act II)"
+  },
+  {
+   "type": "native",
+   "path": "episodes/08-magnificent-seven/05_AUDIO/SFX/SRC/es_skid_peugeot_drift_screech_02.mp3",
+   "at": 47.7,
+   "dur": 3.0,
+   "gain_db": 0,
+   "src_in": 0.9,
+   "note": "screech in, S21P > S23 > S23A"
+  },
+  {
+   "type": "native",
+   "path": "episodes/08-magnificent-seven/05_AUDIO/SFX/SRC/es_skid_peugeot_drift_screech_02.mp3",
+   "at": 50.7,
+   "dur": 3.0,
+   "gain_db": -2,
+   "src_in": 1.0,
+   "note": "screech under S23B orbit drift"
   }
  ],
  "dialogue": [
@@ -335,7 +353,7 @@
   },
   {
    "id": "S22",
-   "file": "04_GENERATED_CLIPS/post_built/MAG7_SHOT_22_PUSH_WATER_2s_R01.mp4",
+   "file": "04_GENERATED_CLIPS/post_built/MAG7_SHOT_22_PUSH_WATER_2s_R02.mp4",
    "t": [
     44.2,
     46.2
@@ -432,7 +450,7 @@
   },
   {
    "id": "S28",
-   "file": "04_GENERATED_CLIPS/post_built/MAG7_SHOT_28_PUSH_WATER_2s_R01.mp4",
+   "file": "04_GENERATED_CLIPS/post_built/MAG7_SHOT_28_PUSH_WATER_2s_R02.mp4",
    "t": [
     61.25,
     63.25
@@ -454,8 +472,8 @@
  "overlays": [],
  "captions": [],
  "not_yet_in_mix": [
-  "tyre screech S21P -> S23",
-  "drift engine (Ferrari 812 V12)",
+  "Sonny McLaren rev (replacement)",
+  "drift engine redline (Ferrari 812 V12)",
   "doors (Act III, S24)",
   "footfalls / heel clicks (Act III, S24)",
   "ocean and wind bed"

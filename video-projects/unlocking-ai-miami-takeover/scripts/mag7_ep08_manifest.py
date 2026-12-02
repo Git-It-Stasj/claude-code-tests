@@ -1,6 +1,6 @@
 """MAG7 EP08 first assembly, 67 s (director 2026-12-02: "Keep 67s for now").
 Writes manifests/ep08-magnificent-seven.json (for scripts/assemble_vertical.py) and the 67 s music stem
-05_AUDIO/MUSIC/MAG7_MUSIC_STEM_67s_R01.wav (approved Miami bed + heroic cue, placed and crossfaded).
+05_AUDIO/MUSIC/MAG7_MUSIC_STEM_67s_R02.wav (approved Miami bed + heroic cue, placed and crossfaded).
 All shot times are computed here so the cut list, rev chain and music hits stay in sync.
 Usage: python3 scripts/mag7_ep08_manifest.py"""
 import json, os, subprocess
@@ -32,7 +32,7 @@ for k, (fo, he) in enumerate(zip(FOOT, HERO)):
 # Act IV
 h1 = t
 add('S21', PB + 'MAG7_SHOT_21_PAN_3s_R01.mp4', 3.0, 0, 'post pan, ends on Noelle')
-add('S22', PB + 'MAG7_SHOT_22_PUSH_WATER_2s_R01.mp4', 2.0, 0, 'post push-in + animated ocean')
+add('S22', PB + 'MAG7_SHOT_22_PUSH_WATER_2s_R02.mp4', 2.0, 0, 'post push-in + animated ocean')
 add('S21P', TC + 'MAG7_S21P_TITLE_KENBURNS_2s_PREVIEW.mp4', 2.0, 0, 'title card')
 b2 = t
 add('S23', MT + 'MAG7_SHOT_23_grok_lite_T01_REV_CUT_1.5s.mp4', 1.5)
@@ -44,28 +44,38 @@ add('S24', MT + 'MAG7_SHOT_24_grok_lite_T01_REV.mp4', 0.8, 0.24, 'trimmed from t
 s25 = t; add('S25', MT + 'MAG7_SHOT_25_grok_lite_T02_CUT_2.0s_LIPSYNC.mp4', 2.0, 0, 'lip sync; VO at +0.5')
 h2 = t
 add('S27', PB + 'MAG7_SHOT_27_PAN_3s_R01.mp4', 3.0, 0, 'post pan, ends on Noelle')
-add('S28', PB + 'MAG7_SHOT_28_PUSH_WATER_2s_R01.mp4', 2.0, 0, 'S22 move with Allison')
+add('S28', PB + 'MAG7_SHOT_28_PUSH_WATER_2s_R02.mp4', 2.0, 0, 'S22 move with Allison')
 s29 = t; add('S29', TC + 'MAG7_S29_TITLE_REDLINE_ANIM_R01.mp4', DUR - t, 0, 'title card SEVEN -> EIGHT; Linda VO at +0.30')
 assert abs(t - DUR) < 1e-6 and DUR - s29 >= 3.5, (t, s29)
 
 # Rev chain rule (approved): each car revs the moment the car before it parks. Linda revs in S05.
 REVS = ['LINDA_ASTON', 'WALTER_GT3', 'PENNY_LOTUS', 'STAN_BUGATTI', 'SONNY_MCLAREN', 'EVA_ROLLS', 'RACHEL_LAMBO']
 at = [s05 + 0.3] + [dolly + s for s in STOPS[:6]]
+# R02 (director 2026-12-02): Linda's rev also plays as her car rolls in (dolly start); Sonny's TEMP rev muted
+# ("sounds like a crash": a backfire transient ~18 dB over the rev) until a clean replacement is downloaded.
+MUTED = {'SONNY_MCLAREN'}
 sfx = [{'type': 'native', 'path': f'{EPD}/05_AUDIO/ENGINES/TEMP/MAG7_REV_{c}_TEMP_R01.wav', 'at': round(a, 3), 'dur': 2.4,
-        'gain_db': -3, 'src_in': 0, 'note': c} for c, a in zip(REVS, at)]
+        'gain_db': -3, 'src_in': 0, 'note': c} for c, a in zip(REVS, at) if c not in MUTED]
+sfx.append({'type': 'native', 'path': f'{EPD}/05_AUDIO/ENGINES/TEMP/MAG7_REV_LINDA_ASTON_TEMP_R01.wav', 'at': round(dolly, 3),
+            'dur': 1.65, 'gain_db': -3, 'src_in': 0, 'note': 'LINDA_ASTON roll-in (Act II)'})
+# Drift: screech enters under the end of S21P and carries S23 > S23A; a second pass under S23B (stand-in until the
+# drift-with-engine recording is downloaded). Source: Epidemic Sound 'Skid, Peugeot, Drive, Accelerate, Depart, Slip,
+# Tire, Drift, Screech 02' (bc7f5713-beed-468e-b116-a198fefe2d3e), screech body 0.9-3.9 s.
+SCR = f'{EPD}/05_AUDIO/SFX/SRC/es_skid_peugeot_drift_screech_02.mp3'
+sfx += [{'type': 'native', 'path': SCR, 'at': round(b2 - 0.5, 3), 'dur': 3.0, 'gain_db': 0, 'src_in': 0.9, 'note': 'screech in, S21P > S23 > S23A'},
+        {'type': 'native', 'path': SCR, 'at': round(b2 + 2.5, 3), 'dur': 3.0, 'gain_db': -2, 'src_in': 1.0, 'note': 'screech under S23B orbit drift'}]
 
-# Music stem: bed 0 -> h1; heroic cue last 7 s over S21 > S22 > S21P (rings out on the title);
-# bed again over the drift and Allison; heroic cue from its top over S27 > S28 > S29 (rings out on the title).
+# Music stem R02 (director 2026-12-02): bed 0 -> h1; heroic cue last 7 s over S21 > S22 > S21P (rings out on the title);
+# NO music from the end of S21P to S27 (the drift engine and tyres carry it); heroic cue from its top over S27 > S28 > S29.
 XF = 0.4
 BED, HER = f'{EP}/05_AUDIO/MUSIC/MAG7_MUSIC_MIAMI_BED_50s_R01.mp3', f'{EP}/05_AUDIO/MUSIC/MAG7_MUSIC_HEROIC_CUE_10s_R01.mp3'
 HLEN = 10.031
 segs = [  # (file, src_in, timeline_at, length, crescendo?)
     (BED, 0.0, 0.0, h1 + XF, False),
     (HER, HLEN - 7.0, h1, 7.0, True),
-    (BED, 30.0, b2 - XF / 2, h2 - b2 + XF, False),
     (HER, 0.0, h2, DUR - h2, True),
 ]
-stem = f'{EP}/05_AUDIO/MUSIC/MAG7_MUSIC_STEM_67s_R01.wav'
+stem = f'{EP}/05_AUDIO/MUSIC/MAG7_MUSIC_STEM_67s_R02.wav'
 ins, fl = [], []
 for i, (f, a, at_, ln, cres) in enumerate(segs):
     ins += ['-i', f]
@@ -79,10 +89,10 @@ fl.append(''.join(f'[m{i}]' for i in range(len(segs))) + f'amix=inputs={len(segs
 subprocess.run(['ffmpeg', '-v', 'error', '-y', *ins, '-filter_complex', ';'.join(fl), '-map', '[out]', '-ar', '48000', stem], check=True)
 
 m = {
-    'episode': 8, 'title': 'THE MAGNIFICENT SEVEN', 'version': 'assembly R01 (director 2026-12-02: build S21/S22/S27/S28 in post, plates, manifest; keep 67 s)',
+    'episode': 8, 'title': 'THE MAGNIFICENT SEVEN', 'version': 'assembly R02 (director 2026-12-02 tweaks: Linda roll-in rev, Sonny rev muted pending replacement, S22/S28 water R02, no music S21P->S27, drift screech)',
     'frame': [1080, 1920], 'episode_dir': EPD, 'clips_dir': '.', 'overlay_subdir': '06_EDIT/overlays', 'duration_s': DUR,
-    'music_file': f'{EPD}/05_AUDIO/MUSIC/MAG7_MUSIC_STEM_67s_R01.wav', 'music_at': 0, 'music_fade_out': [DUR - 0.3, 0.3],
-    'music_layout': {'bed_1': [0, round(h1, 3)], 'heroic_tail_7s': [round(h1, 3), round(b2, 3)], 'bed_2': [round(b2, 3), round(h2, 3)],
+    'music_file': f'{EPD}/05_AUDIO/MUSIC/MAG7_MUSIC_STEM_67s_R02.wav', 'music_at': 0, 'music_fade_out': [DUR - 0.3, 0.3],
+    'music_layout': {'bed_1': [0, round(h1, 3)], 'heroic_tail_7s': [round(h1, 3), round(b2, 3)], 'silence_drift_allison': [round(b2, 3), round(h2, 3)],
                      'heroic_full': [round(h2, 3), DUR]},
     'sfx_cues': sfx,
     'dialogue': [{'id': 'ALLISON_S25', 'file': f'{EPD}/05_AUDIO/VO/MAG7_S25_ALLISON_DID_I_MISS_IT_R01.mp3'},
@@ -90,7 +100,7 @@ m = {
     'audio_edit': {'ALLISON_S25': {'segs': [[0, 1.149]], 'at': round(s25 + 0.5, 3)},
                    'LINDA_S29': {'segs': [[0, 2.116]], 'at': round(s29 + 0.30, 3)}},
     'shots': shots, 'overlays': [], 'captions': [],
-    'not_yet_in_mix': ['tyre screech S21P -> S23', 'drift engine (Ferrari 812 V12)', 'doors (Act III, S24)',
+    'not_yet_in_mix': ['Sonny McLaren rev (replacement)', 'drift engine redline (Ferrari 812 V12)', 'doors (Act III, S24)',
                        'footfalls / heel clicks (Act III, S24)', 'ocean and wind bed'],
 }
 mp = os.path.join(ROOT, 'manifests/ep08-magnificent-seven.json'); json.dump(m, open(mp, 'w'), indent=1)
