@@ -44,7 +44,7 @@ Legend: ✅ approved · 🟡 done, awaiting your review · ⬜ not started
 | Item | Method | Est. cr | Status |
 |---|---|---|---|
 | Allison VO line | ElevenLabs, Skye (approved voice) | ~1 | ✅ used in S25 |
-| Music bed, 65 s | ElevenLabs Music | ~9 | ⬜ |
+| Music: Miami bed (50 s) + heroic crescendo cue (10 s, used twice) | ElevenLabs Music v2.5 | 8.73 | 🟡 generated, not yet mixed |
 | Plates on all on-screen cars | Post, approved R02 assets | 0 | ⬜ |
 | Assembly, captions, end card | Post | 0 | ⬜ |
 

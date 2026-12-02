@@ -2035,7 +2035,8 @@
     "date": "2026-12-02",
     "qa": "2 fps strip + group-band crops at frames 0/30/52/62/76/100/123: camera orbits and keeps the car centred; group slides left to right (about 190 px at 384 wide) while sun and skyline move about 110 px (parallax); tail swings camera-right -> square (~2.6 s) -> camera-left; smoke stays at waist height, no legs visible; smoke trails right. Around 2.2-3.2 s the car and wing eclipse most of the group (they are in line with the nose). No frame jumps (max frame diff 10.4 vs mean 7.0).",
     "cut": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_23B_minimax_orbit_T01_FAST_1.5s.mp4 (whole 5.17 s move at 3.44x, 36 frames). A 1.0 s square-on cut would hide the group, so the whole orbit is kept.",
-    "status": "AWAITING DIRECTOR REVIEW"
+    "status": "AWAITING DIRECTOR REVIEW",
+    "plate": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_23B_minimax_orbit_T01_PLATE.mp4 (IFALO UP, scripts/mag7_s23b_plate_track.py: shape-filtered plate detection on 103/124 frames, cubic-smoothed corners, residual median 1.9 px, max 6.5 px; tinted from the generated plate). Cut: 04_GENERATED_CLIPS/model_test/MAG7_SHOT_23B_minimax_orbit_T01_PLATE_FAST_1.5s.mp4"
   },
   "S23_S25_ACT_IV_REVIEW_T04": {
     "file": "04_GENERATED_CLIPS/model_test/MAG7_S23-S25_ACT_IV_REVIEW_T04.mp4",
@@ -2043,5 +2044,30 @@
     "order": "S23 REV 1.5 / S23A 1.0 / S23B orbit 1.5 (3.44x) / S23C settled 1.0 / S26 1.0 / S24 / S25 lip sync; VO at 7.54 s",
     "date": "2026-12-02",
     "status": "AWAITING DIRECTOR REVIEW"
+  },
+  "S23_S25_ACT_IV_REVIEW_T05": {
+    "file": "04_GENERATED_CLIPS/model_test/MAG7_S23-S25_ACT_IV_REVIEW_T05.mp4",
+    "duration": "9.04 s",
+    "note": "T04 with the IFALO UP plate on S23B",
+    "date": "2026-12-02",
+    "status": "AWAITING DIRECTOR REVIEW"
+  },
+  "MUSIC_MIAMI_BED_R01": {
+    "file": "05_AUDIO/MUSIC/MAG7_MUSIC_MIAMI_BED_50s_R01.mp3",
+    "job": "28874c21-5217-450a-a392-556c8841a913",
+    "model": "elevenlabs_music_v2_5, 50 s, instrumental",
+    "credits": 7.27,
+    "date": "2026-12-02",
+    "qa": "~100 BPM, C major / A minor; level steady (about -13 dB RMS) with a fade in the last 2 s.",
+    "use": "0:00-0:40 and 0:47-0:56"
+  },
+  "MUSIC_HEROIC_CUE_R01": {
+    "file": "05_AUDIO/MUSIC/MAG7_MUSIC_HEROIC_CUE_10s_R01.mp3",
+    "job": "399a6d29-7c5a-47e8-a560-22367cda64b3",
+    "model": "elevenlabs_music_v2_5, 10 s, instrumental",
+    "credits": 1.46,
+    "date": "2026-12-02",
+    "qa": "~100 BPM, C major (compatible with the bed); full level to ~7 s, then rings out to silence by 10 s.",
+    "use": "last 7 s under S21-S21P (0:40-0:47); full 9-10 s under S27-S29 (0:56-1:05), ducked under Linda's VO"
   }
 }
