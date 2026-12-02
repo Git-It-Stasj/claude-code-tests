@@ -2131,5 +2131,17 @@
       "S22/S28 PUSH_WATER R01"
     ],
     "status": "R02 for director review"
+  },
+  "ASSEMBLY_R03_2026-12-02": {
+    "export": "06_EDIT/assembly/MAG7_EP08_ASSEMBLY_67s_R03.mp4 (67.0 s, -17.5 LUFS)",
+    "director": "\"1. Start S04 later 2. Good with sound downloads 3. Add stiletto click when Allison's black pump hits the ground\"",
+    "changes": {
+      "S04": "src_in 2.2 s, 1.8 s (oversized step-out cut); S03 +0.45 s to keep 67 s",
+      "Sonny_rev": "05_AUDIO/ENGINES/TEMP/MAG7_REV_SONNY_MCLAREN_TEMP_R02.wav from Epidemic Sound ea2fe5c9-d199-43ce-92ed-65cbb6de29b0 (Subaru Impreza GC8 Turbo, Take 08, Exhaust 1, RPM Ramps) 39.6-42.0 s; R01 kept, unused",
+      "drift": "Epidemic Sound c2d8ad26-2f22-48c6-aa72-f03dbc5a4669 (Car Drifting, Skids, On Concrete, Engines 01) 15.4-19.6 s at 50.3 s, under S23B > S23C; replaces the second screech pass",
+      "stiletto": "Epidemic Sound f6c63bfa-8f6b-4473-b46f-f42f496b1655 (High Heels, Concrete, Walk, Close) click at 9.19 s, placed at 56.0 s (S24 frame 19 heel contact)"
+    },
+    "downloads": "4 library tracks for this video (screech, turbo rev, drift, heels); 0 credits",
+    "status": "R03 for director review"
   }
 }

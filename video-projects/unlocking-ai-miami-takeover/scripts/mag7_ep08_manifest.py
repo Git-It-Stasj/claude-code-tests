@@ -15,8 +15,8 @@ def add(sid, f, d, src_in=0.0, note=''):
 # Act I (Kling 4.0 finals, in-points picked for the action)
 add('S01', MT + 'MAG7_SHOT_S01_kling4_0_T01.mp4', 1.75, 0.5, 'aerial approach')
 add('S02', MT + 'MAG7_SHOT_S02_kling4_0_T01.mp4', 1.25, 1.0, 'BBY TIGR rear tracking')
-add('S03', MT + 'MAG7_SHOT_S03_kling4_0_T01.mp4', 1.5, 0.6, 'Ferrari slides in and stops')
-add('S04', MT + 'MAG7_SHOT_S04_kling4_0_T01.mp4', 2.25, 0.4, 'Noelle steps out and walks')
+add('S03', MT + 'MAG7_SHOT_S03_kling4_0_T01.mp4', 1.95, 0.6, 'Ferrari slides in and stops (R03: +0.45 s from S04)')
+add('S04', MT + 'MAG7_SHOT_S04_kling4_0_T01.mp4', 1.8, 2.2, 'R03 (director 2026-12-02): starts at 2.2 s, after the oversized step-out; Noelle walking')
 s05 = t; add('S05', MT + 'MAG7_SHOT_S05_kling4_0_T01.mp4', 2.5, 0.0, "Linda's rev at +0.3, Noelle turns")
 # Act II: approved dolly R01, tail trimmed to 0.25 s after Rachel parks (18.75)
 dolly = t; add('S06-S12', PB + 'MAG7_DOLLY_S06-S12_R01.mp4', 19.0, 0.0, 'approved dolly R01; arrivals 1.65, 4.5, ... 18.75')
@@ -51,19 +51,29 @@ assert abs(t - DUR) < 1e-6 and DUR - s29 >= 3.5, (t, s29)
 # Rev chain rule (approved): each car revs the moment the car before it parks. Linda revs in S05.
 REVS = ['LINDA_ASTON', 'WALTER_GT3', 'PENNY_LOTUS', 'STAN_BUGATTI', 'SONNY_MCLAREN', 'EVA_ROLLS', 'RACHEL_LAMBO']
 at = [s05 + 0.3] + [dolly + s for s in STOPS[:6]]
-# R02 (director 2026-12-02): Linda's rev also plays as her car rolls in (dolly start); Sonny's TEMP rev muted
-# ("sounds like a crash": a backfire transient ~18 dB over the rev) until a clean replacement is downloaded.
-MUTED = {'SONNY_MCLAREN'}
-sfx = [{'type': 'native', 'path': f'{EPD}/05_AUDIO/ENGINES/TEMP/MAG7_REV_{c}_TEMP_R01.wav', 'at': round(a, 3), 'dur': 2.4,
-        'gain_db': -3, 'src_in': 0, 'note': c} for c, a in zip(REVS, at) if c not in MUTED]
+# R02 (director 2026-12-02): Linda's rev also plays as her car rolls in (dolly start).
+# R03: Sonny's R01 ("sounds like a crash": backfire ~18 dB over the rev) replaced by TEMP R02, a clean turbo high-rev
+# hold and lift (Epidemic Sound 'Subaru Impreza GC8 Turbo, Take 08, Exhaust 1, RPM Ramps' ea2fe5c9-..., 39.6-42.0 s).
+REV_R = {'SONNY_MCLAREN': 'R02'}
+sfx = [{'type': 'native', 'path': f'{EPD}/05_AUDIO/ENGINES/TEMP/MAG7_REV_{c}_TEMP_{REV_R.get(c, "R01")}.wav', 'at': round(a, 3), 'dur': 2.4,
+        'gain_db': -3, 'src_in': 0, 'note': c} for c, a in zip(REVS, at)]
 sfx.append({'type': 'native', 'path': f'{EPD}/05_AUDIO/ENGINES/TEMP/MAG7_REV_LINDA_ASTON_TEMP_R01.wav', 'at': round(dolly, 3),
             'dur': 1.65, 'gain_db': -3, 'src_in': 0, 'note': 'LINDA_ASTON roll-in (Act II)'})
 # Drift: screech enters under the end of S21P and carries S23 > S23A; a second pass under S23B (stand-in until the
 # drift-with-engine recording is downloaded). Source: Epidemic Sound 'Skid, Peugeot, Drive, Accelerate, Depart, Slip,
 # Tire, Drift, Screech 02' (bc7f5713-beed-468e-b116-a198fefe2d3e), screech body 0.9-3.9 s.
 SCR = f'{EPD}/05_AUDIO/SFX/SRC/es_skid_peugeot_drift_screech_02.mp3'
+# R03: the S23B pass is the drift-with-engine recording (Epidemic Sound 'Car Drifting, Skids, On Concrete, Dry Circuit,
+# Exterior Perspective, Engines 01' c2d8ad26-...): engine at high revs + tyres, peak at 17.0 s set mid-S23B.
+DRIFT = f'{EPD}/05_AUDIO/SFX/SRC/es_car_drifting_concrete_engines_01.mp3'
+s23b = next(x['t'][0] for x in shots if x['id'] == 'S23B')
 sfx += [{'type': 'native', 'path': SCR, 'at': round(b2 - 0.5, 3), 'dur': 3.0, 'gain_db': 0, 'src_in': 0.9, 'note': 'screech in, S21P > S23 > S23A'},
-        {'type': 'native', 'path': SCR, 'at': round(b2 + 2.5, 3), 'dur': 3.0, 'gain_db': -2, 'src_in': 1.0, 'note': 'screech under S23B orbit drift'}]
+        {'type': 'native', 'path': DRIFT, 'at': round(s23b - 0.4, 3), 'dur': 4.2, 'gain_db': 3, 'src_in': 15.4, 'note': 'drift engine redline + tyres, S23B > S23C'}]
+# R03 (director 2026-12-02): stiletto click as Allison's black pump lands (S24 frame 19 = 0.79 s into the clip).
+# Epidemic Sound 'Footsteps, Human, High Heels, Concrete, Walk, Close' (f6c63bfa-...), single click at 9.19 s.
+s24 = next(x for x in shots if x['id'] == 'S24')
+sfx.append({'type': 'native', 'path': f'{EPD}/05_AUDIO/SFX/SRC/es_high_heels_concrete_walk_close.mp3',
+            'at': round(s24['t'][0] + 0.79 - s24['src_in'] - 0.04, 3), 'dur': 0.4, 'gain_db': 4, 'src_in': 9.15, 'note': 'Allison stiletto click (S24)'})
 
 # Music stem R02 (director 2026-12-02): bed 0 -> h1; heroic cue last 7 s over S21 > S22 > S21P (rings out on the title);
 # NO music from the end of S21P to S27 (the drift engine and tyres carry it); heroic cue from its top over S27 > S28 > S29.
@@ -89,7 +99,7 @@ fl.append(''.join(f'[m{i}]' for i in range(len(segs))) + f'amix=inputs={len(segs
 subprocess.run(['ffmpeg', '-v', 'error', '-y', *ins, '-filter_complex', ';'.join(fl), '-map', '[out]', '-ar', '48000', stem], check=True)
 
 m = {
-    'episode': 8, 'title': 'THE MAGNIFICENT SEVEN', 'version': 'assembly R02 (director 2026-12-02 tweaks: Linda roll-in rev, Sonny rev muted pending replacement, S22/S28 water R02, no music S21P->S27, drift screech)',
+    'episode': 8, 'title': 'THE MAGNIFICENT SEVEN', 'version': 'assembly R03 (director 2026-12-02: S04 starts at 2.2 s, Sonny rev R02, drift engine, stiletto click) / R02 (director 2026-12-02 tweaks: Linda roll-in rev, Sonny rev muted pending replacement, S22/S28 water R02, no music S21P->S27, drift screech)',
     'frame': [1080, 1920], 'episode_dir': EPD, 'clips_dir': '.', 'overlay_subdir': '06_EDIT/overlays', 'duration_s': DUR,
     'music_file': f'{EPD}/05_AUDIO/MUSIC/MAG7_MUSIC_STEM_67s_R02.wav', 'music_at': 0, 'music_fade_out': [DUR - 0.3, 0.3],
     'music_layout': {'bed_1': [0, round(h1, 3)], 'heroic_tail_7s': [round(h1, 3), round(b2, 3)], 'silence_drift_allison': [round(b2, 3), round(h2, 3)],
@@ -100,8 +110,8 @@ m = {
     'audio_edit': {'ALLISON_S25': {'segs': [[0, 1.149]], 'at': round(s25 + 0.5, 3)},
                    'LINDA_S29': {'segs': [[0, 2.116]], 'at': round(s29 + 0.30, 3)}},
     'shots': shots, 'overlays': [], 'captions': [],
-    'not_yet_in_mix': ['Sonny McLaren rev (replacement)', 'drift engine redline (Ferrari 812 V12)', 'doors (Act III, S24)',
-                       'footfalls / heel clicks (Act III, S24)', 'ocean and wind bed'],
+    'not_yet_in_mix': [ 'doors (Act III, S24)',
+                       'footfalls / heel clicks (Act III)', 'ocean and wind bed'],
 }
 mp = os.path.join(ROOT, 'manifests/ep08-magnificent-seven.json'); json.dump(m, open(mp, 'w'), indent=1)
 missing = [s['file'] for s in shots if not os.path.exists(os.path.join(EP, s['file']))] + \

@@ -1,7 +1,7 @@
 {
  "episode": 8,
  "title": "THE MAGNIFICENT SEVEN",
- "version": "assembly R02 (director 2026-12-02 tweaks: Linda roll-in rev, Sonny rev muted pending replacement, S22/S28 water R02, no music S21P->S27, drift screech)",
+ "version": "assembly R03 (director 2026-12-02: S04 starts at 2.2 s, Sonny rev R02, drift engine, stiletto click) / R02 (director 2026-12-02 tweaks: Linda roll-in rev, Sonny rev muted pending replacement, S22/S28 water R02, no music S21P->S27, drift screech)",
  "frame": [
   1080,
   1920
@@ -73,6 +73,15 @@
   },
   {
    "type": "native",
+   "path": "episodes/08-magnificent-seven/05_AUDIO/ENGINES/TEMP/MAG7_REV_SONNY_MCLAREN_TEMP_R02.wav",
+   "at": 19.45,
+   "dur": 2.4,
+   "gain_db": -3,
+   "src_in": 0,
+   "note": "SONNY_MCLAREN"
+  },
+  {
+   "type": "native",
    "path": "episodes/08-magnificent-seven/05_AUDIO/ENGINES/TEMP/MAG7_REV_EVA_ROLLS_TEMP_R01.wav",
    "at": 22.3,
    "dur": 2.4,
@@ -109,12 +118,21 @@
   },
   {
    "type": "native",
-   "path": "episodes/08-magnificent-seven/05_AUDIO/SFX/SRC/es_skid_peugeot_drift_screech_02.mp3",
-   "at": 50.7,
-   "dur": 3.0,
-   "gain_db": -2,
-   "src_in": 1.0,
-   "note": "screech under S23B orbit drift"
+   "path": "episodes/08-magnificent-seven/05_AUDIO/SFX/SRC/es_car_drifting_concrete_engines_01.mp3",
+   "at": 50.3,
+   "dur": 4.2,
+   "gain_db": 3,
+   "src_in": 15.4,
+   "note": "drift engine redline + tyres, S23B > S23C"
+  },
+  {
+   "type": "native",
+   "path": "episodes/08-magnificent-seven/05_AUDIO/SFX/SRC/es_high_heels_concrete_walk_close.mp3",
+   "at": 55.96,
+   "dur": 0.4,
+   "gain_db": 4,
+   "src_in": 9.15,
+   "note": "Allison stiletto click (S24)"
   }
  ],
  "dialogue": [
@@ -173,20 +191,20 @@
    "file": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_S03_kling4_0_T01.mp4",
    "t": [
     3.0,
-    4.5
+    4.95
    ],
    "src_in": 0.6,
-   "note": "Ferrari slides in and stops"
+   "note": "Ferrari slides in and stops (R03: +0.45 s from S04)"
   },
   {
    "id": "S04",
    "file": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_S04_kling4_0_T01.mp4",
    "t": [
-    4.5,
+    4.95,
     6.75
    ],
-   "src_in": 0.4,
-   "note": "Noelle steps out and walks"
+   "src_in": 2.2,
+   "note": "R03 (director 2026-12-02): starts at 2.2 s, after the oversized step-out; Noelle walking"
   },
   {
    "id": "S05",
@@ -472,10 +490,8 @@
  "overlays": [],
  "captions": [],
  "not_yet_in_mix": [
-  "Sonny McLaren rev (replacement)",
-  "drift engine redline (Ferrari 812 V12)",
   "doors (Act III, S24)",
-  "footfalls / heel clicks (Act III, S24)",
+  "footfalls / heel clicks (Act III)",
   "ocean and wind bed"
  ]
 }

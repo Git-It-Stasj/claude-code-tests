@@ -47,9 +47,9 @@ Legend: ✅ approved · 🟡 done, awaiting your review · ⬜ not started
 | Engine revs S05–S12 | TEMP library stand-ins, rev chain R01 | 0 | ✅ approved as final (director 2026-12-02) |
 | Music: Miami bed (50 s) + heroic crescendo cue (10 s, used twice) | ElevenLabs Music v2.5 | 8.73 | ✅ approved; placed in 67 s stem (in R01 assembly) |
 | Plates on all on-screen cars | Post, approved R02 assets: S13H–S19H tracked (`*_CUT_1.1s_PLATE.mp4`, `scripts/mag7_plate_track.py`), S23B IFALO UP | 0 | 🟡 done |
-| Assembly (67 s) | `manifests/ep08-magnificent-seven.json` → `06_EDIT/assembly/MAG7_EP08_ASSEMBLY_67s_R02.mp4` (R02: director tweaks); music stem `MAG7_MUSIC_STEM_67s_R02.wav` (no music S21P→S27) | 0 | 🟡 R02 for review |
-| S04 scale fix | Noelle oversized vs Ferrari: START R07 scale edit + Kling 4.0 4 s re-render | 11 | ⬜ awaiting approval |
-| Sonny rev replacement | TEMP R01 muted (backfire); library replacement download blocked | 0 | ⬜ |
+| Assembly (67 s) | `manifests/ep08-magnificent-seven.json` → `06_EDIT/assembly/MAG7_EP08_ASSEMBLY_67s_R03.mp4` (R03: S04 from 2.2 s, Sonny rev R02, drift engine, stiletto click); music stem `MAG7_MUSIC_STEM_67s_R02.wav` (no music S21P→S27) | 0 | 🟡 R03 for review |
+| S04 scale fix | Director chose the free fix: S04 starts at 2.2 s (after the step-out) | 0 | ✅ in R03 |
+| Sonny rev replacement | TEMP R02, clean turbo high-rev hold and lift | 0 | 🟡 in R03 |
 | Missing SFX | Tyre screech, drift engine, doors, footfalls, ocean | quote first | ⬜ |
 
 **Remaining paid work: about 42 credits, about 60 with a ~40% revision reserve.** Every paid job still needs your approval naming its scope.
