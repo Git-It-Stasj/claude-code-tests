@@ -13,10 +13,10 @@ def add(sid, f, d, src_in=0.0, note=''):
     global t
     shots.append({'id': sid, 'file': f, 't': [round(t, 3), round(t + d, 3)], 'src_in': src_in, **({'note': note} if note else {})}); t += d
 # Act I (Kling 4.0 finals, in-points picked for the action)
-add('S01', MT + 'MAG7_SHOT_S01_kling4_0_T01.mp4', 1.75, 0.5, 'aerial approach')
-add('S02', MT + 'MAG7_SHOT_S02_kling4_0_T01.mp4', 1.25, 1.0, 'BBY TIGR rear tracking')
-add('S03', MT + 'MAG7_SHOT_S03_kling4_0_T01.mp4', 1.95, 0.6, 'Ferrari slides in and stops (R03: +0.45 s from S04)')
-add('S04', MT + 'MAG7_SHOT_S04_kling4_0_T01.mp4', 1.8, 2.2, 'R03 (director 2026-12-02): starts at 2.2 s, after the oversized step-out; Noelle walking')
+add('S01', MT + 'MAG7_SHOT_S01_kling4_0_T01.mp4', 2.5, 0.5, 'aerial approach (R04: +0.75 s)')
+add('S02', MT + 'MAG7_SHOT_S02_kling4_0_T01.mp4', 1.75, 1.0, 'BBY TIGR rear tracking (R04: +0.5 s)')
+add('S03', MT + 'MAG7_SHOT_S03_kling4_0_T01.mp4', 2.5, 0.6, 'Ferrari slides in and stops (R04: takes S04 time)')
+# S04 removed from the cut (director 2026-12-02: Noelle still oversized vs the Ferrari, "delete"); clip kept on disk.
 s05 = t; add('S05', MT + 'MAG7_SHOT_S05_kling4_0_T01.mp4', 2.5, 0.0, "Linda's rev at +0.3, Noelle turns")
 # Act II: approved dolly R01, tail trimmed to 0.25 s after Rachel parks (18.75)
 dolly = t; add('S06-S12', PB + 'MAG7_DOLLY_S06-S12_R01.mp4', 19.0, 0.0, 'approved dolly R01; arrivals 1.65, 4.5, ... 18.75')
@@ -31,9 +31,10 @@ for k, (fo, he) in enumerate(zip(FOOT, HERO)):
     add(f'S{13 + k}H', MT + f'MAG7_SHOT_{he}_CUT_1.1s_PLATE.mp4', 1.0, 0.05, 'plate replaced in post + push-in')
 # Act IV
 h1 = t
-add('S21', PB + 'MAG7_SHOT_21_PAN_3s_R01.mp4', 3.0, 0, 'post pan, ends on Noelle')
-add('S22', PB + 'MAG7_SHOT_22_PUSH_WATER_2s_R02.mp4', 2.0, 0, 'post push-in + animated ocean')
-add('S21P', TC + 'MAG7_S21P_TITLE_KENBURNS_2s_PREVIEW.mp4', 2.0, 0, 'title card')
+add('S21', PB + 'MAG7_SHOT_21_PAN_2.25s_R02.mp4', 2.25, 0, 'post pan, ends on Noelle (R04: 2.25 s)')
+add('S22', PB + 'MAG7_SHOT_22_PUSH_WATER_1.75s_R03.mp4', 1.75, 0, 'post push-in + animated ocean (R04: 1.75 s)')
+assert abs(t - (h1 + 4.0)) < 1e-6   # S21P cuts in as the heroic crescendo peaks and starts to ring out (cue src 7.0 s)
+add('S21P', TC + 'MAG7_S21P_TITLE_KENBURNS_3s_R01.mp4', 3.0, 0, 'title card, 3 s, cuts in as the crescendo fades (R04)')
 b2 = t
 add('S23', MT + 'MAG7_SHOT_23_grok_lite_T01_REV_CUT_1.5s.mp4', 1.5)
 add('S23A', MT + 'MAG7_SHOT_23A_grok_lite_T01_CUT_1.0s.mp4', 1.0)
@@ -99,7 +100,7 @@ fl.append(''.join(f'[m{i}]' for i in range(len(segs))) + f'amix=inputs={len(segs
 subprocess.run(['ffmpeg', '-v', 'error', '-y', *ins, '-filter_complex', ';'.join(fl), '-map', '[out]', '-ar', '48000', stem], check=True)
 
 m = {
-    'episode': 8, 'title': 'THE MAGNIFICENT SEVEN', 'version': 'assembly R03 (director 2026-12-02: S04 starts at 2.2 s, Sonny rev R02, drift engine, stiletto click) / R02 (director 2026-12-02 tweaks: Linda roll-in rev, Sonny rev muted pending replacement, S22/S28 water R02, no music S21P->S27, drift screech)',
+    'episode': 8, 'title': 'THE MAGNIFICENT SEVEN', 'version': 'assembly R04 (director 2026-12-02: S04 deleted, S21P cuts in at the crescendo fade ~45.2 s) / R03 (director 2026-12-02: S04 starts at 2.2 s, Sonny rev R02, drift engine, stiletto click) / R02 (director 2026-12-02 tweaks: Linda roll-in rev, Sonny rev muted pending replacement, S22/S28 water R02, no music S21P->S27, drift screech)',
     'frame': [1080, 1920], 'episode_dir': EPD, 'clips_dir': '.', 'overlay_subdir': '06_EDIT/overlays', 'duration_s': DUR,
     'music_file': f'{EPD}/05_AUDIO/MUSIC/MAG7_MUSIC_STEM_67s_R02.wav', 'music_at': 0, 'music_fade_out': [DUR - 0.3, 0.3],
     'music_layout': {'bed_1': [0, round(h1, 3)], 'heroic_tail_7s': [round(h1, 3), round(b2, 3)], 'silence_drift_allison': [round(b2, 3), round(h2, 3)],

@@ -1,7 +1,7 @@
 {
  "episode": 8,
  "title": "THE MAGNIFICENT SEVEN",
- "version": "assembly R03 (director 2026-12-02: S04 starts at 2.2 s, Sonny rev R02, drift engine, stiletto click) / R02 (director 2026-12-02 tweaks: Linda roll-in rev, Sonny rev muted pending replacement, S22/S28 water R02, no music S21P->S27, drift screech)",
+ "version": "assembly R04 (director 2026-12-02: S04 deleted, S21P cuts in at the crescendo fade ~45.2 s) / R03 (director 2026-12-02: S04 starts at 2.2 s, Sonny rev R02, drift engine, stiletto click) / R02 (director 2026-12-02 tweaks: Linda roll-in rev, Sonny rev muted pending replacement, S22/S28 water R02, no music S21P->S27, drift screech)",
  "frame": [
   1080,
   1920
@@ -171,40 +171,30 @@
    "file": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_S01_kling4_0_T01.mp4",
    "t": [
     0.0,
-    1.75
+    2.5
    ],
    "src_in": 0.5,
-   "note": "aerial approach"
+   "note": "aerial approach (R04: +0.75 s)"
   },
   {
    "id": "S02",
    "file": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_S02_kling4_0_T01.mp4",
    "t": [
-    1.75,
-    3.0
+    2.5,
+    4.25
    ],
    "src_in": 1.0,
-   "note": "BBY TIGR rear tracking"
+   "note": "BBY TIGR rear tracking (R04: +0.5 s)"
   },
   {
    "id": "S03",
    "file": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_S03_kling4_0_T01.mp4",
    "t": [
-    3.0,
-    4.95
-   ],
-   "src_in": 0.6,
-   "note": "Ferrari slides in and stops (R03: +0.45 s from S04)"
-  },
-  {
-   "id": "S04",
-   "file": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_S04_kling4_0_T01.mp4",
-   "t": [
-    4.95,
+    4.25,
     6.75
    ],
-   "src_in": 2.2,
-   "note": "R03 (director 2026-12-02): starts at 2.2 s, after the oversized step-out; Noelle walking"
+   "src_in": 0.6,
+   "note": "Ferrari slides in and stops (R04: takes S04 time)"
   },
   {
    "id": "S05",
@@ -361,33 +351,33 @@
   },
   {
    "id": "S21",
-   "file": "04_GENERATED_CLIPS/post_built/MAG7_SHOT_21_PAN_3s_R01.mp4",
+   "file": "04_GENERATED_CLIPS/post_built/MAG7_SHOT_21_PAN_2.25s_R02.mp4",
    "t": [
     41.2,
-    44.2
+    43.45
    ],
    "src_in": 0,
-   "note": "post pan, ends on Noelle"
+   "note": "post pan, ends on Noelle (R04: 2.25 s)"
   },
   {
    "id": "S22",
-   "file": "04_GENERATED_CLIPS/post_built/MAG7_SHOT_22_PUSH_WATER_2s_R02.mp4",
+   "file": "04_GENERATED_CLIPS/post_built/MAG7_SHOT_22_PUSH_WATER_1.75s_R03.mp4",
    "t": [
-    44.2,
-    46.2
+    43.45,
+    45.2
    ],
    "src_in": 0,
-   "note": "post push-in + animated ocean"
+   "note": "post push-in + animated ocean (R04: 1.75 s)"
   },
   {
    "id": "S21P",
-   "file": "06_EDIT/title_cards/MAG7_S21P_TITLE_KENBURNS_2s_PREVIEW.mp4",
+   "file": "06_EDIT/title_cards/MAG7_S21P_TITLE_KENBURNS_3s_R01.mp4",
    "t": [
-    46.2,
+    45.2,
     48.2
    ],
    "src_in": 0,
-   "note": "title card"
+   "note": "title card, 3 s, cuts in as the crescendo fades (R04)"
   },
   {
    "id": "S23",

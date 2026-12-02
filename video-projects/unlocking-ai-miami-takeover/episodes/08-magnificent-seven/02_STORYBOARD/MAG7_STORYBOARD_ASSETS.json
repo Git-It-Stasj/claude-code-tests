@@ -2143,5 +2143,16 @@
     },
     "downloads": "4 library tracks for this video (screech, turbo rev, drift, heels); 0 credits",
     "status": "R03 for director review"
+  },
+  "ASSEMBLY_R04_2026-12-02": {
+    "export": "06_EDIT/assembly/MAG7_EP08_ASSEMBLY_67s_R04.mp4 (67.0 s)",
+    "director": "\"1. There's still a clip with gargantuan Noelle, delete 2. S21P should cut in right as heroic crescendo should fades out (~45s)\"",
+    "changes": {
+      "S04": "removed from the cut (clip kept on disk); its 1.8 s to S01 (+0.75), S02 (+0.5), S03 (+0.55)",
+      "S21": "04_GENERATED_CLIPS/post_built/MAG7_SHOT_21_PAN_2.25s_R02.mp4 (same pan and easing, 2.25 s)",
+      "S22": "04_GENERATED_CLIPS/post_built/MAG7_SHOT_22_PUSH_WATER_1.75s_R03.mp4 (water R02 settings, 1.75 s)",
+      "S21P": "06_EDIT/title_cards/MAG7_S21P_TITLE_KENBURNS_3s_R01.mp4 (build_title_cards.kenburns, 3 s, zoom 1.00-1.08) at 45.2-48.2 s; the crescendo holds to ~45.3 s, then rings out over the card. Music unchanged."
+    },
+    "status": "R04 for director review"
   }
 }

@@ -8,7 +8,7 @@ Legend: ✅ approved · 🟡 done, awaiting your review · ⬜ not started
 | S01 | Aerial, Ferrari approaches | Kling 4.0 (engine chosen) | ✅ final (2026-12-01) |
 | S02 | Rear tracking, BBY TIGR | Kling 4.0 | ✅ final (2026-12-01) |
 | S03 | Ferrari stops | Kling 4.0 | ✅ final (2026-12-01) |
-| S04 | Noelle steps out | Kling 4.0 | ✅ final (2026-12-01) |
+| S04 | Noelle steps out | Kling 4.0 | ✂️ removed from the cut 2026-12-02 (Noelle oversized vs the Ferrari) |
 | S05 | Engines rev; Noelle turns | Kling 4.0 | ✅ final (2026-12-01) |
 
 ## Act II — Roll-in (0:12–0:26)
@@ -47,8 +47,8 @@ Legend: ✅ approved · 🟡 done, awaiting your review · ⬜ not started
 | Engine revs S05–S12 | TEMP library stand-ins, rev chain R01 | 0 | ✅ approved as final (director 2026-12-02) |
 | Music: Miami bed (50 s) + heroic crescendo cue (10 s, used twice) | ElevenLabs Music v2.5 | 8.73 | ✅ approved; placed in 67 s stem (in R01 assembly) |
 | Plates on all on-screen cars | Post, approved R02 assets: S13H–S19H tracked (`*_CUT_1.1s_PLATE.mp4`, `scripts/mag7_plate_track.py`), S23B IFALO UP | 0 | 🟡 done |
-| Assembly (67 s) | `manifests/ep08-magnificent-seven.json` → `06_EDIT/assembly/MAG7_EP08_ASSEMBLY_67s_R03.mp4` (R03: S04 from 2.2 s, Sonny rev R02, drift engine, stiletto click); music stem `MAG7_MUSIC_STEM_67s_R02.wav` (no music S21P→S27) | 0 | 🟡 R03 for review |
-| S04 scale fix | Director chose the free fix: S04 starts at 2.2 s (after the step-out) | 0 | ✅ in R03 |
+| Assembly (67 s) | `manifests/ep08-magnificent-seven.json` → `06_EDIT/assembly/MAG7_EP08_ASSEMBLY_67s_R04.mp4` (R04: S04 removed; S21P cuts in at the crescendo fade, 45.2 s); music stem `MAG7_MUSIC_STEM_67s_R02.wav` (no music S21P→S27) | 0 | 🟡 R04 for review |
+| S04 scale fix | Shot removed from the cut (R04) | 0 | ✅ |
 | Sonny rev replacement | TEMP R02, clean turbo high-rev hold and lift | 0 | 🟡 in R03 |
 | Missing SFX | Tyre screech, drift engine, doors, footfalls, ocean | quote first | ⬜ |
 
