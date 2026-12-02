@@ -1,0 +1,463 @@
+{
+ "episode": 8,
+ "title": "THE MAGNIFICENT SEVEN",
+ "version": "assembly R01 (director 2026-12-02: build S21/S22/S27/S28 in post, plates, manifest; keep 67 s)",
+ "frame": [
+  1080,
+  1920
+ ],
+ "episode_dir": "episodes/08-magnificent-seven",
+ "clips_dir": ".",
+ "overlay_subdir": "06_EDIT/overlays",
+ "duration_s": 67.0,
+ "music_file": "episodes/08-magnificent-seven/05_AUDIO/MUSIC/MAG7_MUSIC_STEM_67s_R01.wav",
+ "music_at": 0,
+ "music_fade_out": [
+  66.7,
+  0.3
+ ],
+ "music_layout": {
+  "bed_1": [
+   0,
+   41.2
+  ],
+  "heroic_tail_7s": [
+   41.2,
+   48.2
+  ],
+  "bed_2": [
+   48.2,
+   58.25
+  ],
+  "heroic_full": [
+   58.25,
+   67.0
+  ]
+ },
+ "sfx_cues": [
+  {
+   "type": "native",
+   "path": "episodes/08-magnificent-seven/05_AUDIO/ENGINES/TEMP/MAG7_REV_LINDA_ASTON_TEMP_R01.wav",
+   "at": 7.05,
+   "dur": 2.4,
+   "gain_db": -3,
+   "src_in": 0,
+   "note": "LINDA_ASTON"
+  },
+  {
+   "type": "native",
+   "path": "episodes/08-magnificent-seven/05_AUDIO/ENGINES/TEMP/MAG7_REV_WALTER_GT3_TEMP_R01.wav",
+   "at": 10.9,
+   "dur": 2.4,
+   "gain_db": -3,
+   "src_in": 0,
+   "note": "WALTER_GT3"
+  },
+  {
+   "type": "native",
+   "path": "episodes/08-magnificent-seven/05_AUDIO/ENGINES/TEMP/MAG7_REV_PENNY_LOTUS_TEMP_R01.wav",
+   "at": 13.75,
+   "dur": 2.4,
+   "gain_db": -3,
+   "src_in": 0,
+   "note": "PENNY_LOTUS"
+  },
+  {
+   "type": "native",
+   "path": "episodes/08-magnificent-seven/05_AUDIO/ENGINES/TEMP/MAG7_REV_STAN_BUGATTI_TEMP_R01.wav",
+   "at": 16.6,
+   "dur": 2.4,
+   "gain_db": -3,
+   "src_in": 0,
+   "note": "STAN_BUGATTI"
+  },
+  {
+   "type": "native",
+   "path": "episodes/08-magnificent-seven/05_AUDIO/ENGINES/TEMP/MAG7_REV_SONNY_MCLAREN_TEMP_R01.wav",
+   "at": 19.45,
+   "dur": 2.4,
+   "gain_db": -3,
+   "src_in": 0,
+   "note": "SONNY_MCLAREN"
+  },
+  {
+   "type": "native",
+   "path": "episodes/08-magnificent-seven/05_AUDIO/ENGINES/TEMP/MAG7_REV_EVA_ROLLS_TEMP_R01.wav",
+   "at": 22.3,
+   "dur": 2.4,
+   "gain_db": -3,
+   "src_in": 0,
+   "note": "EVA_ROLLS"
+  },
+  {
+   "type": "native",
+   "path": "episodes/08-magnificent-seven/05_AUDIO/ENGINES/TEMP/MAG7_REV_RACHEL_LAMBO_TEMP_R01.wav",
+   "at": 25.15,
+   "dur": 2.4,
+   "gain_db": -3,
+   "src_in": 0,
+   "note": "RACHEL_LAMBO"
+  }
+ ],
+ "dialogue": [
+  {
+   "id": "ALLISON_S25",
+   "file": "episodes/08-magnificent-seven/05_AUDIO/VO/MAG7_S25_ALLISON_DID_I_MISS_IT_R01.mp3"
+  },
+  {
+   "id": "LINDA_S29",
+   "file": "episodes/08-magnificent-seven/05_AUDIO/VO/MAG7_S29_LINDA_DISCREPANCY_R01.mp3"
+  }
+ ],
+ "audio_edit": {
+  "ALLISON_S25": {
+   "segs": [
+    [
+     0,
+     1.149
+    ]
+   ],
+   "at": 56.75
+  },
+  "LINDA_S29": {
+   "segs": [
+    [
+     0,
+     2.116
+    ]
+   ],
+   "at": 63.55
+  }
+ },
+ "shots": [
+  {
+   "id": "S01",
+   "file": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_S01_kling4_0_T01.mp4",
+   "t": [
+    0.0,
+    1.75
+   ],
+   "src_in": 0.5,
+   "note": "aerial approach"
+  },
+  {
+   "id": "S02",
+   "file": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_S02_kling4_0_T01.mp4",
+   "t": [
+    1.75,
+    3.0
+   ],
+   "src_in": 1.0,
+   "note": "BBY TIGR rear tracking"
+  },
+  {
+   "id": "S03",
+   "file": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_S03_kling4_0_T01.mp4",
+   "t": [
+    3.0,
+    4.5
+   ],
+   "src_in": 0.6,
+   "note": "Ferrari slides in and stops"
+  },
+  {
+   "id": "S04",
+   "file": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_S04_kling4_0_T01.mp4",
+   "t": [
+    4.5,
+    6.75
+   ],
+   "src_in": 0.4,
+   "note": "Noelle steps out and walks"
+  },
+  {
+   "id": "S05",
+   "file": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_S05_kling4_0_T01.mp4",
+   "t": [
+    6.75,
+    9.25
+   ],
+   "src_in": 0.0,
+   "note": "Linda's rev at +0.3, Noelle turns"
+  },
+  {
+   "id": "S06-S12",
+   "file": "04_GENERATED_CLIPS/post_built/MAG7_DOLLY_S06-S12_R01.mp4",
+   "t": [
+    9.25,
+    28.25
+   ],
+   "src_in": 0.0,
+   "note": "approved dolly R01; arrivals 1.65, 4.5, ... 18.75"
+  },
+  {
+   "id": "S13",
+   "file": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_13_grok_lite_T03_REV.mp4",
+   "t": [
+    28.25,
+    29.1
+   ],
+   "src_in": 0.19
+  },
+  {
+   "id": "S13H",
+   "file": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_13H_kling3_0_T01_CUT_1.1s_PLATE.mp4",
+   "t": [
+    29.1,
+    30.1
+   ],
+   "src_in": 0.05,
+   "note": "plate replaced in post + push-in"
+  },
+  {
+   "id": "S14",
+   "file": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_14_grok_lite_T01_REV.mp4",
+   "t": [
+    30.1,
+    30.95
+   ],
+   "src_in": 0.19
+  },
+  {
+   "id": "S14H",
+   "file": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_14H_kling3_0_T02_CUT_1.1s_PLATE.mp4",
+   "t": [
+    30.95,
+    31.95
+   ],
+   "src_in": 0.05,
+   "note": "plate replaced in post + push-in"
+  },
+  {
+   "id": "S15",
+   "file": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_15_grok_lite_T01_REV.mp4",
+   "t": [
+    31.95,
+    32.8
+   ],
+   "src_in": 0.19
+  },
+  {
+   "id": "S15H",
+   "file": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_15H_kling3_0_T01_CUT_1.1s_PLATE.mp4",
+   "t": [
+    32.8,
+    33.8
+   ],
+   "src_in": 0.05,
+   "note": "plate replaced in post + push-in"
+  },
+  {
+   "id": "S16",
+   "file": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_16_grok_lite_T01_REV.mp4",
+   "t": [
+    33.8,
+    34.65
+   ],
+   "src_in": 0.19
+  },
+  {
+   "id": "S16H",
+   "file": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_16H_kling3_0_T01_CUT_1.1s_PLATE.mp4",
+   "t": [
+    34.65,
+    35.65
+   ],
+   "src_in": 0.05,
+   "note": "plate replaced in post + push-in"
+  },
+  {
+   "id": "S17",
+   "file": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_17_grok_lite_T01_REV.mp4",
+   "t": [
+    35.65,
+    36.5
+   ],
+   "src_in": 0.19
+  },
+  {
+   "id": "S17H",
+   "file": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_17H_kling3_0_T02_CUT_1.1s_PLATE.mp4",
+   "t": [
+    36.5,
+    37.5
+   ],
+   "src_in": 0.05,
+   "note": "plate replaced in post + push-in"
+  },
+  {
+   "id": "S18",
+   "file": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_18_grok_lite_T01_REV.mp4",
+   "t": [
+    37.5,
+    38.35
+   ],
+   "src_in": 0.19
+  },
+  {
+   "id": "S18H",
+   "file": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_18H_kling3_0_T01_CUT_1.1s_PLATE.mp4",
+   "t": [
+    38.35,
+    39.35
+   ],
+   "src_in": 0.05,
+   "note": "plate replaced in post + push-in"
+  },
+  {
+   "id": "S19",
+   "file": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_19_grok_lite_T01_REV.mp4",
+   "t": [
+    39.35,
+    40.2
+   ],
+   "src_in": 0.19
+  },
+  {
+   "id": "S19H",
+   "file": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_19H_kling3_0_T01_CUT_1.1s_PLATE.mp4",
+   "t": [
+    40.2,
+    41.2
+   ],
+   "src_in": 0.05,
+   "note": "plate replaced in post + push-in"
+  },
+  {
+   "id": "S21",
+   "file": "04_GENERATED_CLIPS/post_built/MAG7_SHOT_21_PAN_3s_R01.mp4",
+   "t": [
+    41.2,
+    44.2
+   ],
+   "src_in": 0,
+   "note": "post pan, ends on Noelle"
+  },
+  {
+   "id": "S22",
+   "file": "04_GENERATED_CLIPS/post_built/MAG7_SHOT_22_PUSH_WATER_2s_R01.mp4",
+   "t": [
+    44.2,
+    46.2
+   ],
+   "src_in": 0,
+   "note": "post push-in + animated ocean"
+  },
+  {
+   "id": "S21P",
+   "file": "06_EDIT/title_cards/MAG7_S21P_TITLE_KENBURNS_2s_PREVIEW.mp4",
+   "t": [
+    46.2,
+    48.2
+   ],
+   "src_in": 0,
+   "note": "title card"
+  },
+  {
+   "id": "S23",
+   "file": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_23_grok_lite_T01_REV_CUT_1.5s.mp4",
+   "t": [
+    48.2,
+    49.7
+   ],
+   "src_in": 0.0
+  },
+  {
+   "id": "S23A",
+   "file": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_23A_grok_lite_T01_CUT_1.0s.mp4",
+   "t": [
+    49.7,
+    50.7
+   ],
+   "src_in": 0.0
+  },
+  {
+   "id": "S23B",
+   "file": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_23B_minimax_orbit_T01_PLATE_3.0s.mp4",
+   "t": [
+    50.7,
+    53.7
+   ],
+   "src_in": 0,
+   "note": "orbit drift, IFALO UP plate"
+  },
+  {
+   "id": "S23C",
+   "file": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_23C_grok_lite_T02_SETTLED_CUT_1.0s.mp4",
+   "t": [
+    53.7,
+    54.7
+   ],
+   "src_in": 0.0
+  },
+  {
+   "id": "S26",
+   "file": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_26_kling3_0_T01_CUT_1.0s.mp4",
+   "t": [
+    54.7,
+    55.45
+   ],
+   "src_in": 0.25,
+   "note": "trimmed from the head to fit 67 s"
+  },
+  {
+   "id": "S24",
+   "file": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_24_grok_lite_T01_REV.mp4",
+   "t": [
+    55.45,
+    56.25
+   ],
+   "src_in": 0.24,
+   "note": "trimmed from the head; landing kept"
+  },
+  {
+   "id": "S25",
+   "file": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_25_grok_lite_T02_CUT_2.0s_LIPSYNC.mp4",
+   "t": [
+    56.25,
+    58.25
+   ],
+   "src_in": 0,
+   "note": "lip sync; VO at +0.5"
+  },
+  {
+   "id": "S27",
+   "file": "04_GENERATED_CLIPS/post_built/MAG7_SHOT_27_PAN_3s_R01.mp4",
+   "t": [
+    58.25,
+    61.25
+   ],
+   "src_in": 0,
+   "note": "post pan, ends on Noelle"
+  },
+  {
+   "id": "S28",
+   "file": "04_GENERATED_CLIPS/post_built/MAG7_SHOT_28_PUSH_WATER_2s_R01.mp4",
+   "t": [
+    61.25,
+    63.25
+   ],
+   "src_in": 0,
+   "note": "S22 move with Allison"
+  },
+  {
+   "id": "S29",
+   "file": "06_EDIT/title_cards/MAG7_S29_TITLE_REDLINE_ANIM_R01.mp4",
+   "t": [
+    63.25,
+    67.0
+   ],
+   "src_in": 0,
+   "note": "title card SEVEN -> EIGHT; Linda VO at +0.30"
+  }
+ ],
+ "overlays": [],
+ "captions": [],
+ "not_yet_in_mix": [
+  "tyre screech S21P -> S23",
+  "drift engine (Ferrari 812 V12)",
+  "doors (Act III, S24)",
+  "footfalls / heel clicks (Act III, S24)",
+  "ocean and wind bed"
+ ]
+}
