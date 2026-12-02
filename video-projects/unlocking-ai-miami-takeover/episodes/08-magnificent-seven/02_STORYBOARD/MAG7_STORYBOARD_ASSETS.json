@@ -1975,7 +1975,7 @@
     "date": "2026-12-02",
     "qa": "Frames 0/1.3/2.6/3.9/5.0 s and 4 fps strip 1-4 s: car slides right to left and rotates through square-on (~2.1 s), nose toward group centre, smoke trails right, tyre marks unchanged, group in place, camera locked. No frame jumps (max frame diff 6.4 vs mean 3.4; frames 50-53 checked). Rear wing is in both keyframes, not added.",
     "cut": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_23B_minimax_T01_CUT_1.0s.mp4 (1.6-2.6 s, 24 frames, around square-on)",
-    "status": "AWAITING DIRECTOR REVIEW"
+    "status": "DIRECTOR NOTE 2026-12-02: wants the camera to orbit (group slides from frame-left to frame-right with parallax), not a locked camera. Superseded by orbit plan."
   },
   "S23_S25_ACT_IV_REVIEW_T03": {
     "file": "04_GENERATED_CLIPS/model_test/MAG7_S23-S25_ACT_IV_REVIEW_T03.mp4",
@@ -1983,5 +1983,30 @@
     "order": "S23 REV 1.5 / S23A 1.0 / S23B MiniMax 1.0 / S23C settled 1.0 / S26 1.0 / S24 / S25 lip sync; VO at 7.04 s",
     "date": "2026-12-02",
     "status": "AWAITING DIRECTOR REVIEW"
+  },
+  "S23B_ORBIT_START_R01": {
+    "file": "ACT_04/MAG7_SHOT_23B_ORBIT_START_R01.png",
+    "job": "39db82a6-7966-4516-9e1c-3349a6c94094",
+    "model": "gpt_image_2_6 medium, refs = ARC_START_R03 + ARC_MID_R01",
+    "credits": 1,
+    "date": "2026-12-02",
+    "qa": "Group in left half (order kept: Walter 4th, Eva 5th), sun and skyline shifted left less than the group; car right of centre, tail toward camera-right, nose upper left; smoke trails right.",
+    "status": "AWAITING DIRECTOR REVIEW"
+  },
+  "S23B_ORBIT_END_R01": {
+    "file": "ACT_04/MAG7_SHOT_23B_ORBIT_END_R01.png",
+    "job": "4475b500-e369-4cde-a8cb-8f6c6dd84405",
+    "model": "gpt_image_2_6 medium, refs = ARC_END_R03 + ARC_MID_R01",
+    "credits": 1,
+    "date": "2026-12-02",
+    "qa": "Group in right half (same order), sun and skyline shifted right less than the group; car left of centre, tail toward camera-left, nose upper right; smoke trails right.",
+    "status": "AWAITING DIRECTOR REVIEW"
+  },
+  "S23B_MINIMAX_ORBIT_PLAN": {
+    "model": "minimax_h3_max 5 s 768p 9:16",
+    "start": "S23B_ORBIT_START_R01",
+    "end": "S23B_ORBIT_END_R01",
+    "quote": "12.5 credits (quote:V-_7ihGXLDFAlkfQRvbqlw)",
+    "status": "QUOTED, awaiting approval"
   }
 }
