@@ -1920,7 +1920,7 @@
     "end": "S23B_ARC_END_R03",
     "image_reference": "S23B_ARC_MID_R01",
     "quote": "12.5 credits",
-    "status": "QUOTED, awaiting approval"
+    "status": "RUN 2026-12-02 as S23B_MINIMAX_T01 (image_reference dropped: MiniMax rejects reference media with start/end frames; mid pose described in prompt)"
   },
   "S23B_ARC_START_R02": {
     "model": "gpt_image_2_6 medium, ref = S23B R02",
@@ -1966,5 +1966,22 @@
     "file": "ACT_04/MAG7_SHOT_23B_ARC_END_R03.png",
     "job": "95259fd2-ffb2-4335-bae0-3fe7d954ea13",
     "qa": "Car left of centre, tail to camera-left, nose at the group centre; tyre-mark arc matches MID (overlap 0.74 vs 0.06 for R02)."
+  },
+  "S23B_MINIMAX_T01": {
+    "file": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_23B_minimax_T01.mp4",
+    "job": "e92cec21-aa73-46c5-83e4-bfc9f0e7150c",
+    "model": "minimax_h3_max 5 s 768p 9:16, start = S23B_ARC_START_R03, end = S23B_ARC_END_R03",
+    "credits": 12.5,
+    "date": "2026-12-02",
+    "qa": "Frames 0/1.3/2.6/3.9/5.0 s and 4 fps strip 1-4 s: car slides right to left and rotates through square-on (~2.1 s), nose toward group centre, smoke trails right, tyre marks unchanged, group in place, camera locked. No frame jumps (max frame diff 6.4 vs mean 3.4; frames 50-53 checked). Rear wing is in both keyframes, not added.",
+    "cut": "04_GENERATED_CLIPS/model_test/MAG7_SHOT_23B_minimax_T01_CUT_1.0s.mp4 (1.6-2.6 s, 24 frames, around square-on)",
+    "status": "AWAITING DIRECTOR REVIEW"
+  },
+  "S23_S25_ACT_IV_REVIEW_T03": {
+    "file": "04_GENERATED_CLIPS/model_test/MAG7_S23-S25_ACT_IV_REVIEW_T03.mp4",
+    "duration": "8.54 s",
+    "order": "S23 REV 1.5 / S23A 1.0 / S23B MiniMax 1.0 / S23C settled 1.0 / S26 1.0 / S24 / S25 lip sync; VO at 7.04 s",
+    "date": "2026-12-02",
+    "status": "AWAITING DIRECTOR REVIEW"
   }
 }

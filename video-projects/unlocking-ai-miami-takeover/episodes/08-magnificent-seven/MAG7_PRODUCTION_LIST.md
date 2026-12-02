@@ -29,10 +29,10 @@ Legend: ✅ approved · 🟡 done, awaiting your review · ⬜ not started
 | S21 | Lineup pan → Noelle | Post pan | 0 | ⬜ |
 | S22 | Low hero shot from the water | Post push-in + animated ocean | 0 | ⬜ |
 | S21P | Title card | Post | 0 | ✅ |
-| S23 | Group turns to the screech | Grok Lite 2 s, cut 1.5 s | 2 | 🟡 done |
+| S23 | Group turns to the screech | Grok Lite 2 s, reversed, cut 1.5 s (ends looking back) | 2 | 🟡 done |
 | S23A | Drift 1: nose enters | Grok Lite 2 s, cut 1.0 s | 2 | 🟡 done |
-| S23B | Drift 2: rear sweep, IFALO UP close-up | Close-up end frame (1) + Kling 3.0 std push-in (5.25), cut 1.0 s; plate replaced in post | 6.25 | 🟡 done |
-| S23C | Drift 3: stops by Noelle | Grok Lite 2 s (T01 failed, T02 held), cut 1.0 s | 4 | 🟡 done |
+| S23B | Drift 2: orbital drift right to left, nose on Walter and Eva | Arc frames R01–R03 (7) + MiniMax H3 Max start+end (12.5), cut 1.0 s at square-on; plate replaced in post. Kling push-in retired | 19.5 + 6.25 retired | 🟡 done |
+| S23C | Drift 3: stops by Noelle | Grok Lite 2 s (T01 failed, T02 held), cut 1.0 s on the settled section (no hop) | 4 | 🟡 done |
 | S26 | Noelle lowers her glasses | Kling 3.0 std start+end, cut 1.0 s | 5.25 | 🟡 done |
 | S24 | Allison's pump hits the pavement | Grok Lite reverse method (direction lock) | 1 | ✅ approved |
 | S25 | Allison: "Did I miss it?" | Start R06 (door fix) + Grok Lite T02, cut to 2 s; sync_so on 3x face crop | 15.2 spent | ✅ approved |
@@ -43,7 +43,7 @@ Legend: ✅ approved · 🟡 done, awaiting your review · ⬜ not started
 ## Audio and finish
 | Item | Method | Est. cr | Status |
 |---|---|---|---|
-| Allison VO line | ElevenLabs, Skye (approved voice) | ~1 | ⬜ |
+| Allison VO line | ElevenLabs, Skye (approved voice) | ~1 | ✅ used in S25 |
 | Music bed, 65 s | ElevenLabs Music | ~9 | ⬜ |
 | Plates on all on-screen cars | Post, approved R02 assets | 0 | ⬜ |
 | Assembly, captions, end card | Post | 0 | ⬜ |
