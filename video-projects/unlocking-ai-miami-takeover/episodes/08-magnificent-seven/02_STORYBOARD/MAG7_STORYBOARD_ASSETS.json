@@ -1991,7 +1991,7 @@
     "credits": 1,
     "date": "2026-12-02",
     "qa": "Group in left half (order kept: Walter 4th, Eva 5th), sun and skyline shifted left less than the group; car right of centre, tail toward camera-right, nose upper left; smoke trails right.",
-    "status": "AWAITING DIRECTOR REVIEW"
+    "status": "SUPERSEDED by R02 (director 2026-12-02: group must stand on the land side of the pier wall, as in S23A/S23C; wing should block the wall behind the car)"
   },
   "S23B_ORBIT_END_R01": {
     "file": "ACT_04/MAG7_SHOT_23B_ORBIT_END_R01.png",
@@ -2000,13 +2000,31 @@
     "credits": 1,
     "date": "2026-12-02",
     "qa": "Group in right half (same order), sun and skyline shifted right less than the group; car left of centre, tail toward camera-left, nose upper right; smoke trails right.",
-    "status": "AWAITING DIRECTOR REVIEW"
+    "status": "SUPERSEDED by R02 (director 2026-12-02: group must stand on the land side of the pier wall, as in S23A/S23C; wing should block the wall behind the car)"
   },
   "S23B_MINIMAX_ORBIT_PLAN": {
     "model": "minimax_h3_max 5 s 768p 9:16",
-    "start": "S23B_ORBIT_START_R01",
-    "end": "S23B_ORBIT_END_R01",
-    "quote": "12.5 credits (quote:V-_7ihGXLDFAlkfQRvbqlw)",
+    "start": "S23B_ORBIT_START_R02",
+    "end": "S23B_ORBIT_END_R02",
+    "quote": "12.5 credits (quote:wT3ouOUixXKhYdZL09M24Q)",
     "status": "QUOTED, awaiting approval"
+  },
+  "S23B_ORBIT_START_R02": {
+    "file": "ACT_04/MAG7_SHOT_23B_ORBIT_START_R02.png",
+    "job": "dc20978a-0268-4ee0-a974-549970ad3ee9",
+    "model": "gpt_image_2_6 medium, refs = ORBIT_START_R01 + S23C R06",
+    "credits": 1,
+    "date": "2026-12-02",
+    "qa": "Group on the deck with the sea behind (no wall between them and the car), left half, order kept (Walter 4th, Eva 5th), heads and chests above a wide smoke bank; bumper-height camera, wing above the deck line; car right of centre, tail toward camera-right, nose upper left; smoke trails right.",
+    "status": "AWAITING DIRECTOR REVIEW"
+  },
+  "S23B_ORBIT_END_R02": {
+    "file": "ACT_04/MAG7_SHOT_23B_ORBIT_END_R02.png",
+    "job": "42123e1f-29ab-42dd-93d2-487101cb8e60",
+    "model": "gpt_image_2_6 medium, refs = ORBIT_END_R01 + S23C R06",
+    "credits": 1,
+    "date": "2026-12-02",
+    "qa": "Group on the deck, right half, same order, heads and chests above the smoke; wing above the deck line; car just left of centre, tail toward camera-left, nose upper right; smoke trails right. Sun shifts about 155 px between frames vs the group about 290 px (parallax).",
+    "status": "AWAITING DIRECTOR REVIEW"
   }
 }
