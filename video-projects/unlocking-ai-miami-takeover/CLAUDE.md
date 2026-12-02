@@ -34,7 +34,7 @@
 - Before uploading a lip-sync audio file to Higgsfield, convert it to mp3. The upload slot is typed audio/mpeg even when the filename ends in .wav.
 - Before mixing a generated wind or ambience SFX, measure its energy below 200 Hz (`lowpass=f=200,volumedetect` against the full file) and high-pass it at about 400 Hz if the low end dominates. Two Mirelo wind files were mostly rumble below 200 Hz and read as "a train" (user-caught in Ep04 v2).
 - Before animating a car pulling away from camera, plan to stabilise it in post (`scripts/ep06_sh16a_stabilize.py` + `scripts/ep06_sh16a_fix.py`). Both Grok and MiniMax tracked the car with the camera despite "locked-off static camera" prompts (EP06 16A R01 and R02). Use only the frames before the stabilised edge reaches the car (about 1.9 s), and hide the uncovered edge with a constant right-anchored crop-zoom. Filling it from frame 0 ghosted the parked car; a mirrored fill showed as blur (user-caught).
-- Before showing a licence plate on screen, replace it in post with `assets/plates/BBY_TIGR_florida_plate.png`: the user's reference design (`assets/plates/reference/`), with palms, FLORIDA, the orange and BBY TIGR. Put it on a polynomial-smoothed track, tinted from the plate's bright pixels only. Generated plates come out garbled. Per-frame placement jittered, and a median tint that included the lettering went grey (two user-caught rounds).
+- Before showing a licence plate on screen, replace it in post with `assets/plates/BBY_TIGR_florida_plate.png`: the user's reference design (`assets/plates/reference/`), with palms, FLORIDA, the orange and BBY TIGR. Put it on a polynomial-smoothed track, tinted from the plate's bright pixels only. Generated plates come out garbled. Per-frame placement jittered, and a median tint that included the lettering went grey (two user-caught rounds). For short hero inserts use `scripts/mag7_plate_track.py` (seed box, optional push-in); see the hero-plate preemptive check above.
 - Before running sync_so on a face narrower than about 120 px, crop and upscale it 3x (keeping other faces out of the crop), sync that, then paste it back with `scripts/ep06_facecrop_paste.py`. A full-frame sync on an 80 px face barely moved the mouth (user-caught, EP06 SH09).
 - If MiniMax returns `nsfw` on a keyframe, switch to Grok rather than rewording. The EP06 SH10A frame was rejected twice with different prompts (no charge), and Grok accepted it on the first try.
 - Before compositing a grabCut cutout, render the mask over solid green and check the cabin/glass, the wheels and stray background. grabCut is not stable between runs: a re-run dropped the dark glass and Noelle, making the hardtop read as a convertible. Add an explicit polygon for dark glass and fill the silhouette.
@@ -45,6 +45,10 @@
 - Before quoting an image edit, run `estimate_image_cost` with the exact model, resolution and quality. A 2K gpt_image_2_6 edit was quoted at 1-2 credits and cost about 15.
 - Before using a Wan 2.7 clip, keep the usable part to about 3s and trim the final frame. A 5s take swung the camera and walked the character out after about 3s, and Wan clips end on a black frame.
 - Before running sync_so on a frame with two visible faces, pass `active_speaker_detection` with frame 0 and the speaker's mouth coordinates. That worked on S09 (Noelle beside Santiago) and S16. With one face, keep default detection.
+- Before replacing plates on a batch of hero inserts, run `scripts/mag7_plate_track.py` on all of them and inspect the 3-frame debug strips before compositing anything. The colour tracker can find the plate on every frame and still be wrong. On 13H and 16H it locked onto the lettering area and missed the top FLORIDA/palm band, so the old plate showed above the new one. Fix that with `PLATE_CLOSE=11` and `PLATE_TOP≈0.18`. On 18H (white plate on a white Rolls) it found the plate on 0/27 frames; use `PLATE_TEMPLATE=1` (multi-scale template match). On S23B, tyre smoke matched the plate colour and gave 37 px residuals until a shape filter (area / aspect / fill) went in. Each of these took 2–3 render rounds.
+- Before calling `download_sound_effect`, get approval in the user's own words that names the downloads (e.g. "Good with sound downloads"). The auto-mode safety check blocked two downloads that had no explicit approval, even though they cost 0 credits. Do not retry a blocked download; finish the 0-credit work and ask.
+- Before placing a library engine rev, scan its envelope in 50 ms windows and reject any take with a jump of more than ~6 dB (a backfire or bang). Sonny's TEMP rev had a transient ~18 dB above the rev, and the user heard it as "a crash". Prefer an RPM-ramp section that holds high and then lets off.
+- Before submitting a MiniMax H3 start+end-frame take, drop `image_references`. MiniMax rejects reference media combined with `start_image`/`end_image` (422). Describe the mid pose in the prompt instead.
 
 ## Campaign decisions (user's calls)
 
@@ -84,6 +88,9 @@
 - Ep07 end card: the Unlocking AI Challenge lines plus the register link, with no "Use Code" promo line.
 - Opening and closing car shots must play as one continuous take. No dissolve or jump cut inside the move.
 - Record each keyframe's origin in the episode manifest (user-supplied, painted in post, or model-edited with approval). When the user asked where the chase frame came from, the answer had to be dug out of history.
+- Every car's roll-in gets its own engine rev, including the first car (Linda, EP08): it revs as it rolls in, as well as any rev that cues another character. A rev placed only in the previous shot left Linda's roll-in silent (user-caught).
+- EP08 Act IV: no music from the end of the S21P title until the S27 pan. The drift's engine redline and tyre squeal carry that section alone; the heroic cue returns at S27 (user's call).
+- Cut a title card in on the music's last full-level hit, measured from the stem's RMS envelope (0.25 s steps), not on a preset slot length. Shorten the shots before it to fit. S21P was moved to 45.2 s, where the crescendo starts to fall away (user's call).
 
 ## Evergreen event swaps
 
@@ -121,6 +128,10 @@
 - Cut action shots as the action lands, and check the frozen time between the end of a gesture and the start of the line. Noelle's point held for about 1 s, then held again through the push-in ("sits for a couple of seconds", user-caught).
 - When a shot dissolves into an approved still, start the dissolve only once the motion has stopped (within a few pixels). Starting 70 px early ghosted the Delgado sign.
 - Keep UI and website changes inside the monitor. Flatten each still's screen into a shared screen space and composite it back into one fixed monitor (`scripts/ep06_screen_live.py`). The user rejected full-frame wipes and asked to see Walter revising the site live.
+- In keyframe QA for any shot with a character beside a car, check scale against the car: seated in a low sports car, her head stays below the roofline; standing, she is about 1.3–1.5× the roof height at the same depth. S04 START R06 passed QA with Noelle's head above the Ferrari roof while seated. Trimming the clip didn't hide it, and the shot was cut (two user-caught rounds).
+- When animating water in post, use displacement of about 2 px at the waterline rising to about 20 px at the frame edge, plus travelling glints with a wavelength of at least 45 px. At 1–8 px the user read S22's water as "not animated". Glints at a 14 px wavelength made horizontal banding. Check with a 3–5 frame strip of the water crop before showing it.
+- When an approved picture is retimed, re-derive every audio sync point (revs, hits, VO) from the picture as it now stands, measured from the clip. Don't reuse the timing from an older audio build. The approved rev chain WAV was spaced 2.0 s for the retired R04 roll-in, but the approved dolly parks cars 2.85 s apart (self-caught).
+- Give every shot slot a length that is a whole number of frames (a multiple of 1/24 s). Slots like 0.85 s left the assembled picture 3 frames shorter than the 67 s audio, with no error.
 
 ## Token discipline
 
