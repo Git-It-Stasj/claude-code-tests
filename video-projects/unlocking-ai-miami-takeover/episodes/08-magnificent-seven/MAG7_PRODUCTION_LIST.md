@@ -31,7 +31,7 @@ Legend: ✅ approved · 🟡 done, awaiting your review · ⬜ not started
 | S21P | Title card | Post | 0 | ✅ |
 | S23 | Group turns to the screech | Grok Lite 2 s, reversed, cut 1.5 s (ends looking back) | 2 | 🟡 done |
 | S23A | Drift 1: nose enters | Grok Lite 2 s, cut 1.0 s | 2 | 🟡 done |
-| S23B | Drift 2: orbital drift with camera orbit, nose on Walter and Eva | Orbit keyframes R02 (4 incl. R01) + MiniMax H3 Max start+end orbit take (12.5), whole move at 3.44x = 1.5 s; plate replaced in post. Locked-camera take (12.5 + 7 frames) and Kling push-in (6.25) retired | 16.5 + 25.75 retired | 🟡 done |
+| S23B | Drift 2: orbital drift with camera orbit, nose on Walter and Eva | Orbit keyframes R02 (4 incl. R01) + MiniMax H3 Max start+end orbit take (12.5), whole move at 1.72x = 3.0 s (director 2026-12-02), IFALO UP plate tracked in post; plate replaced in post. Locked-camera take (12.5 + 7 frames) and Kling push-in (6.25) retired | 16.5 + 25.75 retired | 🟡 done |
 | S23C | Drift 3: stops by Noelle | Grok Lite 2 s (T01 failed, T02 held), cut 1.0 s on the settled section (no hop) | 4 | 🟡 done |
 | S26 | Noelle lowers her glasses | Kling 3.0 std start+end, cut 1.0 s | 5.25 | 🟡 done |
 | S24 | Allison's pump hits the pavement | Grok Lite reverse method (direction lock) | 1 | ✅ approved |
@@ -44,6 +44,7 @@ Legend: ✅ approved · 🟡 done, awaiting your review · ⬜ not started
 | Item | Method | Est. cr | Status |
 |---|---|---|---|
 | Allison VO line | ElevenLabs, Skye (approved voice) | ~1 | ✅ used in S25 |
+| Engine revs S05–S12 | TEMP library stand-ins, rev chain R01 | 0 | ✅ approved as final (director 2026-12-02) |
 | Music: Miami bed (50 s) + heroic crescendo cue (10 s, used twice) | ElevenLabs Music v2.5 | 8.73 | 🟡 generated, not yet mixed |
 | Plates on all on-screen cars | Post, approved R02 assets | 0 | ⬜ |
 | Assembly, captions, end card | Post | 0 | ⬜ |

@@ -14,7 +14,7 @@ Original music only (ElevenLabs Music v2.5 via Higgsfield, generated to 65s): no
 | 00:57.5–00:59 | Noelle reacts | Build | — | — (silent) |
 | 00:59–01:05 | Hero B | Full resolution; **record-scratch or strike SFX on "SEVEN" crossed out**, then a decisive accent on "EIGHT" | Wind | — |
 
-## Rev chain, TEMP sound (R01, 2026-11-30)
+## Rev chain, TEMP sound (R01, 2026-11-30) — approved as final by the director 2026-12-02 (no replacement at GATE 05)
 Stand-in revs from the Epidemic Sound library (via Higgsfield), similar engine types, **not these cars** (B10); for timing only, to be replaced by character-matched engines at GATE 05. Built by `scripts/mag7_rev_chain.py`; chain `05_AUDIO/ENGINES/MAG7_REV_CHAIN_S05-S12_TEMP_R01.wav`, single revs in `05_AUDIO/ENGINES/TEMP/`, preview `04_GENERATED_CLIPS/post_built/MAG7_S05-S12_POSTBUILT_REVS_PREVIEW_R01.mp4`.
 
 | Car | Starts | Stand-in |
