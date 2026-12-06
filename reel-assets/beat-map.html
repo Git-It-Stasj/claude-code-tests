@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reel Beat Map</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Space+Grotesk:wght@500;700&display=swap">
+<style>
+/* VOICE work: an editor's cue sheet, dense and exact
+   IDEA the timeline panel of a video editor, with a phone preview monitor
+   PICTURE 9:16 preview showing caption + card at the playhead, beside stacked tracks
+   COLOUR white / graphite, caption yellow #ffd60a, card coral #ff4f3f, chroma green #1fae5f
+   TYPE Space Grotesk 700 + Inter
+   LAYOUT laptop: preview left, tracks right; phone: title, preview, controls, tracks */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#111114);--ink:light-dark(#141418,#f1f1f3);--mut:light-dark(#5b5b66,#a6a6b0);--line:light-dark(#e3e3e8,#2c2c34);--panel:light-dark(#f4f4f6,#1b1b21);--cap:#ffd60a;--card:#ff4f3f;--gs:#1fae5f}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(24px,3.5vw,48px) max(5vw,16px);max-width:1340px;margin:0 auto}
+h1,h2{font-family:"Space Grotesk",Inter,sans-serif;letter-spacing:-.02em;line-height:1.05;margin:0}
+h1{font-size:clamp(30px,4.4vw,46px);text-wrap:balance}
+h2{font-size:22px;margin-bottom:14px}
+.top{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:end;border-bottom:1px solid var(--line);padding-bottom:20px}
+.sub{color:var(--mut);margin:10px 0 0;max-width:62ch}
+.figs{display:flex;gap:28px;flex-wrap:wrap}
+.figs div{font-size:13px;color:var(--mut)}
+.figs b{display:block;font:700 34px/1 "Space Grotesk",sans-serif;color:var(--ink);white-space:nowrap;font-variant-numeric:tabular-nums}
+.stage{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(20px,3vw,40px);margin-top:24px;align-items:start}
+.phone{width:clamp(230px,24vw,300px);aspect-ratio:9/16;border-radius:26px;padding:8px;background:#141418;box-shadow:0 0 0 1px var(--line)}
+.scr{position:relative;height:100%;border-radius:19px;overflow:hidden;background:linear-gradient(#d9d6cf,#bdb8ae)}
+.scr img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .25s}
+.scr img.on{opacity:1}
+.scr svg{position:absolute;inset:0;width:100%;height:100%}
+.card{position:absolute;left:7%;right:16%;top:13%;background:var(--card);color:#fff;font:700 16px/1.2 "Space Grotesk",sans-serif;padding:8px 10px;border-radius:6px;text-align:center;text-wrap:balance}
+.card:empty{display:none}
+.cap{position:absolute;left:7%;right:16%;top:68%;text-align:center}
+.cap span{background:rgba(10,10,12,.82);color:#fff;font:700 15px/1.35 Inter,sans-serif;padding:3px 7px;border-radius:4px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.cap span:empty{display:none}
+.safe{position:absolute;top:12%;bottom:22%;left:5%;right:15%;border:1.5px dashed rgba(255,255,255,.85);border-radius:4px;pointer-events:none}
+.ui i{position:absolute;right:4%;width:7%;aspect-ratio:1;border-radius:50%;background:rgba(255,255,255,.75)}
+.ui u{position:absolute;left:5%;height:2.2%;border-radius:3px;background:rgba(255,255,255,.75)}
+.hide{display:none}
+.ctrl{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;margin-bottom:18px}
+button,.chk{font:600 15px Inter,sans-serif;min-height:44px;border-radius:8px;cursor:pointer}
+.ctrl button{padding:0 16px;border:1px solid var(--line);background:var(--panel);color:var(--ink)}
+.ctrl button.pri{background:var(--ink);color:var(--bg);border-color:var(--ink);min-width:92px}
+button:focus-visible,input:focus-visible{outline:3px solid var(--card);outline-offset:2px}
+.read{font:700 18px "Space Grotesk",sans-serif;font-variant-numeric:tabular-nums;white-space:nowrap}
+.chk{display:flex;align-items:center;gap:8px;font-weight:400;cursor:pointer}
+.chk input{width:20px;height:20px;accent-color:var(--card)}
+.pace{display:flex;align-items:center;gap:10px;font-size:15px}
+.pace input{width:140px;accent-color:var(--ink)}
+.pace output{white-space:nowrap;font-variant-numeric:tabular-nums}
+.scroll{overflow-x:auto}
+.tl{min-width:720px}
+.trk{display:grid;grid-template-columns:100px minmax(0,1fr);border-top:1px solid var(--line)}
+.lab{font-size:14px;font-weight:600;color:var(--mut);display:flex;align-items:center}
+.lane{position:relative;height:46px;cursor:pointer}
+.rul .lane{height:28px;cursor:default}
+.rul span{position:absolute;top:5px;font-size:13px;color:var(--mut);transform:translateX(-50%);font-variant-numeric:tabular-nums}
+.rul span:first-child{transform:none}
+.blk{position:absolute;top:6px;bottom:6px;border:0;border-right:2px solid var(--bg);border-radius:4px;padding:0 6px;font:600 13px Inter,sans-serif;min-height:0;display:flex;align-items:center;overflow:hidden}
+.blk span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.b{background:var(--ink);color:var(--bg)}
+.b:nth-of-type(even){background:color-mix(in srgb,var(--ink) 72%,var(--bg))}
+.c{background:var(--cap);color:#141418}
+.c:nth-of-type(even){background:color-mix(in srgb,var(--cap) 70%,#fff)}
+.k{background:var(--card);color:#fff}
+.g{background:var(--gs);color:#fff}
+.t{background:var(--panel);color:var(--mut);box-shadow:inset 0 0 0 1px var(--line)}
+.ph{position:absolute;top:0;bottom:0;width:2px;background:var(--ink);box-shadow:0 0 0 1px var(--bg);pointer-events:none}
+.note{font-size:14px;color:var(--mut);margin:12px 0 0}
+.copied{color:var(--gs);font-weight:600;font-size:14px}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th{text-align:left;font-size:13px;color:var(--mut);font-weight:600;padding:8px 10px;border-bottom:2px solid var(--ink)}
+td{padding:12px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+tr.on td{background:color-mix(in srgb,var(--cap) 22%,transparent)}
+td ol,td ul{margin:0;padding:0;list-style:none}
+td li{display:grid;grid-template-columns:3.4em minmax(0,1fr);gap:8px;padding:2px 0}
+time{color:var(--mut);font-variant-numeric:tabular-nums;white-space:nowrap;font-size:14px}
+td li.kc time{color:var(--card);font-weight:600}
+.bn{font:700 17px "Space Grotesk",sans-serif}
+.tm{white-space:nowrap;font-variant-numeric:tabular-nums}
+.dl{color:var(--mut);font-style:italic}
+@media(max-width:760px){.top{grid-template-columns:1fr}.stage{grid-template-columns:1fr}.phone{margin:0 auto}}
+@media(max-width:600px){table{font-size:14px}thead{display:none}tr{display:grid;padding:10px 0;border-bottom:1px solid var(--line)}td{border:0;padding:4px 0}td::before{content:attr(data-l);display:block;font-size:13px;font-weight:600;color:var(--mut)}td:first-child::before,td:nth-child(2)::before{display:none}}
+@media(prefers-reduced-motion:reduce){.scr img{transition:none}}
+</style>
+</head>
+<body>
+<header class="band">
+  <div class="top">
+    <div>
+      <h1>Beat map: 78.5% of it is wrong</h1>
+      <p class="sub">What the burned-in captions and the on-screen cards say, beat by beat. Timings are estimated from word count at the pace you set; retime them to your actual take.</p>
+    </div>
+    <div class="figs">
+      <div><b id="fTot">0:00</b>Run time</div>
+      <div><b id="fWords">0</b>Words</div>
+      <div><b id="fCards">0</b>Cards</div>
+    </div>
+  </div>
+  <div class="stage">
+    <div class="phone" aria-label="Phone preview at the playhead">
+      <div class="scr">
+        <img id="gs" src="pubmed-greenscreen-9x16.png" alt="Green screen: PubMed abstract with the key results highlighted">
+        <svg viewBox="0 0 90 160" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+          <ellipse cx="45" cy="159" rx="40" ry="4" fill="rgba(0,0,0,.18)"/>
+          <path d="M8 160C10 140 26 132 45 132S80 140 82 160Z" fill="#2c2c34"/>
+          <path d="M45 132C62 132 78 140 82 160H70C68 146 58 138 45 136Z" fill="#202027"/>
+          <rect x="40" y="118" width="10" height="17" rx="3" fill="#33333c"/>
+          <ellipse cx="45" cy="108" rx="12.5" ry="15" fill="#3a3a44"/>
+          <path d="M36 97C39 92 50 91 54 97" stroke="rgba(255,255,255,.28)" stroke-width="1.4" fill="none" stroke-linecap="round"/>
+        </svg>
+        <div class="ui" aria-hidden="true">
+          <i style="bottom:46%"></i><i style="bottom:38%"></i><i style="bottom:30%"></i><i style="bottom:22%"></i>
+          <u style="bottom:11%;width:34%"></u><u style="bottom:6%;width:58%"></u>
+        </div>
+        <div class="safe" id="safe" aria-hidden="true"></div>
+        <div class="card" id="pCard"></div>
+        <div class="cap"><span id="pCap"></span></div>
+      </div>
+    </div>
+    <div>
+      <div class="ctrl">
+        <button class="pri" id="play" type="button">Play</button>
+        <span class="read" id="read">0:00.0</span>
+        <label class="pace" for="pace">Pace <input id="pace" type="range" min="2.2" max="3.6" step="0.1" value="2.8"><output id="paceO">2.8 words/s</output></label>
+      </div>
+      <div class="ctrl">
+        <label class="chk" for="cut"><input id="cut" type="checkbox"> Short cut (drop the sales pitch)</label>
+        <label class="chk" for="sz"><input id="sz" type="checkbox" checked> Reels safe zone</label>
+        <button id="cpS" type="button">Copy captions (.srt)</button>
+        <button id="cpK" type="button">Copy card list</button>
+        <span class="copied" id="msg" aria-live="polite"></span>
+      </div>
+      <div class="scroll"><div class="tl" id="tl"></div></div>
+      <p class="note">Click any block or lane to jump there. The safe zone and the Reels buttons in the preview are approximate; check in the Instagram editor before export.</p>
+    </div>
+  </div>
+</header>
+<section class="band">
+  <h2>Captions and cards by beat</h2>
+  <table id="tbl"><thead><tr><th>Time</th><th>Beat</th><th>Delivery</th><th>Captions (spoken)</th><th>Cards (on screen)</th></tr></thead><tbody></tbody></table>
+</section>
+<script>
+{
+const B=[
+{n:'Hook',d:'Flat face. Hold eye contact. No smile.',bg:'Talking head',
+ c:['Great news.','Your feed is full of nutrition advice.','Less great news:','someone checked.'],
+ k:[{t:'78.5% misinformation',a:0,b:3}]},
+{n:'The study',d:'Same flat tone. The card sits over the paper title, clear of the highlighted results.',bg:'Green screen: PubMed abstract',
+ c:['Researchers went through 1,000 nutrition posts','from 100 of the biggest wellness influencers.','All over 100K followers.','78.5% contained misinformation.','So, roughly 4 out of 5.','Usually that stat’s about dentists','agreeing on something.'],
+ k:[{t:'1,000 posts · 100 influencers · 100K+ followers',a:0,b:2}]},
+{n:'The twist',d:'Slight pause before each number.',bg:'Talking head',
+ c:['Now.','How many had a verifiable qualification?','Meaning an actual nutrition degree,','or a recognized professional credential.','Not a weekend certificate.','Not “I did my own research.”','24. Out of 100.','Confirmed dietitians or nutritionists?','11.','Out of 100.','Very reassuring.'],
+ k:[{t:'24/100 verifiable qualification',a:6,b:7},{t:'11/100 confirmed dietitian or nutritionist',a:8,b:10}]},
+{n:'The sales pitch',opt:1,d:'Dry. Let the last line sit. Cut this beat for the short version.',bg:'Talking head',
+ c:['But they did have other skills.','76 of them were selling supplements.','Discount codes. Affiliate links.','“This is just my favorite brand.”','And most of it wasn’t labeled as an ad.','I’m sure that was an oversight.'],
+ k:[{t:'76/100 promoted supplements',a:1,b:1},{t:'“use my code”',a:2,b:3},{t:'#ad: not found',a:4,b:5}]},
+{n:'The tell',d:'Drop the sarcasm. Plain and direct. This is the trust moment.',bg:'Talking head',
+ c:['Okay, honestly.','If a post calls a normal food “toxic” or “poison,”','scares you,','and then sells you the fix,','that’s not advice.','That’s a funnel.','Scroll.','Your banana is fine.'],
+ k:[{t:'“toxic” → fear → “use my code” = funnel',a:1,b:5}]},
+{n:'Trust + CTA',d:'Still sincere, then one dry beat at the very end.',bg:'Talking head',
+ c:['I’ll always show you where my information comes from.','The paper’s in the caption.','And if anyone ever pays me to say something,','I’ll tell you.','Follow if you like your nutrition advice','boring and accurate.'],
+ k:[{t:'Receipts in caption',a:0,b:1},{t:'Follow for boring, accurate nutrition',a:4,b:5}]}
+];
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+const fmt=x=>{const m=Math.floor(x/60),s=x-m*60;return m+':'+(s<9.95?'0':'')+s.toFixed(1)};
+const fmt0=x=>{const r=Math.round(x),m=Math.floor(r/60),s=r%60;return m+':'+String(s).padStart(2,'0')};
+const srt=x=>{const ms=Math.round(x*1000),h=Math.floor(ms/3600000),m=Math.floor(ms/60000)%60,s=Math.floor(ms/1000)%60;return [h,m,s].map(v=>String(v).padStart(2,'0')).join(':')+','+String(ms%1000).padStart(3,'0')};
+let pace=2.8,cut=false,t=0,T=1,S=null,play=false,last=0;
+function build(){
+  let x=0,words=0;const beats=[],caps=[],cards=[];
+  B.forEach((b,i)=>{
+    if(cut&&b.opt)return;
+    const s=x;
+    const cs=b.c.map(txt=>{const w=txt.trim().split(/\s+/).length;words+=w;const d=w/pace+(/[.?!:][”"]?$/.test(txt)?0.3:0.1);const o={txt,s:x,e:x+d,i};x+=d;return o});
+    caps.push(...cs);
+    b.k.forEach(k=>cards.push({txt:k.t,s:cs[k.a].s,e:cs[k.b].e,i}));
+    beats.push({i,txt:b.n,d:b.d,bg:b.bg,s,e:x,cs,ks:cards.filter(c=>c.i===i)});
+  });
+  return{beats,caps,cards,T:x,words};
+}
+const lane=(items,cls,label)=>`<div class="trk"><div class="lab">${label}</div><div class="lane">${items.map(o=>`<button type="button" class="blk ${typeof cls==='function'?cls(o):cls}" style="left:${o.s/T*100}%;width:${(o.e-o.s)/T*100}%" data-t="${o.s}" title="${esc(fmt(o.s)+'  '+o.txt)}"><span>${esc(o.txt)}</span></button>`).join('')}<i class="ph"></i></div></div>`;
+function draw(){
+  S=build();T=S.T;
+  const ticks=[];const st=T>60?10:5;for(let s=0;s<=T;s+=st)ticks.push(`<span style="left:${s/T*100}%">${fmt0(s)}</span>`);
+  $('#tl').innerHTML=`<div class="trk rul"><div class="lab"></div><div class="lane">${ticks.join('')}</div></div>`+
+    lane(S.beats,'b','Beat')+lane(S.caps,'c','Captions')+lane(S.cards,'k','Cards')+
+    lane(S.beats.map(b=>({s:b.s,e:b.e,txt:b.bg})),o=>o.txt.startsWith('Green')?'g':'t','Background');
+  $('#tbl tbody').innerHTML=S.beats.map(b=>`<tr data-i="${b.i}"><td class="tm" data-l="Time">${fmt0(b.s)}–${fmt0(b.e)}</td><td class="bn" data-l="Beat">${esc(b.txt)}</td><td class="dl" data-l="Delivery">${esc(b.d)}${b.bg.startsWith('Green')?' Background: green screen.':''}</td><td data-l="Captions"><ol>${b.cs.map(c=>`<li><time>${fmt(c.s)}</time><span>${esc(c.txt)}</span></li>`).join('')}</ol></td><td data-l="Cards"><ul>${b.ks.map(k=>`<li class="kc"><time>${fmt(k.s)}</time><span>${esc(k.txt)} <span class="dl">(to ${fmt(k.e)})</span></span></li>`).join('')}</ul></td></tr>`).join('');
+  $('#fTot').textContent=fmt0(T);$('#fWords').textContent=S.words;$('#fCards').textContent=S.cards.length;
+  setT(Math.min(t,T));
+}
+function setT(x){
+  t=x;const p=t/T*100;
+  document.querySelectorAll('.ph').forEach(h=>h.style.left=`calc(${p}% - 1px)`);
+  $('#read').textContent=fmt(t)+' / '+fmt(T);
+  const at=o=>t>=o.s&&t<o.e;
+  const b=S.beats.find(at)||S.beats[S.beats.length-1];
+  const c=S.caps.find(at);const k=S.cards.find(at);
+  $('#pCap').textContent=c?c.txt:'';
+  $('#pCard').textContent=k?k.txt:'';
+  $('#gs').classList.toggle('on',b.bg.startsWith('Green'));
+  document.querySelectorAll('#tbl tr[data-i]').forEach(r=>r.classList.toggle('on',+r.dataset.i===b.i));
+}
+function tick(ts){
+  if(!play)return;
+  const dt=last?(ts-last)/1000:0;last=ts;
+  let n=t+dt;if(n>=T){n=T;play=false;$('#play').textContent='Play'}
+  setT(n);if(play)requestAnimationFrame(tick);
+}
+$('#play').addEventListener('click',()=>{
+  if(!play&&t>=T-0.01)t=0;
+  play=!play;last=0;$('#play').textContent=play?'Pause':'Play';
+  if(play)requestAnimationFrame(tick);
+});
+$('#tl').addEventListener('click',e=>{
+  const bk=e.target.closest('.blk');
+  if(bk){setT(+bk.dataset.t+0.01);return}
+  const ln=e.target.closest('.lane');
+  if(ln&&!ln.closest('.rul')){const r=ln.getBoundingClientRect();setT(Math.max(0,Math.min(T,(e.clientX-r.left)/r.width*T)))}
+});
+$('#pace').addEventListener('input',e=>{pace=+e.target.value;$('#paceO').textContent=pace.toFixed(1)+' words/s';const f=t/T;draw();setT(f*T)});
+$('#cut').addEventListener('change',e=>{cut=e.target.checked;t=0;draw()});
+$('#sz').addEventListener('change',e=>$('#safe').classList.toggle('hide',!e.target.checked));
+const copy=async(txt,label)=>{try{await navigator.clipboard.writeText(txt);$('#msg').textContent=label+' copied'}catch(err){$('#msg').textContent='Copy was blocked by the browser'}setTimeout(()=>$('#msg').textContent='',2500)};
+$('#cpS').addEventListener('click',()=>copy(S.caps.map((c,i)=>`${i+1}\n${srt(c.s)} --> ${srt(c.e)}\n${c.txt}\n`).join('\n'),'Captions'));
+$('#cpK').addEventListener('click',()=>copy(S.cards.map(k=>`${fmt(k.s)}–${fmt(k.e)}  ${k.txt}`).join('\n'),'Card list'));
+draw();setT(6.2);
+}
+</script>
+</body>
+</html>
